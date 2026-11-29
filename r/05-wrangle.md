@@ -38,7 +38,7 @@ The AI chooses an NA policy for you, often `drop_na()`, `na.omit()` or
 this happens to give the right 333 rows; on data from your internship project
 it may not.
 
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: Māori data content -->
 The NA policy is your decision, not the AI's. When the rows are people or
 whānau, who you drop changes whose story the data tells.
 

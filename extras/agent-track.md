@@ -32,12 +32,13 @@ change in the editor you already know.
 > [!WARNING]
 > The agent reads files in this folder and sends their contents to an offshore
 > provider. Keep only data you could publish in the project folder. Never point an
-> agent at whakapapa, genetic or health data, including this morning's exemplar
-> whakapapa and disease-risk data, unless the data's kaitiaki explicitly agree.
+> agent at whakapapa, genetic or health data, including a whakapapa or genetic
+> dataset you've been given to practise with, unless the data's kaitiaki
+> explicitly agree.
 > The same applies to other personal data, ethics-restricted data or commercial
 > data: ask your supervisor first, and work from column descriptions or synthetic
 > data instead.
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: Māori data content -->
 
 ## 2. Give the Project a Memory File
 

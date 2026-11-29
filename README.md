@@ -10,13 +10,13 @@ In this 90-minute workshop you use a generative AI assistant to explore, wrangle
 
 ## Who This Is For
 
-These notes are for interns attending the day's programme. ML103 is the third session of the day. It follows this morning's 9.30 lecture on Māori data science and the 10.15 workshop on calculating disease risk in R. You used R this morning; this session adds AI-assisted coding, and the habit of checking what the AI gives you.
+These notes are for interns attending the programme. This session teaches AI-assisted coding in R, and the habit of checking what the AI gives you.
 
-You may have met R for the first time today. That is fine. Each episode explains the R it uses, and you never need to write a long script from memory.
+You may be new to R. That is fine. Each episode explains the R it uses, and you never need to write a long script from memory.
 
 You need:
 
-- Your laptop with R and RStudio, as set up for the 10.15 workshop. Posit Cloud also works.
+- Your laptop with R and RStudio. If they are already installed, check they still work before the session. Posit Cloud also works.
 - Internet access and a web browser. The in-class AI tool needs no sign-in (see [Two Tracks](#two-tracks)).
 
 [Setup](setup.md) lists the quick checks to do before the session, and has full install steps if your laptop is not ready.

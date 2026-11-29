@@ -59,12 +59,10 @@ Three Carpentries lessons shaped parts of this workshop. All are CC BY 4.0.
 
 These are the sources behind [episode 02](episodes/02-rules-of-the-road.md). Read them before you put any data that is not open, like the penguins, into an AI tool.
 
-Readings from this morning's sessions: <!-- add links from the presenters -->
-
 ### Māori data sovereignty
 
-<!-- REVIEW: check with the morning presenters -->
-Whakapapa and genetic data are taonga. They never go into a web AI tool, including the exemplar data from this morning's disease-risk workshop, unless the data's kaitiaki explicitly agree. These sources explain why, and how Māori and Indigenous data should be governed.
+<!-- REVIEW: Māori data content -->
+Whakapapa and genetic data are taonga. They never go into a web AI tool, including a whakapapa or genetic dataset you've been given to practise with, unless the data's kaitiaki explicitly agree. These sources explain why, and how Māori and Indigenous data should be governed.
 
 - [Te Mana Raraunga](https://www.temanararaunga.maori.nz/). Te Mana Raraunga – Māori Data Sovereignty Network. *Principles of Māori Data Sovereignty*, 2018. Principles for the governance of Māori data. Read them before you work with data about whānau, hapū, iwi or Māori communities.
 - [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care). Global Indigenous Data Alliance, 2019. Collective benefit, authority to control, responsibility and ethics. Read them alongside Te Mana Raraunga when you work with Indigenous data.

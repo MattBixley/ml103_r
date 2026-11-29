@@ -3,7 +3,7 @@
 **Time:** 5 min · **Track A** (web AI) and **Track B** (agents, optional)
 
 **Questions**
-- How does this session build on the R you used this morning?
+- What does this session add to the R you already know?
 - Is your laptop ready, and which AI tool do you use?
 
 **Objectives**
@@ -11,15 +11,15 @@
 - Open your AI tool and confirm it answers a test question.
 - Know the 90-minute schedule and what you can do afterwards.
 
-## Where this session fits in your day
+## Where this session fits
 
-This is the third session of the day. This morning's lecture asked what Māori data science covers and what is in or out of scope. In the 10.15 workshop you used R to calculate disease risk from exemplar data sets. This session adds one more skill on top of that R: using a generative AI assistant to help you write code, and checking what it gives you.
+ML103 is for interns who may be new to R. It adds one skill on top of whatever R you already have: using a generative AI assistant to help you write code, and checking what it gives you.
 
 ## What you will build
 
 In this session, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots and check a statistical result. After the session, an optional extra shows you how to assemble the work into a Quarto report.
 
-The penguins data is open, and it describes animals, not people. That is why you use it here instead of this morning's data. [Episode 02](02-rules-of-the-road.md) explains which data may go into an AI tool.
+The penguins data is open, and it describes animals, not people. That is why you use it here instead of health or whakapapa data. [Episode 02](02-rules-of-the-road.md) explains which data may go into an AI tool.
 
 The goal is not to let the AI do the work for you. The goal is to judge what it produces, check it, and say how you used it.
 
@@ -60,11 +60,11 @@ Episode 08, [Assemble the Quarto report and AI-use statement](../r/08-report.md)
 
 ## Quick check: your laptop
 
-R and RStudio are already on your laptop from the 10.15 workshop. This check takes two minutes. If R or RStudio is not installed, or your R version is older than 4.3, follow [setup.md](../setup.md) and ask a helper.
+If R and RStudio are already installed on your laptop, check they work: this takes two minutes. Otherwise, or if your R version is older than 4.3, follow the full install in [setup.md](../setup.md) and ask a helper.
 
 **1. Create the RStudio Project**
 
-1. Open RStudio, as you did this morning.
+1. Open RStudio.
 2. Choose **File** > **New Project** > **New Directory** > **New Project**.
 3. Type `ml103-penguins` in the **Directory name** box.
 4. Choose where to save the folder, then select **Create Project**.
@@ -110,7 +110,7 @@ Skip this section unless you already have Claude Code installed and an account t
 3. Ask: `What files are in this project?` Approve any action the agent asks you to take.
 
 > [!WARNING]
-> **Track B:** the project folder is the agent's workspace, so the agent can read every file in it. Keep this morning's whakapapa and disease-risk files out of the folder. [Episode 02](02-rules-of-the-road.md) explains why.
+> **Track B:** the project folder is the agent's workspace, so the agent can read every file in it. Keep any whakapapa, genetic or health data files out of the folder. [Episode 02](02-rules-of-the-road.md) explains why.
 
 > [!TIP]
 > **Agent extension (Track B, optional)**
@@ -118,7 +118,7 @@ Skip this section unless you already have Claude Code installed and an account t
 
 ## Key points
 
-- This session adds AI-assisted coding, and checking the AI's output, to the R you used this morning.
+- This session adds AI-assisted coding, and checking the AI's output, to the R you already know.
 - You use the `ml103-penguins` project for every episode from 04 onwards.
 - Everyone uses Track A: Google Search AI Mode in a private window, with Duck.ai and a logged-out ChatGPT as backups.
 - Track B, Claude Code in the RStudio Terminal, is optional. If you use it, you approve each action.

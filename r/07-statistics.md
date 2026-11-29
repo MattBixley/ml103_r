@@ -110,7 +110,7 @@ Catch-up file: [`checkpoints/after-07.R`](checkpoints/after-07.R).
 
 ## The Same Trap in Disease-Risk Data
 
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: Māori data content -->
 The penguins showed a pooled estimate that disagrees with every within-group
 estimate. Disease-risk analyses can fall into the same statistical trap. In
 genetic disease-risk work, population structure and relatedness (for example,
@@ -119,13 +119,14 @@ may reflect who is related to whom, not the effect you are trying to measure.
 Penguin species are not a stand-in for people or groups of people. The point
 is that the statistics fail in the same way.
 
-Think back to the disease-risk example from the 10.15 workshop.
+Picture a disease-risk analysis that uses family relationships and a few
+covariates to estimate the association between an exposure and a disease.
 
-1. On your own, list the variables or study features that could confound the
-   association you estimated.
+1. On your own, list the variables or study features that could confound that
+   association.
 2. Write a prompt that asks your AI assistant to suggest confounders. Describe
    the outcome, the exposure and the study design in words. Do not paste any
-   data, names, records or output from the exemplar data set.
+   data, names, records or output from a real data set.
 3. Judge the answer against your list:
    - Did it mention population structure and relatedness, and say how to
      check for them?
