@@ -25,16 +25,16 @@ You are responsible for what you paste, even when the AI asked for it.
 |---|---|---|
 | Green: fine | Open data with no people in it, such as `palmerpenguins`. Code that contains no data. Column names and types from `glimpse()` on an empty data frame. Error messages that show no data values. | Paste it. |
 | Amber: ask first | Your supervisor's or team's data, even if it looks harmless. Unpublished results. Code that hard-codes file paths, names or IDs. Anything covered by an agreement you have not read. | Ask your supervisor, and the data's kaitiaki where there is one, before it goes anywhere. Assume the answer is no until you hear yes. |
-| Red: never | Identifiable health information. Genetic, genomic or whakapapa data, including this morning's exemplar data. Data you hold under a data-sharing, ethics or consent agreement. Passwords, API keys and tokens. | Keep it out of every AI tool. Use synthetic data or describe the structure instead. |
+| Red: never | Identifiable health information. Genetic, genomic or whakapapa data, including the exemplar data from yesterday's disease-risk workshop. Data you hold under a data-sharing, ethics or consent agreement. Passwords, API keys and tokens. | Keep it out of every AI tool. Use synthetic data or describe the structure instead. |
 
 This course uses penguins precisely because they are open data with no people in them.
 
 ## Māori data sovereignty
 
-<!-- REVIEW: check with the morning presenters -->
-Whakapapa and genetic data are taonga. They connect people to their tūpuna and to living whānau who never agreed to take part, so they belong to collectives, not only to the person who gave a sample. Whakapapa and genetic data never go into a web AI tool, even the exemplar data from the 10.15 disease-risk workshop, unless the data's kaitiaki explicitly agree.
+<!-- REVIEW: check with Wednesday's presenters -->
+Whakapapa and genetic data are taonga. They connect people to their tūpuna and to living whānau who never agreed to take part, so they belong to collectives, not only to the person who gave a sample. Whakapapa and genetic data never go into a web AI tool, even the exemplar data from Wednesday's 10.15 disease-risk workshop, unless the data's kaitiaki explicitly agree.
 
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: check with Wednesday's presenters -->
 Two frameworks set out how to care for this data:
 
 - **Te Mana Raraunga**, the Māori Data Sovereignty Network, sets out [Principles of Māori Data Sovereignty](https://www.temanararaunga.maori.nz/) (2018). Māori data is subject to Māori governance, and Māori have rights over how it is collected, used and shared.
@@ -42,7 +42,7 @@ Two frameworks set out how to care for this data:
 
 For genomic research with Māori, *Te Nohonga Kaitiaki: Guidelines for genomic research with Māori* (Hudson et al., 2016) is the place to start.
 
-Think back to this morning's lecture on Māori data science. What did it say was in scope and out of scope? How would pasting a dataset into a chatbot fit with Authority to control?
+Think back to yesterday's lecture on Māori data science. What did it say was in scope and out of scope? How would pasting a dataset into a chatbot fit with Authority to control?
 
 ## Health and personal information
 
@@ -75,7 +75,7 @@ Decide each scenario before you open its answer.
 
 ### Card 1: the exemplar whakapapa data
 
-Your disease-risk code from the 10.15 workshop gives an error. You paste the script and the exemplar whakapapa data into Google AI Mode and ask it to fix the code.
+Your disease-risk code from Wednesday's 10.15 workshop gives an error. You paste the script and the exemplar whakapapa data into Google AI Mode and ask it to fix the code.
 
 <details>
 <summary>Answer</summary>

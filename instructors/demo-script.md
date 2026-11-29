@@ -87,7 +87,7 @@ If AI Mode returns truncated code, add "give the complete code in one block" and
 
 **Simpson's paradox.** Show the pooled scatter plot first, then the per-species plot. Ask the AI what the pooled plot shows. A likely answer describes a negative relationship. Then show the coloured plot, and ask learners which answer they would put in the report. See **Simpson's Paradox**.
 
-**Bridge to the morning.** Say that this is the same statistical trap as population structure and relatedness in disease-risk prediction: pooling across groups can hide or reverse a trend, and related people are not independent observations, so both are confounders to check for. Keep it to the statistics. Do not compare penguin species with people, iwi or whakapapa. <!-- REVIEW: check with the morning presenters -->
+**Bridge to Wednesday's workshop.** Say that this is the same statistical trap as population structure and relatedness in disease-risk prediction: pooling across groups can hide or reverse a trend, and related people are not independent observations, so both are confounders to check for. Keep it to the statistics. Do not compare penguin species with people, iwi or whakapapa. <!-- REVIEW: check with Wednesday's presenters -->
 
 **Close.** Ask learners to name one claim from the answer that they checked themselves.
 
@@ -112,6 +112,6 @@ Track B is optional, for learners who already have Claude Code access. They work
 
 - Set a helper to circulate. The helper checks that each Track B learner has approved actions one at a time, and has not turned on auto-approval.
 - Point Track B learners to the **Agent extension** callout at the end of episodes 07 and 08 (04 to 06 have none). Ask them to write the acceptance criteria before they start the agent.
-- Check that no learner has pointed the agent at a folder that holds whakapapa, genetic or health data, including this morning's exemplar data. The data rules in episode 02 apply to agents as well as web tools.
+- Check that no learner has pointed the agent at a folder that holds whakapapa, genetic or health data, including the exemplar data from Wednesday's workshop. The data rules in episode 02 apply to agents as well as web tools.
 - When a Track B learner finishes early, send them to the **Check it** step of the episode, then to [extras/agent-track.md](../extras/agent-track.md) for the deeper material.
 - Show one Track B result on the screen at the close of episode 07, so Track A learners see what the agent extension produces.

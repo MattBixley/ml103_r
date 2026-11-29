@@ -200,9 +200,9 @@ ask the same four things your report should answer:
 - [ ] Which rows you removed, and why
 - [ ] Known biases or gaps
 
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: check with Wednesday's presenters -->
 For data about people, "who does it cover and leave out" links back to the
-scope discussion in this morning's lecture on Māori data science.
+scope discussion in yesterday's lecture on Māori data science.
 
 **AI-use statement.** Use the statement you drafted in episode 01:
 

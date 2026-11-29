@@ -7,27 +7,29 @@ LLM workshop.
 
 ## 1. Goal
 
-Interns who used R earlier the same day use a generative AI assistant to
+Interns who used R the previous day use a generative AI assistant to
 explore, wrangle, plot and test the penguins dataset with the tidyverse, and can
 turn the work into a reproducible Quarto report as an optional extra. They learn
 which data may go into an AI tool, and to judge, verify and disclose what the AI
 produced.
 
-### Audience and place in the day
+### Audience and place in the programme
 
-ML103 is the third session of an intern programme day:
+ML103 runs on Thursday morning of the intern programme. It builds on two sessions
+the previous day (Wednesday):
 
-1. 9.30 lecture: Māori data science, scope, R, maths and data concepts, whakapapa
-   data and disease prediction.
-2. 10.15 workshop: calculating disease risk in R, with whakapapa genetic
-   relationships coded in exemplar datasets. Interns use their own laptops, so R
+1. Wednesday 9.30 lecture: Māori data science, scope, R, maths and data concepts,
+   whakapapa data and disease prediction.
+2. Wednesday 10.15 workshop: calculating disease risk in R, with whakapapa
+   genetic relationships coded in exemplar datasets. Interns use their own laptops, so R
    and RStudio are installed and working by the end of it.
-3. ML103: AI-assisted coding in R, and the discipline of checking AI output.
+3. Thursday morning, ML103: AI-assisted coding in R, and the discipline of
+   checking AI output.
 
-Interns may be new to R that morning. Do not assume they are established
-researchers with their own research data or publications; frame research
+Interns may have met R for the first time on Wednesday. Do not assume they are
+established researchers with their own research data or publications; frame research
 integrity around "your supervisor" and "your internship project". Learner pages
-refer to the morning sessions by session, not by presenter, and never claim what
+refer to Wednesday's sessions by session, not by presenter, and never claim what
 the presenters said.
 
 Core teaching device: every coding step shows a **weak prompt**, what typically goes
@@ -40,14 +42,15 @@ before seeing the better one.
   to PDF, or drop into any site generator. No dependency on Carpentries tooling or
   a hosted training environment.
 - Works on any R ≥ 4.3 with RStudio: a local install, Posit Cloud or RStudio Server.
-- R and RStudio are assumed installed from the 10.15 workshop. Episode 00 is a quick
-  check (packages, project folder, open the web AI). `setup.md` keeps full install
-  steps as a fallback. Packages install from CRAN with one command.
+- R and RStudio are assumed installed from Wednesday's 10.15 workshop. They should
+  still work, but check. Episode 00 is a quick check (packages, project folder,
+  open the web AI). `setup.md` keeps full install steps as a fallback. Packages
+  install from CRAN with one command.
 - Self-paced or instructor-led. Instructor notes live in a separate folder.
 - **90 minutes total**, with no break.
-- No prior R beyond the morning's sessions is assumed. GA
+- No prior R beyond Wednesday's sessions is assumed. GA
   [Introduction to R](https://genomicsaotearoa.github.io/Introduction-to-R/) is
-  linked as the next step after the day.
+  linked as the next step after ML103.
 - Episode 02 teaches data rules (what may go into an AI tool), not the policies of
   any one computing system.
 
@@ -132,7 +135,7 @@ Teach:
 - What data may and may not go into an AI tool. Anything pasted into a web AI leaves
   your control and usually leaves Aotearoa New Zealand.
 - Māori data sovereignty: whakapapa and genetic data are taonga. They never go into
-  a web AI tool, even the morning's exemplar data, unless the data's kaitiaki
+  a web AI tool, even Wednesday's exemplar data, unless the data's kaitiaki
   explicitly agree. Penguins are used because they are open data with no people in
   them.
 - Health and genetic data; privacy (Privacy Act 2020, HIPC 2020).
@@ -142,7 +145,7 @@ Teach:
 - Track B (optional): you are responsible for everything an agent does; supervise
   it, keep the project folder to shareable data, give it a rules file.
 - Exercise: "Is this allowed?" scenario cards on situations interns could face:
-  - pasting this morning's exemplar whakapapa / disease-risk data into a web AI
+  - pasting Wednesday's exemplar whakapapa / disease-risk data into a web AI
   - a supervisor's health dataset
   - pasting an error message that contains real records
   - an AI-generated "fact" about a population group
@@ -154,7 +157,7 @@ The point: AI makes it trivial to produce statistical output you cannot interpre
 - **Simpson's paradox in penguins.** Across all species, bill depth vs bill length
   has a *negative* slope. Within each species it is *positive*. A weak prompt gives a
   confident, wrong conclusion; the better prompt asks about grouping and confounders.
-- **Bridge to the morning.** Grouping, population structure and relatedness are
+- **Bridge to Wednesday's workshop.** Grouping, population structure and relatedness are
   confounders in disease-risk prediction too: pooling across groups can reverse a
   trend. Present it as the same statistical trap, never as an analogy between
   penguin species and people, iwi, ethnicity or whakapapa.
@@ -224,6 +227,8 @@ caveat); Limitations; **AI-use statement**; `sessionInfo()`.
   extra. Timing: 00 cut to 5 min (setup check only), 07 raised to 10 min. All
   Mahuika, Slurm, HPC and REANNZ-system policy content removed; REANNZ kept only as
   course provider.
+- 2026-11-30: Morning sessions moved to the previous day (Wednesday); ML103 runs
+  Thursday morning.
 - Defaults (not objected to): `palmerpenguins` canonical; Quarto `.qmd` → HTML.
 
 ## 11. Open questions

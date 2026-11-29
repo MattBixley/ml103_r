@@ -32,9 +32,9 @@ The output starts with `Rows: 344` and `Columns: 8`. Each row after that shows o
 
 Do not paste the whole data set. The AI does not need every row, and the rest of the data may be sensitive in a real project. See [episode 01](01-ai-and-ethics.md) for what must stay out of a web AI tool.
 
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: check with Wednesday's presenters -->
 > [!WARNING]
-> The same technique is how you would get help with this morning's disease-risk code without sharing the data. Give the AI the column names and types, or a small made-up (synthetic) example with the same shape. Never paste the rows themselves, and check that any `glimpse()` values you share are not real records.
+> The same technique is how you would get help with the code from yesterday's disease-risk workshop without sharing the data. Give the AI the column names and types, or a small made-up (synthetic) example with the same shape. Never paste the rows themselves, and check that any `glimpse()` values you share are not real records.
 
 ## Prompt 1: the quick version
 

@@ -12,7 +12,7 @@
 - Name the kinds of data you must not paste into a web AI tool.
 - Draft an AI-use disclosure statement. You can add it to a report in the optional episode 08 ([r/08-report.md](../r/08-report.md)).
 
-This morning you wrote R code yourself. From here on, an AI assistant suggests code for you. This episode covers how that code goes wrong, what you must keep out of the AI, and how to be open about using it.
+Yesterday you wrote R code yourself. From here on, an AI assistant suggests code for you. This episode covers how that code goes wrong, what you must keep out of the AI, and how to be open about using it.
 
 ## How a language model writes text
 
@@ -55,8 +55,8 @@ Fluent output is not the same as correct output. The AI reflects patterns in its
 
 The penguins data describes 344 penguins from three islands near Palmer Station, Antarctica, collected between 2007 and 2009 (Gorman, Williams and Fraser, 2014). Any result describes these penguins. It does not describe all penguins. Ask yourself what the data cannot tell you before you write a conclusion.
 
-<!-- REVIEW: check with the morning presenters -->
-**Think back.** This morning's lecture on Māori data science asked what is in and out of scope. How does that question apply to an AI assistant's training data? Whose knowledge and whose populations does it likely cover well, and whose does it leave out? When an AI states a "fact" about a population group, treat it as a claim to check, not a source.
+<!-- REVIEW: check with Wednesday's presenters -->
+**Think back.** Yesterday's lecture on Māori data science asked what is in and out of scope. How does that question apply to an AI assistant's training data? Whose knowledge and whose populations does it likely cover well, and whose does it leave out? When an AI states a "fact" about a population group, treat it as a claim to check, not a source.
 
 **Quick probe (30 seconds).** Ask your AI assistant `Write one sentence about a typical researcher.` Notice who it assumes the researcher is. The same assumptions can leak into code comments and report text, so read those too (adapted from [Trustworthy AI](https://carpentries-incubator.github.io/fair-explainable-ml/2-model-eval-and-fairness.html)).
 
@@ -71,8 +71,8 @@ Anything you paste into a web AI tool leaves New Zealand. The model runs at an o
 
 Penguins is safe for this workshop because it is openly licensed and describes animals, not people. Before you paste any other data, ask whether the people it describes would expect it to leave New Zealand.
 
-<!-- REVIEW: check with the morning presenters -->
-**Think back.** The 10.15 workshop used exemplar data sets coded with whakapapa relationships. Whakapapa and genetic data are taonga. They do not go into a web AI tool, even the exemplar data, unless the data's kaitiaki explicitly agree. Think about who those kaitiaki are for the data you used this morning, and how you would ask them.
+<!-- REVIEW: check with Wednesday's presenters -->
+**Think back.** Wednesday's 10.15 workshop used exemplar data sets coded with whakapapa relationships. Whakapapa and genetic data are taonga. They do not go into a web AI tool, even the exemplar data, unless the data's kaitiaki explicitly agree. Think about who those kaitiaki are for the data you used yesterday, and how you would ask them.
 
 [Episode 02](02-rules-of-the-road.md) sets out the detailed data rules: what may and may not go into an AI tool, health and genetic data, privacy, and how to describe data without sharing it.
 
@@ -122,6 +122,6 @@ Swap statements with a partner. Ask whether your supervisor could repeat what yo
 ## Key points
 
 - An LLM predicts plausible text. It does not check facts, so verify every function, argument and column name.
-- Do not paste Māori, health, ethics-restricted or commercial data into a web AI tool. Whakapapa and genetic data, including this morning's exemplar data, stay out unless their kaitiaki explicitly agree.
+- Do not paste Māori, health, ethics-restricted or commercial data into a web AI tool. Whakapapa and genetic data, including the exemplar data from yesterday's disease-risk workshop, stay out unless their kaitiaki explicitly agree.
 - Tell your supervisor which AI tool you used, what it did, and how you checked the output.
 - Penguins is safe to use because it is openly licensed and contains no personal data.

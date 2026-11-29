@@ -14,14 +14,14 @@
 In your `ml103-penguins` RStudio Project, create `analysis.R` (you will add to it
 in episodes 04 to 07). Run `library(tidyverse)`, then `library(palmerpenguins)`,
 then `glimpse(penguins)`, and keep the output on screen. These are the same R
-skills you used this morning, now with an AI helper. The penguins are open data
+skills you used yesterday, now with an AI helper. The penguins are open data
 with no people in them, which is why we use them.
 
-<!-- REVIEW: check with the morning presenters -->
+<!-- REVIEW: check with Wednesday's presenters -->
 > [!WARNING]
 > Paste code, error messages and `glimpse()` output into a web AI. Do not paste
 > real data from your internship project, and never whakapapa, genetic or health
-> data, including this morning's exemplar data.
+> data, including the exemplar data from yesterday's disease-risk workshop.
 
 ### Prompt: a better version
 

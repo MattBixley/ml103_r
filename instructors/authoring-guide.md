@@ -7,7 +7,7 @@ Read `PLAN.md` first. This file fixes the conventions every episode must share.
 - NZ English spelling (organise, colour, behaviour). Use te reo Māori where natural
   (Aotearoa New Zealand), with correct macrons.
 - Plain, direct and active voice. Address the learner as "you". No marketing language.
-- Assume an intern who may have used R for the first time at this morning's
+- Assume an intern who may have used R for the first time at yesterday's
   10.15 disease-risk workshop. R and RStudio are installed on their own laptop,
   but they have not used pipes, dplyr, ggplot2 or Quarto. Do not assume they have
   their own research data or publications; frame research-integrity points around
@@ -15,9 +15,12 @@ Read `PLAN.md` first. This file fixes the conventions every episode must share.
 - Track A (free web AI) is the in-class track for everyone. Track B (Claude Code
   agents) is an optional extra: label every "Agent extension" callout as optional,
   and never require a Claude account.
-- When referring to the morning, name the session ("this morning's lecture on
-  Māori data science", "the 10.15 disease-risk workshop"), not the presenters.
-  Add `<!-- REVIEW: check with the morning presenters -->` next to any new
+- ML103 runs on Thursday morning; the sessions it builds on ran on Wednesday.
+  Name the session, not the presenters: in learner-facing text say "yesterday's
+  lecture on Māori data science" or "yesterday's disease-risk workshop"; in
+  instructor notes use the day ("Wednesday's 9.30 lecture", "Wednesday's 10.15
+  workshop"). Never say "this morning" or "the morning sessions".
+  Add `<!-- REVIEW: check with Wednesday's presenters -->` next to any new
   paragraph about Māori data.
 - Tool-agnostic: say "your AI assistant". Track A demos use Google Search AI Mode.
   Never claim a specific AI response. AI output varies, so describe *typical* failure

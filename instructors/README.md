@@ -1,6 +1,6 @@
 # Instructor Notes
 
-These notes support the instructor running ML103 in a room. The learners are interns, some of whom used R for the first time at the 10.15 disease-risk workshop this morning. Everyone works on Track A (a free web AI tool); Track B (Claude Code agents) is an optional extra for anyone who already has access. Learner content lives in [episodes/](../episodes/) and [r/](../r/). Read [timing.md](timing.md) and [ai-failure-modes.md](ai-failure-modes.md) before the session, and keep [demo-script.md](demo-script.md) open while you teach.
+These notes support the instructor running ML103 in a room on Thursday morning. The learners are interns, some of whom used R for the first time at Wednesday's 10.15 disease-risk workshop. Everyone works on Track A (a free web AI tool); Track B (Claude Code agents) is an optional extra for anyone who already has access. Learner content lives in [episodes/](../episodes/) and [r/](../r/). Read [timing.md](timing.md) and [ai-failure-modes.md](ai-failure-modes.md) before the session, and keep [demo-script.md](demo-script.md) open while you teach.
 
 | File | Use it for |
 |---|---|
@@ -10,11 +10,11 @@ These notes support the instructor running ML103 in a room. The learners are int
 
 ## Pre-Workshop Checklist
 
-Complete these steps the day before, and again on the morning if the room or network has changed.
+Complete these steps the day before, and again on Thursday morning if the room or network has changed.
 
 - [ ] **Test Google Search AI Mode signed out.** Open a private window, sign out of any Google account, and connect from an NZ network. Run the better prompt from episode 04 and the Prompt 2 block from episode 05. Check that each returns code in a single block. If AI Mode cuts code short or gives no code, prepare the fallback in [ai-failure-modes.md](ai-failure-modes.md#truncated-code-in-ai-mode).
 - [ ] **Check the backups.** Confirm that Duck.ai and logged-out ChatGPT both load and answer a simple question for Track A learners who cannot use AI Mode.
-- [ ] **Coordinate with the morning presenters.** Contact Prof Phillip Wilcox and Alastair Lamont before the day. Confirm which R version and packages the 10.15 workshop installed on the interns' laptops, so episode 00 is a quick check rather than an install. Ask them to review the Māori data content marked `REVIEW` in the episodes and instructor notes (search with `grep -rn "REVIEW" episodes r instructors extras`), and make the changes they ask for.
+- [ ] **Coordinate with Wednesday's presenters.** Contact Prof Phillip Wilcox and Alastair Lamont before Wednesday. Confirm which R version and packages Wednesday's 10.15 workshop installs on the interns' laptops, so episode 00 is a quick check rather than an install. Ask them to review the Māori data content marked `REVIEW` in the episodes and instructor notes (search with `grep -rn "REVIEW" episodes r instructors extras`), and make the changes they ask for.
 - [ ] **Check R and the packages.** Run these commands in an R session on a laptop set up the same way as the interns':
 
   ```r
