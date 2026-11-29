@@ -3,3 +3,7 @@ _site/
 /.quarto/
 
 **/*.quarto_ipynb
+
+# Rendered checkpoint output
+r/checkpoints/*.html
+r/checkpoints/*_files/
