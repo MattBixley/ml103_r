@@ -355,7 +355,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -551,52 +551,52 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>00:00 to 00:10</td>
-<td><a href="../episodes/00-welcome.html">00 Welcome and setup</a></td>
-<td>10</td>
-<td>Check that every learner can open RStudio and run <code>library(tidyverse)</code>, <code>library(palmerpenguins)</code> and <code>head(penguins)</code></td>
+<td>00:00 to 00:05</td>
+<td><a href="../episodes/00-welcome.html">00 Welcome and quick check</a></td>
+<td>5</td>
+<td>R and RStudio are already installed from the 10.15 session. Check that every learner can open RStudio, run <code>library(tidyverse)</code>, <code>library(palmerpenguins)</code> and <code>head(penguins)</code>, and open their web AI tool. Send anyone whose laptop is not ready to <a href="../setup.html">setup.md</a> with a helper</td>
 </tr>
 <tr class="even">
-<td>00:10 to 00:30</td>
+<td>00:05 to 00:25</td>
 <td><a href="../episodes/01-ai-and-ethics.html">01 How LLMs work and AI ethics</a></td>
 <td>20</td>
 <td>Discussion, then draft the disclosure statement</td>
 </tr>
 <tr class="odd">
-<td>00:30 to 00:45</td>
-<td><a href="../episodes/02-rules-of-the-road.html">02 Rules of the road</a></td>
+<td>00:25 to 00:40</td>
+<td><a href="../episodes/02-rules-of-the-road.html">02 Rules of the road: data rules and guidelines for AI use</a></td>
 <td>15</td>
-<td>Scenario cards. Track B learners lead the discussion</td>
+<td>Data rules scenario cards. Link back to this morning’s lecture and the 10.15 workshop data</td>
 </tr>
 <tr class="even">
-<td>00:45 to 00:55</td>
+<td>00:40 to 00:50</td>
 <td><a href="../episodes/03-prompt-anatomy.html">03 Anatomy of a good prompt</a></td>
 <td>10</td>
 <td>Live demo, see <a href="demo-script.html">demo-script.md</a>. Show the follow-up prompts on screen rather than running each one</td>
 </tr>
 <tr class="odd">
-<td>00:55 to 01:00</td>
+<td>00:50 to 00:55</td>
 <td><a href="../r/04-explore.html">04 Load and explore penguins</a></td>
 <td>5</td>
 <td>Include the <code>datasets::penguins</code> column-name check</td>
 </tr>
 <tr class="even">
-<td>01:00 to 01:10</td>
+<td>00:55 to 01:05</td>
 <td><a href="../r/05-wrangle.html">05 Wrangle with dplyr</a></td>
 <td>10</td>
 <td>Keep the base R cross-check</td>
 </tr>
 <tr class="odd">
-<td>01:10 to 01:20</td>
+<td>01:05 to 01:15</td>
 <td><a href="../r/06-visualise.html">06 Visualise with ggplot2</a></td>
 <td>10</td>
 <td>Learners often lose time on palette and size arguments</td>
 </tr>
 <tr class="even">
-<td>01:20 to 01:25</td>
+<td>01:15 to 01:25</td>
 <td><a href="../r/07-statistics.html">07 Statistics</a></td>
-<td>5</td>
-<td>Simpson’s paradox: the pooled slope, then the per-species slopes</td>
+<td>10</td>
+<td>Simpson’s paradox: the pooled slope, then the per-species slopes. Then ask an AI for confounders without sharing data</td>
 </tr>
 <tr class="odd">
 <td>01:25 to 01:30</td>
@@ -607,12 +607,13 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p><a href="../r/08-report.html">Episode 08, Assemble the Quarto report</a>, is an optional extra with no slot in the schedule. Point learners to it in episode 10 as the next step after the workshop. It reuses the disclosure statement from episode 01.</p>
-<p>Episodes 04 to 07 share 30 minutes of hands-on R, so keep the episode 03 demo short and let learners start typing.</p>
+<p>Episodes 04 to 07 share 35 minutes of hands-on R, so keep the episode 03 demo short and let learners start typing. Some learners used R for the first time this morning, so expect them to type slowly.</p>
+<p><strong>Helpers at the start.</strong> In the first 5 minutes, helpers walk the room and check that each laptop still runs R from the 10.15 session: RStudio opens, the packages load and <code>head(penguins)</code> prints. Fix problems at the desk, so episode 00 does not run over.</p>
 <section id="where-to-cut-when-you-run-late" class="level2">
 <h2 class="anchored" data-anchor-id="where-to-cut-when-you-run-late">Where to Cut When You Run Late</h2>
 <p>Cut in this order. Each cut saves time without removing the verification step, which the workshop depends on.</p>
 <ol type="1">
-<li><strong>Episode 02, scenario cards.</strong> Use three of the eight cards, not all eight. Choose Card 1 (the overnight session), Card 2 (the patient records) and Card 4 (the SSH key).</li>
+<li><strong>Episode 02, scenario cards.</strong> Use the three core cards marked in episode 02, not the full set. Do not cut the episode itself: its data rules apply for the rest of the day.</li>
 <li><strong>Episode 01, disclosure draft.</strong> Ask learners to write it after the session. Show one example in class.</li>
 <li><strong>Episode 03, follow-up prompts.</strong> Show one follow-up prompt, not all three.</li>
 <li><strong>Episode 06, plot styling.</strong> Accept the first readable plot. Leave palette and label changes for later.</li>

@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -552,6 +552,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#prompt" id="toc-prompt" class="nav-link" data-scroll-target="#prompt">Prompt</a></li>
   <li><a href="#check-it" id="toc-check-it" class="nav-link" data-scroll-target="#check-it">Check it</a></li>
   </ul></li>
+  <li><a href="#the-same-trap-in-disease-risk-data" id="toc-the-same-trap-in-disease-risk-data" class="nav-link" data-scroll-target="#the-same-trap-in-disease-risk-data">The Same Trap in Disease-Risk Data</a></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/MattBixley/ml103_r/blob/main/r/07-statistics.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/MattBixley/ml103_r/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -579,9 +580,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
+<p><strong>Time:</strong> 10 min · <strong>Track A</strong> (web AI) · <strong>Track B</strong> (agents, optional)</p>
 <p><strong>Questions</strong> - Why is a confident AI answer to a statistics question dangerous?</p>
-<p><strong>Objectives</strong> - Show Simpson’s paradox in the penguins data with <code>lm()</code>, and check the AI’s answer yourself.</p>
+<p><strong>Objectives</strong> - Show Simpson’s paradox in the penguins data with <code>lm()</code>, and check the AI’s answer yourself. - Ask an AI to suggest confounders for a disease-risk analysis without sharing any data, and judge its answer.</p>
 <p>An AI assistant makes statistical output easy to produce, not to interpret. The rule: <strong>if you cannot explain it, it does not go in the report.</strong></p>
 <section id="bill-length-and-bill-depth" class="level2">
 <h2 class="anchored" data-anchor-id="bill-length-and-bill-depth">Bill Length and Bill Depth</h2>
@@ -673,7 +674,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong></p>
+<p><strong>Agent extension (Track B, optional)</strong></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>Add a "07 Statistics" section to analysis.R with the overall and per-species</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>slopes of bill_depth_mm on bill_length_mm. Run the script. Acceptance: the</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>overall slope is negative and all three species slopes are positive.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -681,10 +682,28 @@ Tip
 </div>
 </section>
 </section>
+<section id="the-same-trap-in-disease-risk-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-same-trap-in-disease-risk-data">The Same Trap in Disease-Risk Data</h2>
+<!-- REVIEW: check with the morning presenters -->
+<p>The penguins showed a pooled estimate that disagrees with every within-group estimate. Disease-risk analyses can fall into the same statistical trap. In genetic disease-risk work, population structure and relatedness (for example, people who share whakapapa) can confound an association: the pooled estimate may reflect who is related to whom, not the effect you are trying to measure. Penguin species are not a stand-in for people or groups of people. The point is that the statistics fail in the same way.</p>
+<p>Think back to the disease-risk example from the 10.15 workshop.</p>
+<ol type="1">
+<li>On your own, list the variables or study features that could confound the association you estimated.</li>
+<li>Write a prompt that asks your AI assistant to suggest confounders. Describe the outcome, the exposure and the study design in words. Do not paste any data, names, records or output from the exemplar data set.</li>
+<li>Judge the answer against your list:
+<ul>
+<li>Did it mention population structure and relatedness, and say how to check for them?</li>
+<li>Which suggestions fit your analysis, and which are generic filler?</li>
+<li>What did it miss that you listed?</li>
+<li>Did it ask for, or assume, data you should not share?</li>
+</ul></li>
+</ol>
+</section>
 <section id="key-points" class="level2">
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
 <li>Pooling groups can reverse a relationship (Simpson’s paradox). Ask the AI about grouping and confounders, then fit both ways.</li>
+<li>Population structure and relatedness can confound a disease-risk association in the same way. Describe the analysis to the AI, never the data, and judge its list of confounders against your own.</li>
 <li>If you cannot explain a result, it does not go in the report.</li>
 </ul>
 <p>Next: <a href="../episodes/10-verify-wrap-up.html">10. Verify and wrap up</a>. If you have time afterwards, <a href="08-report.html">08. Quarto report</a> is an optional extra.</p>

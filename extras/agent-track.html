@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -555,7 +555,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#make-the-agent-run-and-check-its-own-work" id="toc-make-the-agent-run-and-check-its-own-work" class="nav-link" data-scroll-target="#make-the-agent-run-and-check-its-own-work">6. Make the Agent Run and Check Its Own Work</a></li>
   <li><a href="#review-the-diff" id="toc-review-the-diff" class="nav-link" data-scroll-target="#review-the-diff">7. Review the Diff</a></li>
   <li><a href="#use-git-commits-as-checkpoints" id="toc-use-git-commits-as-checkpoints" class="nav-link" data-scroll-target="#use-git-commits-as-checkpoints">8. Use Git Commits as Checkpoints</a></li>
-  <li><a href="#on-reannz-systems" id="toc-on-reannz-systems" class="nav-link" data-scroll-target="#on-reannz-systems">9. On REANNZ Systems</a></li>
   <li><a href="#a-session-checklist" id="toc-a-session-checklist" class="nav-link" data-scroll-target="#a-session-checklist">A Session Checklist</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/MattBixley/ml103_r/blob/main/extras/agent-track.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/MattBixley/ml103_r/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -583,12 +582,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This page is for after the workshop. It assumes you worked through the Track B <strong>Agent extension</strong> callouts and want to use a coding agent on your own R projects. The examples use Claude Code and the <code>ml103-penguins/</code> project, but the habits apply to any coding agent.</p>
+<p>This page is optional. It is for anyone with Claude Code access who wants to go further after the workshop, whether or not you tried the Track B <strong>Agent extension</strong> callouts in class. Nobody needs a Claude account for the workshop itself. The examples use Claude Code and the <code>ml103-penguins/</code> project, but the habits apply to any coding agent.</p>
 <p>Official documentation:</p>
 <ul>
 <li>Claude Code overview: <a href="https://docs.claude.com/en/docs/claude-code/overview" class="uri">https://docs.claude.com/en/docs/claude-code/overview</a></li>
-<li>Claude Code on Mahuika (REANNZ): <a href="https://docs.nesi.org.nz/Software/AI_Agents/Claude_Code_on_Mahuika/" class="uri">https://docs.nesi.org.nz/Software/AI_Agents/Claude_Code_on_Mahuika/</a></li>
-<li>REANNZ AI Agent Guidelines: <a href="https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/" class="uri">https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/</a></li>
 </ul>
 <p>Commands and keys change between versions. If something here does not match what you see, the official docs win.</p>
 <section id="run-claude-code-inside-your-rstudio-project" class="level2">
@@ -611,7 +608,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The agent reads files in this folder and sends their contents to an offshore provider. Keep only data you could publish in the project folder. Never point an agent at Māori data, health or personal data, ethics-restricted data or commercial data unless your data agreement and your institution explicitly allow it.</p>
+<p>The agent reads files in this folder and sends their contents to an offshore provider. Keep only data you could publish in the project folder. Never point an agent at whakapapa, genetic or health data, including this morning’s exemplar whakapapa and disease-risk data, unless the data’s kaitiaki explicitly agree. The same applies to other personal data, ethics-restricted data or commercial data: ask your supervisor first, and work from column descriptions or synthetic data instead. <!-- REVIEW: check with the morning presenters --></p>
 </div>
 </div>
 </section>
@@ -634,7 +631,7 @@ Warning
 <li><strong>Commands:</strong> do you know what the command does? <code>Rscript analysis.R</code> is harmless; <code>rm -rf figures/</code> is not.</li>
 <li><strong>Package installs:</strong> would you install this package yourself?</li>
 </ul>
-<p>You can pre-approve safe commands and block risky ones in <code>.claude/settings.json</code> (see the permissions section of the official docs, or run <code>/permissions</code>). The Mahuika page linked above gives a worked example: it allows <code>squeue --me</code>, <code>sacct -j</code> and <code>module</code>; asks for <code>make</code>, <code>sbatch</code>, <code>scancel</code>, <code>rm</code>, <code>find</code> and <code>du</code> (<code>find</code> and <code>du</code> can scan shared filesystems); and denies reading <code>~/.ssh/</code> and <code>~/.bashrc</code>.</p>
+<p>You can pre-approve safe commands and block risky ones in <code>.claude/settings.json</code> (see the permissions section of the official docs, or run <code>/permissions</code>). For example, you might allow <code>Rscript analysis.R</code>, ask before <code>rm</code>, and deny reading <code>~/.ssh/</code>.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -645,7 +642,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Do not use <code>--dangerously-skip-permissions</code>, auto mode, or any other mode that approves commands for you. On REANNZ systems this breaks the supervision rule. Anywhere else, it hands an agent your account with no checks.</p>
+<p>Do not use <code>--dangerously-skip-permissions</code>, auto mode, or any other mode that approves commands for you. It hands an agent your account with no checks.</p>
 </div>
 </div>
 </section>
@@ -695,20 +692,6 @@ Warning
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Before you start, show me `git status`. If there are uncommitted changes, stop and</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>ask me what to do.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Write the commit messages yourself, or read the agent’s suggested message before you accept it. Record AI help in the message if your group expects that (for example, “Summary table drafted with Claude Code, checked by hand”).</p>
-</section>
-<section id="on-reannz-systems" class="level2">
-<h2 class="anchored" data-anchor-id="on-reannz-systems">9. On REANNZ Systems</h2>
-<p>REANNZ has <a href="https://docs.nesi.org.nz/Announcements/AI_Agent_Rules/">rules for AI agents</a> on Mahuika. Episode 02 covers them; the practical steps are:</p>
-<ol type="1">
-<li>Install the REANNZ rules and skills once: <code>/opt/nesi/share/mahuika-agents/install.sh --skills</code>. This links <code>~/.claude/CLAUDE.md</code> to the REANNZ rules (or adds an import line to your existing file). Run <code>/context</code> in Claude Code to check the rules loaded.</li>
-<li><strong>Stay supervised.</strong> Run one session at a time, watch it, and quit Claude Code before you log out. Using <code>tmux</code> so a dropped connection does not kill the session is fine while you are there; leaving an agent running in <code>tmux</code> or under <code>nohup</code> after you log out is unsupervised and needs a service account.</li>
-<li><strong>No independent access.</strong> Never give an agent passwords, SSH keys or tokens.</li>
-<li><strong>No inbound tunnels or remote control</strong> (for example <code>/remote-control</code>).</li>
-<li><strong>Limit scope and load.</strong> Your own jobs and files only. Heavy work goes in batch jobs, not on the login node. No polling loops: check a job with <code>squeue --me</code> once, with minutes between checks, or chain jobs with <code>sbatch --dependency=afterok:&lt;jobid&gt;</code>.</li>
-<li><strong>You choose the project and approve every <code>sbatch</code>.</strong> The agent asks which project code to charge; it never guesses.</li>
-<li>Check generated commands against the docs. The REANNZ docs index for AI tools is <a href="https://docs.nesi.org.nz/llms.txt" class="uri">https://docs.nesi.org.nz/llms.txt</a>.</li>
-</ol>
-<p>REANNZ does not support third-party AI tools. If the agent gets something wrong, REANNZ support can help with the cluster, not with the agent.</p>
 </section>
 <section id="a-session-checklist" class="level2">
 <h2 class="anchored" data-anchor-id="a-session-checklist">A Session Checklist</h2>

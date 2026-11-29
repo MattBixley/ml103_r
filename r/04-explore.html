@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -579,12 +579,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
+<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) · <strong>Track B</strong> (agents, optional)</p>
 <p><strong>Questions</strong> - How do I make sure the AI uses the right dataset and column names?</p>
 <p><strong>Objectives</strong> - Paste <code>glimpse()</code> output into a prompt so the AI sees the real column names. - Check AI-written code against base R (<code>nrow()</code>, <code>table()</code>, <code>is.na()</code>).</p>
 <section id="explore-the-data" class="level2">
 <h2 class="anchored" data-anchor-id="explore-the-data">Explore the Data</h2>
-<p>In your <code>ml103-penguins</code> RStudio Project, create <code>analysis.R</code> (you will add to it in episodes 04 to 07). Run <code>library(tidyverse)</code>, then <code>library(palmerpenguins)</code>, then <code>glimpse(penguins)</code>, and keep the output on screen.</p>
+<p>In your <code>ml103-penguins</code> RStudio Project, create <code>analysis.R</code> (you will add to it in episodes 04 to 07). Run <code>library(tidyverse)</code>, then <code>library(palmerpenguins)</code>, then <code>glimpse(penguins)</code>, and keep the output on screen. These are the same R skills you used this morning, now with an AI helper. The penguins are open data with no people in them, which is why we use them.</p>
+<!-- REVIEW: check with the morning presenters -->
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -595,7 +596,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Paste code, error messages and <code>glimpse()</code> output into a web AI. Do not paste real research data. The penguins data are public, which is why we use them.</p>
+<p>Paste code, error messages and <code>glimpse()</code> output into a web AI. Do not paste real data from your internship project, and never whakapapa, genetic or health data, including this morning’s exemplar data.</p>
 </div>
 </div>
 <section id="prompt-a-better-version" class="level3">

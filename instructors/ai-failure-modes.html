@@ -355,7 +355,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -524,6 +524,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#truncated-code-in-ai-mode" id="toc-truncated-code-in-ai-mode" class="nav-link" data-scroll-target="#truncated-code-in-ai-mode">Truncated Code in AI Mode</a></li>
   <li><a href="#confidently-wrong-explanations" id="toc-confidently-wrong-explanations" class="nav-link" data-scroll-target="#confidently-wrong-explanations">Confidently Wrong Explanations</a></li>
   <li><a href="#outdated-quarto-and-r-markdown-yaml" id="toc-outdated-quarto-and-r-markdown-yaml" class="nav-link" data-scroll-target="#outdated-quarto-and-r-markdown-yaml">Outdated Quarto and R Markdown YAML</a></li>
+  <li><a href="#invented-claims-about-population-groups" id="toc-invented-claims-about-population-groups" class="nav-link" data-scroll-target="#invented-claims-about-population-groups">Invented Claims About Population Groups</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/MattBixley/ml103_r/blob/main/instructors/ai-failure-modes.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/MattBixley/ml103_r/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -618,6 +619,11 @@ ul.task-list li input[type="checkbox"] {
 <td>YAML that renders in an old format or fails to render</td>
 <td>Episode 08</td>
 </tr>
+<tr class="even">
+<td><a href="#invented-claims-about-population-groups">Invented claims about population groups</a></td>
+<td>A confident statement about disease risk or traits in Māori or another group, with no source</td>
+<td>Episodes 02, 07</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -676,6 +682,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="outdated-quarto-and-r-markdown-yaml">Outdated Quarto and R Markdown YAML</h2>
 <p><strong>What happens.</strong> Older R Markdown templates use <code>output: html_document</code> in the YAML header. A Quarto document uses a <code>format:</code> key, and its YAML options differ from R Markdown. An AI assistant may mix the two, which produces a report that fails to render or renders without the options learners expect.</p>
 <p><strong>Teaching moment.</strong> In episode 08, ask learners to check the YAML header against the Quarto documentation before they render. Point out that <code>quarto render penguins_report.qmd</code> reads the header, so one wrong key can change the whole report.</p>
+</section>
+<section id="invented-claims-about-population-groups" class="level2">
+<h2 class="anchored" data-anchor-id="invented-claims-about-population-groups">Invented Claims About Population Groups</h2>
+<!-- REVIEW: check with the morning presenters -->
+<p><strong>What happens.</strong> An AI assistant may invent or overgeneralise a claim about Māori or another population group, for example that a group has a higher risk of a disease, or that a trait is “genetic” in that group. The claim often has no source, mixes up ethnicity with ancestry or whakapapa, or treats a whole group as one. It can also repeat bias from its training data. Interns who heard about disease-risk prediction this morning may be tempted to ask an AI to explain or extend those results.</p>
+<p><strong>Teaching moment.</strong> Treat any AI statement about a population group as unverified until a cited, peer-reviewed source supports it, and check the source exists and says what the AI claims. Ask the AI where the claim comes from, and whether it applies to individuals or only to group averages. In episode 02, raise it with Card 4 (an AI-generated “fact” about a population group), one of the three core cards. In episode 07, link it to confounding: a difference between groups can come from population structure, relatedness or other confounders, not from group membership itself. Do not paste whakapapa, genetic or health data into the AI to test a claim. Refer interns back to their supervisor and the data’s kaitiaki instead.</p>
 
 
 </section>

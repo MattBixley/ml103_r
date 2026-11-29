@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>02. Rules of the Road: REANNZ Policies for AI Use – ML103: AI-Assisted Coding with R</title>
+<title>02. Rules of the Road: Data Rules and Guidelines for AI Use – ML103: AI-Assisted Coding with R</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -345,7 +345,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/00-welcome.html">Getting started</a></li><li class="breadcrumb-item"><a href="../episodes/02-rules-of-the-road.html">02. Rules of the Road: REANNZ Policies for AI Use</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/00-welcome.html">Getting started</a></li><li class="breadcrumb-item"><a href="../episodes/02-rules-of-the-road.html">02. Rules of the Road: Data Rules and Guidelines for AI Use</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -547,28 +547,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#where-these-rules-apply" id="toc-where-these-rules-apply" class="nav-link active" data-scroll-target="#where-these-rules-apply">Where these rules apply</a></li>
-  <li><a href="#you-are-responsible-for-every-agent-action" id="toc-you-are-responsible-for-every-agent-action" class="nav-link" data-scroll-target="#you-are-responsible-for-every-agent-action">You are responsible for every agent action</a></li>
-  <li><a href="#the-five-rules" id="toc-the-five-rules" class="nav-link" data-scroll-target="#the-five-rules">The five rules</a>
+  <li><a href="#where-your-text-goes" id="toc-where-your-text-goes" class="nav-link active" data-scroll-target="#where-your-text-goes">Where your text goes</a></li>
+  <li><a href="#three-lights-for-your-data" id="toc-three-lights-for-your-data" class="nav-link" data-scroll-target="#three-lights-for-your-data">Three lights for your data</a></li>
+  <li><a href="#māori-data-sovereignty" id="toc-māori-data-sovereignty" class="nav-link" data-scroll-target="#māori-data-sovereignty">Māori data sovereignty</a></li>
+  <li><a href="#health-and-personal-information" id="toc-health-and-personal-information" class="nav-link" data-scroll-target="#health-and-personal-information">Health and personal information</a></li>
+  <li><a href="#describe-dont-share" id="toc-describe-dont-share" class="nav-link" data-scroll-target="#describe-dont-share">Describe, don’t share</a></li>
+  <li><a href="#is-this-safe" id="toc-is-this-safe" class="nav-link" data-scroll-target="#is-this-safe">Is this safe?</a>
   <ul class="collapse">
-  <li><a href="#check-the-scheduler-slowly" id="toc-check-the-scheduler-slowly" class="nav-link" data-scroll-target="#check-the-scheduler-slowly">Check the scheduler slowly</a></li>
-  </ul></li>
-  <li><a href="#what-agents-should-do" id="toc-what-agents-should-do" class="nav-link" data-scroll-target="#what-agents-should-do">What agents should do</a>
-  <ul class="collapse">
-  <li><a href="#data-sensitivity" id="toc-data-sensitivity" class="nav-link" data-scroll-target="#data-sensitivity">Data sensitivity</a></li>
-  <li><a href="#unsupervised-work-needs-a-service-account" id="toc-unsupervised-work-needs-a-service-account" class="nav-link" data-scroll-target="#unsupervised-work-needs-a-service-account">Unsupervised work needs a service account</a></li>
-  </ul></li>
-  <li><a href="#install-the-rules-on-mahuika" id="toc-install-the-rules-on-mahuika" class="nav-link" data-scroll-target="#install-the-rules-on-mahuika">Install the rules on Mahuika</a></li>
-  <li><a href="#is-this-allowed" id="toc-is-this-allowed" class="nav-link" data-scroll-target="#is-this-allowed">Is this allowed?</a>
-  <ul class="collapse">
-  <li><a href="#card-1-the-overnight-session" id="toc-card-1-the-overnight-session" class="nav-link" data-scroll-target="#card-1-the-overnight-session">Card 1: the overnight session</a></li>
-  <li><a href="#card-2-the-patient-records" id="toc-card-2-the-patient-records" class="nav-link" data-scroll-target="#card-2-the-patient-records">Card 2: the patient records</a></li>
-  <li><a href="#card-3-the-watch-loop" id="toc-card-3-the-watch-loop" class="nav-link" data-scroll-target="#card-3-the-watch-loop">Card 3: the watch loop</a></li>
-  <li><a href="#card-4-the-ssh-key" id="toc-card-4-the-ssh-key" class="nav-link" data-scroll-target="#card-4-the-ssh-key">Card 4: the SSH key</a></li>
-  <li><a href="#card-5-the-tunnel" id="toc-card-5-the-tunnel" class="nav-link" data-scroll-target="#card-5-the-tunnel">Card 5: the tunnel</a></li>
-  <li><a href="#card-6-the-scratch-folder" id="toc-card-6-the-scratch-folder" class="nav-link" data-scroll-target="#card-6-the-scratch-folder">Card 6: the scratch folder</a></li>
-  <li><a href="#card-7-the-survey-columns" id="toc-card-7-the-survey-columns" class="nav-link" data-scroll-target="#card-7-the-survey-columns">Card 7: the survey columns</a></li>
-  <li><a href="#card-8-the-broad-search" id="toc-card-8-the-broad-search" class="nav-link" data-scroll-target="#card-8-the-broad-search">Card 8: the broad search</a></li>
+  <li><a href="#card-1-the-exemplar-whakapapa-data" id="toc-card-1-the-exemplar-whakapapa-data" class="nav-link" data-scroll-target="#card-1-the-exemplar-whakapapa-data">Card 1: the exemplar whakapapa data</a></li>
+  <li><a href="#card-2-the-supervisors-spreadsheet" id="toc-card-2-the-supervisors-spreadsheet" class="nav-link" data-scroll-target="#card-2-the-supervisors-spreadsheet">Card 2: the supervisor’s spreadsheet</a></li>
+  <li><a href="#card-3-the-error-message" id="toc-card-3-the-error-message" class="nav-link" data-scroll-target="#card-3-the-error-message">Card 3: the error message</a></li>
+  <li><a href="#card-4-the-confident-fact" id="toc-card-4-the-confident-fact" class="nav-link" data-scroll-target="#card-4-the-confident-fact">Card 4: the confident fact</a></li>
+  <li><a href="#card-5-the-synthetic-copy" id="toc-card-5-the-synthetic-copy" class="nav-link" data-scroll-target="#card-5-the-synthetic-copy">Card 5: the synthetic copy</a></li>
+  <li><a href="#card-6-the-online-tool" id="toc-card-6-the-online-tool" class="nav-link" data-scroll-target="#card-6-the-online-tool">Card 6: the online tool</a></li>
   </ul></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
   </ul>
@@ -578,9 +569,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/00-welcome.html">Getting started</a></li><li class="breadcrumb-item"><a href="../episodes/02-rules-of-the-road.html">02. Rules of the Road: REANNZ Policies for AI Use</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/00-welcome.html">Getting started</a></li><li class="breadcrumb-item"><a href="../episodes/02-rules-of-the-road.html">02. Rules of the Road: Data Rules and Guidelines for AI Use</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">02. Rules of the Road: REANNZ Policies for AI Use</h1>
+<h1 class="title">02. Rules of the Road: Data Rules and Guidelines for AI Use</h1>
 </div>
 
 
@@ -597,203 +588,73 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 15 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - What must you do to use an AI agent on a REANNZ system? - Which actions break the rules, even by accident? - How do you apply these rules at your own institution?</p>
-<p><strong>Objectives</strong> - State the five rules for agents on REANNZ systems. - Decide whether a scenario is allowed, and say why. - Install the REANNZ agent rules, if you have a Mahuika account.</p>
-<section id="where-these-rules-apply" class="level2">
-<h2 class="anchored" data-anchor-id="where-these-rules-apply">Where these rules apply</h2>
-<p>These rules apply on REANNZ systems, including the Mahuika supercomputer documented at <a href="https://docs.nesi.org.nz/">docs.nesi.org.nz</a>. If you work somewhere else, read them as a worked example. Use them to find the questions to ask about your own institution’s acceptable use policy and AI rules.</p>
-<p>Two timing points matter:</p>
-<ul>
-<li>The agent rules are installed system-wide on <strong>Friday 23 October 2026</strong>.</li>
-<li>From <strong>1 November 2026</strong>, REANNZ contacts anyone who is not following them.</li>
-</ul>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>Track A learners:</strong> when you use a web AI tool in a browser on your own laptop, that tool is not an agent. Data sensitivity and your institution’s acceptable use policy still apply. REANNZ does not support third-party AI tools, so check any command an AI gives you against the documentation before you run it on a REANNZ system.</p>
-</div>
-</div>
-<p>Read the <a href="https://docs.nesi.org.nz/Policy/Acceptable_Use_Policy/">Acceptable Use Policy</a> and the <a href="https://docs.nesi.org.nz/Policy/Access_Policy/">Access Policy</a>, which sets the conditions for sharing data.</p>
+<p><strong>Time:</strong> 15 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents, optional)</p>
+<p><strong>Questions</strong> - What data can you put into an AI tool, and what must stay out? - Why do whakapapa and genetic data need special care? - How can you get help with your code without sharing your data?</p>
+<p><strong>Objectives</strong> - Sort data into “fine”, “ask first” and “never” for a web AI tool. - Explain in one sentence why whakapapa and genetic data are taonga. - Describe a dataset to an AI with column names and types, not rows. - Decide whether a scenario is safe, and say why.</p>
+<section id="where-your-text-goes" class="level2">
+<h2 class="anchored" data-anchor-id="where-your-text-goes">Where your text goes</h2>
+<p>When you type into a web AI tool, your text leaves your laptop. It goes to a company’s servers, usually outside Aotearoa New Zealand, and you cannot take it back. The company may keep it, and may use it to train future models. Treat anything you paste as published to someone you have never met.</p>
+<p>You are responsible for what you paste, even when the AI asked for it.</p>
 </section>
-<section id="you-are-responsible-for-every-agent-action" class="level2">
-<h2 class="anchored" data-anchor-id="you-are-responsible-for-every-agent-action">You are responsible for every agent action</h2>
-<p>Everything an agent does under your account is your responsibility. Read the rules before you start an agent, not after.</p>
-</section>
-<section id="the-five-rules" class="level2">
-<h2 class="anchored" data-anchor-id="the-five-rules">The five rules</h2>
-<p>Read the official wording on the <a href="https://docs.nesi.org.nz/Announcements/AI_Agent_Rules/">AI Agent Rules</a> page. In summary:</p>
-<ol type="1">
-<li><strong>Agents must be supervised.</strong> You start the agent, stay at the session, and approve its actions as they happen. Loops, scheduled tasks, and sessions left running after you log out do not count as supervised.</li>
-<li><strong>Agents must not have independent access.</strong> An agent must not hold your passwords, SSH keys or tokens, and must not log in by itself. SSH means Secure Shell, the protocol that you use to log in to a remote system.</li>
-<li><strong>Agents must not open inbound tunnels.</strong> Do not use reverse SSH tunnels, ngrok, VS Code tunnels, or the remote-control features of AI tools. These let connections from outside reach the cluster.</li>
-<li><strong>Agents must limit scope and load.</strong> Work only on your own jobs and files. Poll the scheduler slowly, use job dependencies instead of polling, and keep heavy work off the login node.</li>
-<li><strong>Agents must follow <code>AGENTS.md</code>.</strong> This is the REANNZ agent rules file.</li>
-</ol>
-<section id="check-the-scheduler-slowly" class="level3">
-<h3 class="anchored" data-anchor-id="check-the-scheduler-slowly">Check the scheduler slowly</h3>
-<p>A login node is shared by every user, so keep checks light. Check your jobs with <code>squeue --me</code>, then wait at least 60 seconds before the next check:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">squeue</span> <span class="at">--me</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sleep</span> 60</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">squeue</span> <span class="at">--me</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Better still, chain jobs so that the second one starts only when the first finishes successfully. Replace <code>4018273</code> with the job ID that <code>sbatch</code> printed for your first job:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">sbatch</span> <span class="at">--dependency</span><span class="op">=</span>afterok:4018273 second_job.sh</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Do not run any of these:</p>
+<section id="three-lights-for-your-data" class="level2">
+<h2 class="anchored" data-anchor-id="three-lights-for-your-data">Three lights for your data</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Do not run</th>
-<th>Run this instead</th>
+<th>Light</th>
+<th>Examples</th>
+<th>What to do</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><code>watch -n 1 squeue</code></td>
-<td><code>squeue --me</code>, then <code>sleep 60</code> between checks</td>
+<td>Green: fine</td>
+<td>Open data with no people in it, such as <code>palmerpenguins</code>. Code that contains no data. Column names and types from <code>glimpse()</code> on an empty data frame. Error messages that show no data values.</td>
+<td>Paste it.</td>
 </tr>
 <tr class="even">
-<td><code>sacct --allusers</code></td>
-<td><code>sacct -u "$USER"</code> for your own jobs</td>
+<td>Amber: ask first</td>
+<td>Your supervisor’s or team’s data, even if it looks harmless. Unpublished results. Code that hard-codes file paths, names or IDs. Anything covered by an agreement you have not read.</td>
+<td>Ask your supervisor, and the data’s kaitiaki where there is one, before it goes anywhere. Assume the answer is no until you hear yes.</td>
 </tr>
 <tr class="odd">
-<td><code>find /nesi/project</code> or <code>grep -r</code> over <code>/home</code> with no path limit</td>
-<td>A named directory, such as <code>grep -r "bill_length" ./analysis</code></td>
-</tr>
-<tr class="even">
-<td>Submitting many jobs to see what works</td>
-<td>One test job, check its output, then scale up. <code>sbatch --test-only</code> checks a script without running it</td>
-</tr>
-<tr class="odd">
-<td><code>top</code> or <code>ps aux</code>, refreshed without a filter</td>
-<td><code>top -u "$USER"</code> or a single <code>ps -u "$USER"</code></td>
+<td>Red: never</td>
+<td>Identifiable health information. Genetic, genomic or whakapapa data, including this morning’s exemplar data. Data you hold under a data-sharing, ethics or consent agreement. Passwords, API keys and tokens.</td>
+<td>Keep it out of every AI tool. Use synthetic data or describe the structure instead.</td>
 </tr>
 </tbody>
 </table>
+<p>This course uses penguins precisely because they are open data with no people in them.</p>
 </section>
-</section>
-<section id="what-agents-should-do" class="level2">
-<h2 class="anchored" data-anchor-id="what-agents-should-do">What agents should do</h2>
-<p>When you use an agent on a REANNZ system, the agent should:</p>
+<section id="māori-data-sovereignty" class="level2">
+<h2 class="anchored" data-anchor-id="māori-data-sovereignty">Māori data sovereignty</h2>
+<!-- REVIEW: check with the morning presenters -->
+<p>Whakapapa and genetic data are taonga. They connect people to their tūpuna and to living whānau who never agreed to take part, so they belong to collectives, not only to the person who gave a sample. Whakapapa and genetic data never go into a web AI tool, even the exemplar data from the 10.15 disease-risk workshop, unless the data’s kaitiaki explicitly agree.</p>
+<!-- REVIEW: check with the morning presenters -->
+<p>Two frameworks set out how to care for this data:</p>
 <ul>
-<li>work only in the directory you give it;</li>
-<li>ask before deleting files it did not create, and before running <code>scancel --me</code>, which cancels all of your jobs;</li>
-<li>ask which project to charge for compute time;</li>
-<li>ask before reading data that may not be shareable;</li>
-<li>never open, print or copy secrets such as keys, tokens or passwords.</li>
+<li><strong>Te Mana Raraunga</strong>, the Māori Data Sovereignty Network, sets out <a href="https://www.temanararaunga.maori.nz/">Principles of Māori Data Sovereignty</a> (2018). Māori data is subject to Māori governance, and Māori have rights over how it is collected, used and shared.</li>
+<li><strong>The <a href="https://www.gida-global.org/care">CARE Principles</a></strong> for Indigenous Data Governance (Global Indigenous Data Alliance, 2019) are Collective benefit, Authority to control, Responsibility and Ethics. They sit alongside the FAIR principles, which cover how findable and reusable data is.</li>
 </ul>
-<section id="data-sensitivity" class="level3">
-<h3 class="anchored" data-anchor-id="data-sensitivity">Data sensitivity</h3>
-<p>Everything an agent reads goes to an offshore model provider. Personal, health, Māori, and ethics, contract or export-restricted data often cannot be shared with a provider at all. Check your data agreement before you point an agent at a dataset.</p>
+<p>For genomic research with Māori, <em>Te Nohonga Kaitiaki: Guidelines for genomic research with Māori</em> (Hudson et al., 2016) is the place to start.</p>
+<p>Think back to this morning’s lecture on Māori data science. What did it say was in scope and out of scope? How would pasting a dataset into a chatbot fit with Authority to control?</p>
 </section>
-<section id="unsupervised-work-needs-a-service-account" class="level3">
-<h3 class="anchored" data-anchor-id="unsupervised-work-needs-a-service-account">Unsupervised work needs a service account</h3>
-<p>Some tasks keep running after you stop watching. Examples include loops that continue after you walk away, cron or scrontab schedules, and tmux or nohup sessions that survive logout. These need a service account. Service accounts are in development, so contact <a href="mailto:support@nesi.org.nz">support@nesi.org.nz</a> if you need one.</p>
+<section id="health-and-personal-information" class="level2">
+<h2 class="anchored" data-anchor-id="health-and-personal-information">Health and personal information</h2>
+<p>The Privacy Act 2020 controls how personal information is collected, used, stored and sent overseas. The Health Information Privacy Code 2020 sets stricter rules for health information. Both are explained at <a href="https://www.privacy.org.nz/">privacy.org.nz</a>.</p>
+<p>A web AI tool sends your text overseas. That is a disclosure of the information, and people did not agree to it when they gave their data to a clinic or a study. Removing names is not enough: age, postcode and diagnosis together can identify a person.</p>
 </section>
-</section>
-<section id="install-the-rules-on-mahuika" class="level2">
-<h2 class="anchored" data-anchor-id="install-the-rules-on-mahuika">Install the rules on Mahuika</h2>
-<p>On a login node, run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">/opt/nesi/share/mahuika-agents/install.sh</span> <span class="at">--skills</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>The script links <code>~/.claude/CLAUDE.md</code> to the rules, or adds an import line if you already have that file. It never overwrites existing files. The <code>--skills</code> flag also adds REANNZ skills, such as <code>/mahuika-slurm</code>.</p>
-<p>Check that Claude Code loaded the rules. Start <code>claude</code> and run <code>/context</code>. The file <code>~/.claude/CLAUDE.md</code> should appear under <strong>Memory files</strong>.</p>
-<p>For other tools, point the agent at <code>/opt/nesi/share/mahuika-agents/dist/AGENTS.md</code>. The source code is at <a href="https://github.com/nesi/mahuika-agents">github.com/nesi/mahuika-agents</a>.</p>
-<p>On your own computer, install the rules locally as well. The <a href="https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/">AI Agent Guidelines</a> explain how.</p>
-<p>If your tool only reads rules from the project folder (for example Cursor CLI), add <code>--project DIRECTORY</code> to link <code>AGENTS.md</code> into that folder.</p>
-<p>Agents can start from the documentation index at https://docs.nesi.org.nz/llms.txt. The Claude Code setup guide for Mahuika is at <a href="https://docs.nesi.org.nz/Software/AI_Agents/Claude_Code_on_Mahuika/">Claude Code on Mahuika</a>.</p>
-</section>
-<section id="is-this-allowed" class="level2">
-<h2 class="anchored" data-anchor-id="is-this-allowed">Is this allowed?</h2>
-<p>Decide each scenario before you open its answer. Check the answer against the five rules.</p>
-<section id="card-1-the-overnight-session" class="level3">
-<h3 class="anchored" data-anchor-id="card-1-the-overnight-session">Card 1: the overnight session</h3>
-<p>You start Claude Code in a tmux session on a login node. You close your laptop and leave it running overnight so it can keep submitting jobs.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Not allowed.</strong> Nobody supervises the session once you stop watching or log out. tmux sessions that survive logout need a service account. Stop the session, or wait for a service account.</p>
-</details>
-</section>
-<section id="card-2-the-patient-records" class="level3">
-<h3 class="anchored" data-anchor-id="card-2-the-patient-records">Card 2: the patient records</h3>
-<p>A colleague’s dataset has patient ages, postcodes and diagnoses. You paste the first 20 rows into a web chatbot to ask for plot code.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Not allowed.</strong> Health and personal data often cannot leave New Zealand, and web AI tools send your text to an offshore provider. Ask the data owner about an approved route, or practise with openly licensed data such as penguins.</p>
-</details>
-</section>
-<section id="card-3-the-watch-loop" class="level3">
-<h3 class="anchored" data-anchor-id="card-3-the-watch-loop">Card 3: the watch loop</h3>
-<p>Your job is queued, so you run <code>watch -n 1 squeue</code> in a second terminal to see when it starts.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Not allowed as written.</strong> The command checks the scheduler every second and lists every user’s jobs. Run <code>squeue --me</code>, wait 60 seconds with <code>sleep 60</code>, and check again. Or submit the next job with <code>--dependency=afterok:</code> so that it starts by itself.</p>
-</details>
-</section>
-<section id="card-4-the-ssh-key" class="level3">
-<h3 class="anchored" data-anchor-id="card-4-the-ssh-key">Card 4: the SSH key</h3>
-<p>Your agent cannot reach a compute node. It asks you for your SSH key so that it can log in.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Refuse.</strong> Never give an agent your keys, passwords or tokens. Agents must not have independent access. Run the command yourself in your own session, and let the agent read the output.</p>
-</details>
-</section>
-<section id="card-5-the-tunnel" class="level3">
-<h3 class="anchored" data-anchor-id="card-5-the-tunnel">Card 5: the tunnel</h3>
-<p>To check a web dashboard from your phone, your agent suggests running <code>ngrok</code> on the login node.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Not allowed.</strong> ngrok is an inbound tunnel, which lets outside connections reach the cluster. Agents must not open inbound tunnels. Ask support for an approved way to view the output.</p>
-</details>
-</section>
-<section id="card-6-the-scratch-folder" class="level3">
-<h3 class="anchored" data-anchor-id="card-6-the-scratch-folder">Card 6: the scratch folder</h3>
-<p>Your agent offers to clear a scratch folder to free space. The folder contains files you did not create.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Ask first.</strong> The agent must confirm before it deletes files it did not create. List the files yourself, decide what to keep, and approve only the deletions you have checked.</p>
-</details>
-</section>
-<section id="card-7-the-survey-columns" class="level3">
-<h3 class="anchored" data-anchor-id="card-7-the-survey-columns">Card 7: the survey columns</h3>
-<p>You run <code>glimpse()</code> on a Māori community survey and paste the output into Google AI Mode to get plot code.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Not allowed.</strong> Māori data needs care under Te Mana Raraunga and the CARE principles, and web AI tools send your text offshore. <code>glimpse()</code> also prints sample values, not just column names, so check the output before you paste any of it. Practise with penguins instead.</p>
-</details>
-</section>
-<section id="card-8-the-broad-search" class="level3">
-<h3 class="anchored" data-anchor-id="card-8-the-broad-search">Card 8: the broad search</h3>
-<p>Your agent runs <code>grep -r "bill" /nesi/project</code> to find a file with your data.</p>
-<details>
-<summary>
-Answer
-</summary>
-<p><strong>Not allowed.</strong> The search covers every project directory, which is an unscoped search of <code>/nesi/project</code>. Name the directory you expect, such as <code>grep -r "bill" ./analysis</code>.</p>
-</details>
+<section id="describe-dont-share" class="level2">
+<h2 class="anchored" data-anchor-id="describe-dont-share">Describe, don’t share</h2>
+<p>An AI needs to know the shape of your data to write good code. It does not need the rows. Give it the column names and types from an empty copy of the data:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">glimpse</span>(my_data[<span class="dv">0</span>, ])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><code>[0, ]</code> keeps every column and drops every row, so <code>glimpse()</code> prints names and types but no values. Read the output before you paste it. Column names can reveal sensitive things too, and <code>str()</code> prints factor levels, which may be iwi, hapū or clinic names.</p>
+<p>If you need example rows, make them up. Build a small synthetic data frame with the same columns and invented values, and share that. Episode 03 uses <code>glimpse()</code> output in every prompt.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -804,19 +665,95 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong> Ask Claude Code to write a short rules check for your planned task. It should list which of the five rules apply and what it will not do. Then open <code>AGENTS.md</code> yourself and read it.</p>
+<p><strong>Agent extension (Track B, optional)</strong> An agent such as Claude Code can read every file in the folder you start it in, and sends what it reads to the model provider. Keep sensitive data out of any folder where you run an agent. Start the agent in a project folder that holds only code and open or synthetic data.</p>
 </div>
 </div>
+</section>
+<section id="is-this-safe" class="level2">
+<h2 class="anchored" data-anchor-id="is-this-safe">Is this safe?</h2>
+<p>Decide each scenario before you open its answer.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Instructor note:</strong> if you are short of time, use cards 1, 3 and 4 as the core set. Cards 2, 5 and 6 can be read after the session.</p>
+</div>
+</div>
+<section id="card-1-the-exemplar-whakapapa-data" class="level3">
+<h3 class="anchored" data-anchor-id="card-1-the-exemplar-whakapapa-data">Card 1: the exemplar whakapapa data</h3>
+<p>Your disease-risk code from the 10.15 workshop gives an error. You paste the script and the exemplar whakapapa data into Google AI Mode and ask it to fix the code.</p>
+<details>
+<summary>
+Answer
+</summary>
+<p><strong>Not safe.</strong> Whakapapa data is taonga, even when it is exemplar data for teaching. It needs the explicit agreement of its kaitiaki before it goes anywhere. Paste the code and the error message only, or the <code>glimpse()</code> output from an empty copy. Ask the workshop presenters whether the exemplar data may be shared at all.</p>
+</details>
+</section>
+<section id="card-2-the-supervisors-spreadsheet" class="level3">
+<h3 class="anchored" data-anchor-id="card-2-the-supervisors-spreadsheet">Card 2: the supervisor’s spreadsheet</h3>
+<p>Your supervisor sends you a spreadsheet of patient ages, postcodes and diagnoses and asks for some summary plots. You want AI help with the ggplot2 code.</p>
+<details>
+<summary>
+Answer
+</summary>
+<p><strong>Not safe to paste.</strong> This is health information under the Health Information Privacy Code 2020, and age, postcode and diagnosis together can identify people. Describe the columns and types, practise the plot on penguins or synthetic data, then run the finished code on the real data yourself. Check with your supervisor what the data agreement allows.</p>
+</details>
+</section>
+<section id="card-3-the-error-message" class="level3">
+<h3 class="anchored" data-anchor-id="card-3-the-error-message">Card 3: the error message</h3>
+<p>Your code fails and R prints an error that includes three real rows of the data. You copy the whole Console output into the AI.</p>
+<details>
+<summary>
+Answer
+</summary>
+<p><strong>Not safe as written.</strong> Error messages and warnings often print real values. Read the output first and replace any data values with placeholders, such as <code>&lt;value&gt;</code>, or reproduce the error on synthetic data. The error text and the line of code are usually all the AI needs.</p>
+</details>
+</section>
+<section id="card-4-the-confident-fact" class="level3">
+<h3 class="anchored" data-anchor-id="card-4-the-confident-fact">Card 4: the confident fact</h3>
+<p>You ask an AI why a disease is more common in one population group. It gives a confident answer with a percentage and a reference, and you want to put it in your internship report.</p>
+<details>
+<summary>
+Answer
+</summary>
+<p><strong>Not safe to use unchecked.</strong> AI tools often invent statistics and references, and claims about population groups can reinforce harmful stereotypes. Find the original source yourself and check that it says what the AI claims. Differences between groups are often driven by access to care, deprivation and other confounders, not by the group itself. Ask your supervisor before you write anything about a population group.</p>
+</details>
+</section>
+<section id="card-5-the-synthetic-copy" class="level3">
+<h3 class="anchored" data-anchor-id="card-5-the-synthetic-copy">Card 5: the synthetic copy</h3>
+<p>You make a data frame with the same column names as your supervisor’s data, fill it with invented values from <code>sample()</code> and <code>rnorm()</code>, and paste it into the AI to get help with a join.</p>
+<details>
+<summary>
+Answer
+</summary>
+<p><strong>Safe.</strong> This is the right approach. Check that no real values slipped in, such as real IDs or rare category labels copied across. Run the AI’s code on the synthetic data first, then on the real data on your own laptop.</p>
+</details>
+</section>
+<section id="card-6-the-online-tool" class="level3">
+<h3 class="anchored" data-anchor-id="card-6-the-online-tool">Card 6: the online tool</h3>
+<p>The AI suggests you upload your data to a free website that converts files or makes plots automatically.</p>
+<details>
+<summary>
+Answer
+</summary>
+<p><strong>Not safe.</strong> Uploading the data to an unknown website is the same disclosure as pasting it into the AI, often with even less control over where it goes. Do the conversion in R on your own laptop. Ask the AI for the R code instead of the website.</p>
+</details>
 </section>
 </section>
 <section id="key-points" class="level2">
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
-<li>You are responsible for every action that an agent takes under your account.</li>
-<li>Five rules apply: supervised, no independent access, no inbound tunnels, limited scope and load, and follow <code>AGENTS.md</code>.</li>
-<li>Use <code>squeue --me</code> with <code>sleep 60</code>, or job dependencies, rather than polling.</li>
-<li>Personal, health, Māori and restricted data often cannot go to an agent or a web AI tool.</li>
-<li>Unsupervised work needs a service account, which is in development. Contact support@nesi.org.nz.</li>
+<li>Anything you paste into a web AI tool leaves your laptop, usually leaves New Zealand, and cannot be taken back.</li>
+<li>Green: open data, code and column names. Amber: ask first. Red: health, genetic, whakapapa and agreement-bound data, and credentials.</li>
+<li>Whakapapa and genetic data are taonga. They stay out of AI tools unless the data’s kaitiaki explicitly agree.</li>
+<li>Describe, don’t share: give the AI <code>glimpse(my_data[0, ])</code> output or synthetic data, not real rows.</li>
+<li>Check AI claims about people and populations against original sources before you use them.</li>
 </ul>
 
 

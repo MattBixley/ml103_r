@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -547,7 +547,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#verification-checklist" id="toc-verification-checklist" class="nav-link active" data-scroll-target="#verification-checklist">Verification checklist</a></li>
+  <li><a href="#your-day-in-one-line" id="toc-your-day-in-one-line" class="nav-link active" data-scroll-target="#your-day-in-one-line">Your day in one line</a></li>
+  <li><a href="#verification-checklist" id="toc-verification-checklist" class="nav-link" data-scroll-target="#verification-checklist">Verification checklist</a></li>
   <li><a href="#where-next" id="toc-where-next" class="nav-link" data-scroll-target="#where-next">Where next</a></li>
   <li><a href="#give-feedback" id="toc-give-feedback" class="nav-link" data-scroll-target="#give-feedback">Give feedback</a></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
@@ -577,9 +578,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - How do you know that the AI’s output is correct? - What do you do next?</p>
+<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents, optional)</p>
+<p><strong>Questions</strong> - How do you know that the AI’s output is correct? - How does today’s work fit together, and what do you do next?</p>
 <p><strong>Objectives</strong> - Work through the verification checklist for your analysis. - Find the next resource for the skill you want to build.</p>
+<section id="your-day-in-one-line" class="level2">
+<h2 class="anchored" data-anchor-id="your-day-in-one-line">Your day in one line</h2>
+<p>This morning you wrote R yourself to calculate disease risk. This session you wrote R with an AI assistant. The same checks apply to both: code you wrote, code a classmate wrote and code an AI wrote all need to run cleanly, give row counts you can explain, and use data you are allowed to use.</p>
+</section>
 <section id="verification-checklist" class="level2">
 <h2 class="anchored" data-anchor-id="verification-checklist">Verification checklist</h2>
 <p>Before you submit or share your analysis, tick each item. If you cannot tick an item, go back and fix it.</p>
@@ -596,7 +601,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="where-next" class="level2">
 <h2 class="anchored" data-anchor-id="where-next">Where next</h2>
-<p>To turn today’s analysis into a reproducible Quarto report, work through the optional <a href="../r/08-report.html">episode 08</a>. For books, documentation and courses, see <a href="../resources.html">Resources and References</a>.</p>
+<!-- REVIEW: check with the morning presenters -->
+<ul>
+<li><strong>Go back to this morning’s code.</strong> Run this checklist on your disease-risk script from the 10.15 workshop. If you ask an AI for help with it, describe the data by its column names and types, or a made-up example, as in <a href="03-prompt-anatomy.html">episode 03</a>. Never paste the whakapapa or disease-risk rows.</li>
+<li><strong>Bring it to your internship project.</strong> Ask your supervisor what the project’s rules on AI use are, and share your AI-use statement from <a href="01-ai-and-ethics.html">episode 01</a> with them.</li>
+<li><strong>Write it up.</strong> To turn today’s analysis into a reproducible Quarto report, work through the optional <a href="../r/08-report.html">episode 08</a>.</li>
+<li><strong>Read more.</strong> For books, documentation and courses, see <a href="../resources.html">Resources and References</a>.</li>
+</ul>
 <p>To keep practising, ask your AI assistant for exercises rather than answers (adapted from <a href="https://carpentries-incubator.github.io/coding-with-llms-novice/04-learning-concepts.html">Learning to Code with AI Chatbots</a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Give me three short exercises on dplyr using the penguins data. Give hints only, no answers unless I say I give up.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
@@ -613,7 +624,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong> Ask the agent to run the verification checklist on your project. For each item, the agent reports pass or fail, with the command it ran and the output it saw. Read the evidence before you accept a pass.</p>
+<p><strong>Agent extension (Track B, optional)</strong> Ask the agent to run the verification checklist on your project. For each item, the agent reports pass or fail, with the command it ran and the output it saw. Read the evidence before you accept a pass.</p>
 </div>
 </div>
 </section>
@@ -622,7 +633,8 @@ Tip
 <ul>
 <li>Verify every analysis from a clean session, check the row counts and column names, and explain each line.</li>
 <li>Include the AI-use statement, and confirm that no sensitive data went into an AI tool.</li>
-<li>You are ready to explain, check and report AI-assisted R code, and to show a reader how you verified it.</li>
+<li>The checks you used today apply to all your R code, whether you wrote it this morning or an AI suggested it this afternoon.</li>
+<li>You are ready to explain, check and report AI-assisted R code, and to show your supervisor how you verified it.</li>
 </ul>
 
 

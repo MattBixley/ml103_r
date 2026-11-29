@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -586,9 +586,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 20 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - Why does an AI assistant produce confident code that is wrong? - Which data must you keep out of a web AI tool, and why? - How do you disclose AI use in research?</p>
+<p><strong>Time:</strong> 20 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents, optional)</p>
+<p><strong>Questions</strong> - Why does an AI assistant produce confident code that is wrong? - Which data must you keep out of a web AI tool, and why? - How do you tell your supervisor how you used AI?</p>
 <p><strong>Objectives</strong> - Recognise the three typical kinds of invented code: a function, an argument and a column name. - Name the kinds of data you must not paste into a web AI tool. - Draft an AI-use disclosure statement. You can add it to a report in the optional episode 08 (<a href="../r/08-report.html">r/08-report.md</a>).</p>
+<p>This morning you wrote R code yourself. From here on, an AI assistant suggests code for you. This episode covers how that code goes wrong, what you must keep out of the AI, and how to be open about using it.</p>
 <section id="how-a-language-model-writes-text" class="level2">
 <h2 class="anchored" data-anchor-id="how-a-language-model-writes-text">How a language model writes text</h2>
 <p>A large language model (LLM) predicts the next token, a short chunk of text such as a word or part of a word, from the text that came before it. It does not look up facts, and it does not run your code. A response reads as fluent because the model learned which words usually follow which, not because it checked them.</p>
@@ -616,6 +617,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="bias-and-representativeness">Bias and representativeness</h2>
 <p>Fluent output is not the same as correct output. The AI reflects patterns in its training data, so it favours common examples and may not notice when your data differs from them.</p>
 <p>The penguins data describes 344 penguins from three islands near Palmer Station, Antarctica, collected between 2007 and 2009 (Gorman, Williams and Fraser, 2014). Any result describes these penguins. It does not describe all penguins. Ask yourself what the data cannot tell you before you write a conclusion.</p>
+<!-- REVIEW: check with the morning presenters -->
+<p><strong>Think back.</strong> This morning’s lecture on Māori data science asked what is in and out of scope. How does that question apply to an AI assistant’s training data? Whose knowledge and whose populations does it likely cover well, and whose does it leave out? When an AI states a “fact” about a population group, treat it as a claim to check, not a source.</p>
 <p><strong>Quick probe (30 seconds).</strong> Ask your AI assistant <code>Write one sentence about a typical researcher.</code> Notice who it assumes the researcher is. The same assumptions can leak into code comments and report text, so read those too (adapted from <a href="https://carpentries-incubator.github.io/fair-explainable-ml/2-model-eval-and-fairness.html">Trustworthy AI</a>).</p>
 </section>
 <section id="data-sovereignty-and-privacy" class="level2">
@@ -628,20 +631,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Commercial data</strong>, including data under a confidentiality agreement.</li>
 </ul>
 <p>Penguins is safe for this workshop because it is openly licensed and describes animals, not people. Before you paste any other data, ask whether the people it describes would expect it to leave New Zealand.</p>
+<!-- REVIEW: check with the morning presenters -->
+<p><strong>Think back.</strong> The 10.15 workshop used exemplar data sets coded with whakapapa relationships. Whakapapa and genetic data are taonga. They do not go into a web AI tool, even the exemplar data, unless the data’s kaitiaki explicitly agree. Think about who those kaitiaki are for the data you used this morning, and how you would ask them.</p>
+<p><a href="02-rules-of-the-road.html">Episode 02</a> sets out the detailed data rules: what may and may not go into an AI tool, health and genetic data, privacy, and how to describe data without sharing it.</p>
 </section>
 <section id="research-integrity" class="level2">
 <h2 class="anchored" data-anchor-id="research-integrity">Research integrity</h2>
 <p>Research integrity covers three things:</p>
 <ul>
-<li><strong>Authorship.</strong> An AI tool cannot be an author. You are responsible for every claim in your work.</li>
-<li><strong>Disclosure.</strong> Say which tool you used and what it did. You write this statement in Exercise 2.</li>
+<li><strong>Authorship.</strong> An AI tool cannot be an author. You are responsible for every line of code and every claim in work you hand to your supervisor.</li>
+<li><strong>Disclosure.</strong> Tell your supervisor which tool you used and what it did, for example in your internship project notes or report. You write this statement in Exercise 2.</li>
 <li><strong>Reproducibility.</strong> Record the prompts you used and the package versions you ran. The optional episode 08 shows how to record versions with <code>sessionInfo()</code> (<a href="../r/08-report.html">r/08-report.md</a>).</li>
 </ul>
-<p>For national guidance, read Royal Society Te Apārangi, <em>Guidelines for the best practice use of GenAI in research</em> (June 2025): <a href="https://www.royalsociety.org.nz/assets/Guidelines-for-the-best-practice-use-of-GenAI-in-research_Royal-Society-Te-Aparangi_June-2025_English-.pdf">PDF</a>. Read its section on disclosure before you finalise your statement.</p>
+<p>Ask your supervisor whether your internship project or organisation has its own rules on AI use, and follow them. For national guidance, read Royal Society Te Apārangi, <em>Guidelines for the best practice use of GenAI in research</em> (June 2025): <a href="https://www.royalsociety.org.nz/assets/Guidelines-for-the-best-practice-use-of-GenAI-in-research_Royal-Society-Te-Aparangi_June-2025_English-.pdf">PDF</a>. Its section on disclosure is a useful model for your statement.</p>
 </section>
 <section id="licensing-citation-and-environmental-cost" class="level2">
 <h2 class="anchored" data-anchor-id="licensing-citation-and-environmental-cost">Licensing, citation and environmental cost</h2>
-<p>You own the code you publish, so check every line of generated code before you use it. Terms of use differ between AI providers. Read the terms of the tool you used, and cite the tool and version the way your field or journal asks.</p>
+<p>You are responsible for the code you share, so check every line of generated code before you use it. Terms of use differ between AI providers. Read the terms of the tool you used, and cite the tool and version the way your supervisor or project asks.</p>
 <p>Large models use substantial computing power for each response. Use AI where it saves time on work you can check. Do not use it to skip learning the fundamentals you need to judge its output.</p>
 </section>
 <section id="when-not-to-use-ai" class="level2">
@@ -656,9 +662,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="anchored" data-anchor-id="exercise-2-draft-an-ai-use-disclosure-statement">Exercise 2: draft an AI-use disclosure statement</h3>
 <p>Write a statement of two to four sentences that says what you used AI for in this workshop. Start from the template below, then edit it to match what you did. The square brackets mark the parts you fill in.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Generative AI tools were used in this analysis. [Tool name and version, and date accessed] was used to [task, for example: draft R code for data cleaning and suggest plot layouts]. All AI-generated code was run, read and checked against [method, for example: base R results and row counts] by the author, who takes responsibility for the final content. Prompts used are recorded in [file or appendix]. No sensitive or identifiable data was entered into any AI tool.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>If you used an agent (Track B), add one sentence:</p>
+<p>If you used an agent (optional Track B), add one sentence:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>An AI agent ([tool name and version]) read files, edited code and ran commands in the project folder; the author approved each action.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Swap statements with a partner. Ask whether a reader could repeat what you did from your statement alone. If not, add the missing detail.</p>
+<p>Swap statements with a partner. Ask whether your supervisor could repeat what you did from your statement alone. If not, add the missing detail.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -669,7 +675,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong> Ask the agent to list the files it read and the tasks it did in this session. Compare that list with your disclosure statement, and remove any claim you cannot back up.</p>
+<p><strong>Agent extension (Track B, optional)</strong> Ask the agent to list the files it read and the tasks it did in this session. Compare that list with your disclosure statement, and remove any claim you cannot back up.</p>
 </div>
 </div>
 </section>
@@ -678,8 +684,8 @@ Tip
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
 <li>An LLM predicts plausible text. It does not check facts, so verify every function, argument and column name.</li>
-<li>Do not paste Māori, health, ethics-restricted or commercial data into a web AI tool.</li>
-<li>Disclose which AI tool you used, what it did, and how you checked the output.</li>
+<li>Do not paste Māori, health, ethics-restricted or commercial data into a web AI tool. Whakapapa and genetic data, including this morning’s exemplar data, stay out unless their kaitiaki explicitly agree.</li>
+<li>Tell your supervisor which AI tool you used, what it did, and how you checked the output.</li>
 <li>Penguins is safe to use because it is openly licensed and contains no personal data.</li>
 </ul>
 
@@ -1218,8 +1224,8 @@ Tip
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../episodes/02-rules-of-the-road.html" class="pagination-link" aria-label="02. Rules of the Road: REANNZ Policies for AI Use">
-        <span class="nav-page-text">02. Rules of the Road: REANNZ Policies for AI Use</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../episodes/02-rules-of-the-road.html" class="pagination-link" aria-label="02. Rules of the Road: Data Rules and Guidelines for AI Use">
+        <span class="nav-page-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -582,7 +582,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 10 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
+<p><strong>Time:</strong> 10 min · <strong>Track A</strong> (web AI) · <strong>Track B</strong> (agents, optional)</p>
 <p><strong>Questions</strong> - How do dplyr verbs relate to the base R subsetting I already know? - How do I make an AI state exactly what it does with missing values?</p>
 <p><strong>Objectives</strong> - Read <code>filter()</code>, <code>mutate()</code>, <code>group_by()</code> and <code>summarise()</code> as base R operations. - Create <code>penguins_clean</code> and <code>species_summary</code> with a prompt that names the verbs, the NA policy and the pipe, then check them against base R.</p>
 <section id="from-base-r-to-dplyr" class="level2">
@@ -628,7 +628,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="what-typically-goes-wrong" class="level3">
 <h3 class="anchored" data-anchor-id="what-typically-goes-wrong">What typically goes wrong</h3>
-<p>The AI chooses an NA policy for you, often <code>drop_na()</code>, <code>na.omit()</code> or <code>na.rm = TRUE</code> everywhere, and rarely says which rows it removed. On penguins this happens to give the right 333 rows; on your own data it may not.</p>
+<p>The AI chooses an NA policy for you, often <code>drop_na()</code>, <code>na.omit()</code> or <code>na.rm = TRUE</code> everywhere, and rarely says which rows it removed. On penguins this happens to give the right 333 rows; on data from your internship project it may not.</p>
+<!-- REVIEW: check with the morning presenters -->
+<p>The NA policy is your decision, not the AI’s. When the rows are people or whānau, who you drop changes whose story the data tells.</p>
 </section>
 <section id="prompt-2-a-better-version" class="level3">
 <h3 class="anchored" data-anchor-id="prompt-2-a-better-version">Prompt 2: a better version</h3>

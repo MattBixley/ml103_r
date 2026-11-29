@@ -389,7 +389,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -589,22 +589,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="who-this-is-for" class="level2">
 <h2 class="anchored" data-anchor-id="who-this-is-for">Who This Is For</h2>
-<p>These notes suit researchers who already write basic R and want to use AI assistants without trusting their output blindly. You need these skills before you start:</p>
+<p>These notes are for interns attending the day’s programme. ML103 is the third session of the day. It follows this morning’s 9.30 lecture on Māori data science and the 10.15 workshop on calculating disease risk in R. You used R this morning; this session adds AI-assisted coding, and the habit of checking what the AI gives you.</p>
+<p>You may have met R for the first time today. That is fine. Each episode explains the R it uses, and you never need to write a long script from memory.</p>
+<p>You need:</p>
 <ul>
-<li>Base R: vectors, data frames, indexing with <code>[ , ]</code>, and reading help pages.</li>
-<li>Basic ggplot2: building a simple plot with <code>ggplot()</code> and <code>geom_*()</code> layers.</li>
+<li>Your laptop with R and RStudio, as set up for the 10.15 workshop. Posit Cloud also works.</li>
+<li>Internet access and a web browser. The in-class AI tool needs no sign-in (see <a href="#two-tracks">Two Tracks</a>).</li>
 </ul>
-<p>If you need to build the R skills first, work through the GA <a href="https://genomicsaotearoa.github.io/Introduction-to-R/">Introduction to R</a> course. It ends before pipes, dplyr and Quarto, which this workshop teaches.</p>
-<p>You also need:</p>
-<ul>
-<li>R 4.3 or later, with RStudio. Posit Cloud and RStudio Server also work.</li>
-<li>Internet access and an AI assistant. Track A needs no sign-in (see <a href="#two-tracks">Two Tracks</a>).</li>
-</ul>
-<p><a href="setup.html">Setup</a> explains how to install R and RStudio, plus Quarto and the packages.</p>
+<p><a href="setup.html">Setup</a> lists the quick checks to do before the session, and has full install steps if your laptop is not ready.</p>
+<p>If you want to build your R skills after today, work through the GA <a href="https://genomicsaotearoa.github.io/Introduction-to-R/">Introduction to R</a> course.</p>
 </section>
 <section id="two-tracks" class="level2">
 <h2 class="anchored" data-anchor-id="two-tracks">Two Tracks</h2>
-<p>Both tracks run in the same room at the same time. Choose the one that matches the tools you can use.</p>
+<p>Everyone works through Track A in class. Track B is an optional extra for anyone who already has access to Claude Code. You do not need a Claude account for this session.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -614,15 +611,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <thead>
 <tr class="header">
 <th></th>
-<th>Track A: Web AI</th>
-<th>Track B: Agents</th>
+<th>Track A: Web AI (in class)</th>
+<th>Track B: Agents (optional extra)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Who it is for</td>
 <td>Everyone</td>
-<td>Anyone with Claude access</td>
+<td>Anyone with Claude Code access</td>
 </tr>
 <tr class="even">
 <td>Tool</td>
@@ -636,12 +633,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="even">
 <td>Rules that apply</td>
-<td>Ethics and your institution’s AI policy</td>
-<td>The same, plus agent rules (REANNZ <code>AGENTS.md</code> is the worked example)</td>
+<td>The data rules in episode 02, and your organisation’s AI policy</td>
+<td>The same, plus a rules file for the agent (an example <code>AGENTS.md</code> is in <code>extras/</code>)</td>
 </tr>
 </tbody>
 </table>
-<p>Most episodes have an <strong>Agent extension</strong> callout for Track B (in the R episodes, 07 and the optional 08). It sets the same task as an agent task with acceptance criteria. Track B also asks the agent to render, review and fix its own output.</p>
+<p>Most episodes have an optional <strong>Agent extension</strong> callout for Track B (in the R episodes, 07 and the optional 08). It sets the same task as an agent task with acceptance criteria. Track B also asks the agent to render, review and fix its own output. Skip these callouts if you are on Track A.</p>
 </section>
 <section id="schedule" class="level2">
 <h2 class="anchored" data-anchor-id="schedule">Schedule</h2>
@@ -657,8 +654,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tbody>
 <tr class="odd">
 <td>00</td>
-<td><a href="episodes/00-welcome.html">Welcome and setup</a></td>
-<td>10</td>
+<td><a href="episodes/00-welcome.html">Welcome and setup check</a></td>
+<td>5</td>
 </tr>
 <tr class="even">
 <td>01</td>
@@ -667,7 +664,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="odd">
 <td>02</td>
-<td><a href="episodes/02-rules-of-the-road.html">Rules of the road: REANNZ policies and agent rules</a></td>
+<td><a href="episodes/02-rules-of-the-road.html">Rules of the road: data rules and guidelines for AI use</a></td>
 <td>15</td>
 </tr>
 <tr class="even">
@@ -693,7 +690,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="even">
 <td>07</td>
 <td><a href="r/07-statistics.html">Statistics, code you can run but do not yet understand</a></td>
-<td>5</td>
+<td>10</td>
 </tr>
 <tr class="odd">
 <td>10</td>
@@ -712,7 +709,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="how-to-use-these-notes" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-use-these-notes">How to Use These Notes</h2>
-<p>You can work through the notes alone, follow them in a taught session, or use them as reference later. They are plain Markdown, so they read on GitHub, print to PDF or open in any site generator. They depend on no particular platform, so you can use them on a laptop, Posit Cloud, a shared server or a cluster.</p>
+<p>You can work through the notes alone, follow them in a taught session, or use them as reference later. They are plain Markdown, so they read on GitHub, print to PDF or open in any site generator. They depend on no particular platform, so you can use them on a laptop, Posit Cloud or a shared RStudio Server.</p>
 <p>Start with <a href="episodes/00-welcome.html">episodes/00-welcome.md</a>. Work through the episodes in order. Each episode gives you:</p>
 <ol type="1">
 <li>A weak prompt to try yourself.</li>
@@ -746,7 +743,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Palmer Penguins data.</strong> The workshop uses the <code>palmerpenguins</code> R package. Cite it as Horst AM, Hill AP, Gorman KB (2020). <em>palmerpenguins: Palmer Archipelago (Antarctica) penguin data</em>. R package. doi:<a href="https://doi.org/10.5281/zenodo.3960218">10.5281/zenodo.3960218</a>. The original data comes from Gorman KB, Williams TD, Fraser WR (2014). Ecological sexual dimorphism and environmental variability within a community of Antarctic penguins. <em>PLoS ONE</em> 9(3): e90081. doi:<a href="https://doi.org/10.1371/journal.pone.0090081">10.1371/journal.pone.0090081</a>.</li>
 <li><strong>Genomics Aotearoa</strong> for the <a href="https://genomicsaotearoa.github.io/Introduction-to-R/">Introduction to R</a> course that these notes build on.</li>
 <li><strong>The Carpentries</strong> for three CC BY 4.0 lessons that some ideas are adapted from: <a href="https://carpentries-incubator.github.io/coding-with-llms-novice/">Learning to Code with AI Chatbots</a> (The Carpentries Incubator), <a href="https://carpentries.github.io/instructor-training-genai/">GenAI in Workshops: Instructor Training Bonus Module</a> (The Carpentries), and <a href="https://carpentries-incubator.github.io/fair-explainable-ml/">Trustworthy AI: Validity, Fairness, Explainability, and Uncertainty Assessments</a> (The Carpentries Incubator).</li>
-<li><strong>REANNZ</strong> for the logo, and for the Acceptable Use Policy and AI agent rules that episode 02 explains.</li>
+<li><strong>REANNZ</strong>, the course provider, for the logo and for supporting the development of ML103.</li>
 </ul>
 <p>Copyright © 2026 Matt Bixley.</p>
 

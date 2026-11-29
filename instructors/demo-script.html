@@ -355,7 +355,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -520,7 +520,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#episode-06-visualise-with-ggplot2" id="toc-episode-06-visualise-with-ggplot2" class="nav-link" data-scroll-target="#episode-06-visualise-with-ggplot2">Episode 06: Visualise with ggplot2</a></li>
   <li><a href="#episode-07-statistics" id="toc-episode-07-statistics" class="nav-link" data-scroll-target="#episode-07-statistics">Episode 07: Statistics</a></li>
   <li><a href="#episode-08-optional-assemble-the-quarto-report" id="toc-episode-08-optional-assemble-the-quarto-report" class="nav-link" data-scroll-target="#episode-08-optional-assemble-the-quarto-report">Episode 08 (Optional): Assemble the Quarto Report</a></li>
-  <li><a href="#running-track-b-alongside-the-demo" id="toc-running-track-b-alongside-the-demo" class="nav-link" data-scroll-target="#running-track-b-alongside-the-demo">Running Track B Alongside the Demo</a></li>
+  <li><a href="#supporting-optional-track-b-learners" id="toc-supporting-optional-track-b-learners" class="nav-link" data-scroll-target="#supporting-optional-track-b-learners">Supporting Optional Track B Learners</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/MattBixley/ml103_r/blob/main/instructors/demo-script.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/MattBixley/ml103_r/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -623,6 +623,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p><strong>Better prompt.</strong> Type the better prompt from episode 07, which asks for the pooled and the per-species fits, whether the two could disagree, and which variables could confound the relationship.</p>
 <p><strong>Simpson’s paradox.</strong> Show the pooled scatter plot first, then the per-species plot. Ask the AI what the pooled plot shows. A likely answer describes a negative relationship. Then show the coloured plot, and ask learners which answer they would put in the report. See <strong>Simpson’s Paradox</strong>.</p>
+<p><strong>Bridge to the morning.</strong> Say that this is the same statistical trap as population structure and relatedness in disease-risk prediction: pooling across groups can hide or reverse a trend, and related people are not independent observations, so both are confounders to check for. Keep it to the statistics. Do not compare penguin species with people, iwi or whakapapa. <!-- REVIEW: check with the morning presenters --></p>
 <p><strong>Close.</strong> Ask learners to name one claim from the answer that they checked themselves.</p>
 </section>
 <section id="episode-08-optional-assemble-the-quarto-report" class="level2">
@@ -637,13 +638,13 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Better prompt.</strong> Type the Prompt 2 block, which asks for the section skeleton, the chunk options and the disclosure paragraph. Paste the skeleton into <code>penguins_report.qmd</code>, and render it with <code>quarto render penguins_report.qmd</code>.</p>
 <p><strong>Close.</strong> Open the rendered HTML and check that the AI-use statement matches the one learners drafted in episode 01.</p>
 </section>
-<section id="running-track-b-alongside-the-demo" class="level2">
-<h2 class="anchored" data-anchor-id="running-track-b-alongside-the-demo">Running Track B Alongside the Demo</h2>
-<p>Track B learners work in Claude Code, in a terminal or the RStudio terminal, at the same time. The demo is for Track A, so keep it brief and return to the room.</p>
+<section id="supporting-optional-track-b-learners" class="level2">
+<h2 class="anchored" data-anchor-id="supporting-optional-track-b-learners">Supporting Optional Track B Learners</h2>
+<p>Track B is optional, for learners who already have Claude Code access. They work in a terminal or the RStudio terminal at the same time as the demo. The demo is for Track A, so keep any Track B support brief and return to the room.</p>
 <ul>
 <li>Set a helper to circulate. The helper checks that each Track B learner has approved actions one at a time, and has not turned on auto-approval.</li>
 <li>Point Track B learners to the <strong>Agent extension</strong> callout at the end of episodes 07 and 08 (04 to 06 have none). Ask them to write the acceptance criteria before they start the agent.</li>
-<li>Check that no learner runs a loop, a background job or a polling command such as <code>watch -n 1 squeue</code>. These break the REANNZ agent rules in episode 02.</li>
+<li>Check that no learner has pointed the agent at a folder that holds whakapapa, genetic or health data, including this morning’s exemplar data. The data rules in episode 02 apply to agents as well as web tools.</li>
 <li>When a Track B learner finishes early, send them to the <strong>Check it</strong> step of the episode, then to <a href="../extras/agent-track.html">extras/agent-track.md</a> for the deeper material.</li>
 <li>Show one Track B result on the screen at the close of episode 07, so Track A learners see what the agent extension produces.</li>
 </ul>

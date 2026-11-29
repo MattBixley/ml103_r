@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -547,14 +547,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#what-you-will-build" id="toc-what-you-will-build" class="nav-link active" data-scroll-target="#what-you-will-build">What you will build</a></li>
-  <li><a href="#two-tracks-one-room" id="toc-two-tracks-one-room" class="nav-link" data-scroll-target="#two-tracks-one-room">Two tracks, one room</a></li>
+  <li><a href="#where-this-session-fits-in-your-day" id="toc-where-this-session-fits-in-your-day" class="nav-link active" data-scroll-target="#where-this-session-fits-in-your-day">Where this session fits in your day</a></li>
+  <li><a href="#what-you-will-build" id="toc-what-you-will-build" class="nav-link" data-scroll-target="#what-you-will-build">What you will build</a></li>
+  <li><a href="#your-ai-tool" id="toc-your-ai-tool" class="nav-link" data-scroll-target="#your-ai-tool">Your AI tool</a></li>
   <li><a href="#the-90-minute-schedule" id="toc-the-90-minute-schedule" class="nav-link" data-scroll-target="#the-90-minute-schedule">The 90-minute schedule</a></li>
-  <li><a href="#set-up-your-project" id="toc-set-up-your-project" class="nav-link" data-scroll-target="#set-up-your-project">Set up your project</a></li>
+  <li><a href="#quick-check-your-laptop" id="toc-quick-check-your-laptop" class="nav-link" data-scroll-target="#quick-check-your-laptop">Quick check: your laptop</a></li>
   <li><a href="#open-your-ai-tool" id="toc-open-your-ai-tool" class="nav-link" data-scroll-target="#open-your-ai-tool">Open your AI tool</a>
   <ul class="collapse">
   <li><a href="#track-a-google-search-ai-mode" id="toc-track-a-google-search-ai-mode" class="nav-link" data-scroll-target="#track-a-google-search-ai-mode">Track A: Google Search AI Mode</a></li>
-  <li><a href="#track-b-claude-code" id="toc-track-b-claude-code" class="nav-link" data-scroll-target="#track-b-claude-code">Track B: Claude Code</a></li>
+  <li><a href="#track-b-claude-code-optional" id="toc-track-b-claude-code-optional" class="nav-link" data-scroll-target="#track-b-claude-code-optional">Track B: Claude Code (optional)</a></li>
   </ul></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
   </ul>
@@ -583,18 +584,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 10 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - What will you build in this workshop? - Which AI tool do you use, and how do you set up your project?</p>
-<p><strong>Objectives</strong> - Create the <code>ml103-penguins</code> RStudio Project and install the two packages you need. - Open your AI tool and confirm it answers a test question. - Know the 90-minute schedule and what you can do afterwards.</p>
+<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents, optional)</p>
+<p><strong>Questions</strong> - How does this session build on the R you used this morning? - Is your laptop ready, and which AI tool do you use?</p>
+<p><strong>Objectives</strong> - Open the <code>ml103-penguins</code> RStudio Project and load the two packages you need. - Open your AI tool and confirm it answers a test question. - Know the 90-minute schedule and what you can do afterwards.</p>
+<section id="where-this-session-fits-in-your-day" class="level2">
+<h2 class="anchored" data-anchor-id="where-this-session-fits-in-your-day">Where this session fits in your day</h2>
+<p>This is the third session of the day. This morning’s lecture asked what Māori data science covers and what is in or out of scope. In the 10.15 workshop you used R to calculate disease risk from exemplar data sets. This session adds one more skill on top of that R: using a generative AI assistant to help you write code, and checking what it gives you.</p>
+</section>
 <section id="what-you-will-build" class="level2">
 <h2 class="anchored" data-anchor-id="what-you-will-build">What you will build</h2>
-<p>In this workshop, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots and check a statistical result. After the workshop, an optional extra shows you how to assemble the work into a Quarto report.</p>
+<p>In this session, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots and check a statistical result. After the session, an optional extra shows you how to assemble the work into a Quarto report.</p>
+<p>The penguins data is open, and it describes animals, not people. That is why you use it here instead of this morning’s data. <a href="02-rules-of-the-road.html">Episode 02</a> explains which data may go into an AI tool.</p>
 <p>The goal is not to let the AI do the work for you. The goal is to judge what it produces, check it, and say how you used it.</p>
 <p>Use the AI as a tutor or navigator, not an autopilot: ask it to explain, and you decide where the code goes. If an answer uses functions you have not met, add “I am new to R” to your prompt and ask again for the simplest version (adapted from <a href="https://carpentries.github.io/instructor-training-genai/expertise.html">GenAI in Workshops: Instructor Training Bonus Module</a>).</p>
 </section>
-<section id="two-tracks-one-room" class="level2">
-<h2 class="anchored" data-anchor-id="two-tracks-one-room">Two tracks, one room</h2>
-<p>You work in one of two tracks. Both tracks run the same episodes at the same time.</p>
+<section id="your-ai-tool" class="level2">
+<h2 class="anchored" data-anchor-id="your-ai-tool">Your AI tool</h2>
+<p>Everyone works in <strong>Track A</strong> during the session. <strong>Track B</strong> is an optional extra for anyone who already has access to an AI agent.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -604,8 +610,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <thead>
 <tr class="header">
 <th></th>
-<th>Track A: web AI</th>
-<th>Track B: agents</th>
+<th>Track A: web AI (everyone)</th>
+<th>Track B: agents (optional)</th>
 </tr>
 </thead>
 <tbody>
@@ -626,7 +632,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p>Most episodes have an <strong>Agent extension</strong> callout for Track B. In the R episodes, only 07 and the optional extra 08 have one; 04 to 06 leave it out.</p>
+<p>Some episodes end with an optional <strong>Agent extension</strong> callout for Track B. You do not need an agent, or a Claude account, to complete the session.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -643,8 +649,14 @@ Tip
 </section>
 <section id="the-90-minute-schedule" class="level2">
 <h2 class="anchored" data-anchor-id="the-90-minute-schedule">The 90-minute schedule</h2>
-<p>The workshop runs for 90 minutes, with no break.</p>
+<p>The session runs for 90 minutes, with no break.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Episode</th>
@@ -657,50 +669,50 @@ Tip
 <tr class="odd">
 <td>00</td>
 <td>Welcome and setup</td>
-<td>10</td>
+<td>5</td>
 <td>0</td>
 </tr>
 <tr class="even">
 <td>01</td>
 <td>How LLMs work and AI ethics</td>
 <td>20</td>
-<td>10</td>
+<td>5</td>
 </tr>
 <tr class="odd">
 <td>02</td>
-<td>Rules of the road</td>
+<td>Rules of the Road: Data Rules and Guidelines for AI Use</td>
 <td>15</td>
-<td>30</td>
+<td>25</td>
 </tr>
 <tr class="even">
 <td>03</td>
 <td>Anatomy of a good prompt</td>
 <td>10</td>
-<td>45</td>
+<td>40</td>
 </tr>
 <tr class="odd">
 <td>04</td>
 <td>Load and explore penguins</td>
 <td>5</td>
-<td>55</td>
+<td>50</td>
 </tr>
 <tr class="even">
 <td>05</td>
 <td>Wrangle with dplyr</td>
 <td>10</td>
-<td>60</td>
+<td>55</td>
 </tr>
 <tr class="odd">
 <td>06</td>
 <td>Visualise with ggplot2</td>
 <td>10</td>
-<td>70</td>
+<td>65</td>
 </tr>
 <tr class="even">
 <td>07</td>
 <td>Statistics: code you can run but do not understand</td>
-<td>5</td>
-<td>80</td>
+<td>10</td>
+<td>75</td>
 </tr>
 <tr class="odd">
 <td>10</td>
@@ -710,27 +722,28 @@ Tip
 </tr>
 </tbody>
 </table>
-<p>Episode 08, <a href="../r/08-report.html">Assemble the Quarto report and AI-use statement</a>, is an optional extra. Work through it after the workshop, or at your own pace.</p>
+<p>Episode 08, <a href="../r/08-report.html">Assemble the Quarto report and AI-use statement</a>, is an optional extra. Work through it after the session, or at your own pace.</p>
 </section>
-<section id="set-up-your-project" class="level2">
-<h2 class="anchored" data-anchor-id="set-up-your-project">Set up your project</h2>
+<section id="quick-check-your-laptop" class="level2">
+<h2 class="anchored" data-anchor-id="quick-check-your-laptop">Quick check: your laptop</h2>
+<p>R and RStudio are already on your laptop from the 10.15 workshop. This check takes two minutes. If R or RStudio is not installed, or your R version is older than 4.3, follow <a href="../setup.html">setup.md</a> and ask a helper.</p>
 <p><strong>1. Create the RStudio Project</strong></p>
 <ol type="1">
-<li>Open RStudio.</li>
+<li>Open RStudio, as you did this morning.</li>
 <li>Choose <strong>File</strong> &gt; <strong>New Project</strong> &gt; <strong>New Directory</strong> &gt; <strong>New Project</strong>.</li>
 <li>Type <code>ml103-penguins</code> in the <strong>Directory name</strong> box.</li>
 <li>Choose where to save the folder, then select <strong>Create Project</strong>.</li>
 </ol>
 <p>RStudio opens the project. The Files pane shows <code>ml103-penguins.Rproj</code>.</p>
-<p><strong>2. Install the packages</strong></p>
+<p><strong>2. Load the packages</strong></p>
 <p>In the Console, run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"palmerpenguins"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Installing the tidyverse can take several minutes. Wait for the <code>&gt;</code> prompt to return before you continue.</p>
-<p><strong>3. Run the quick check</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(penguins)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(penguins)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>You see a table of six rows and eight columns. The first row has the species <code>Adelie</code> and the island <code>Torgersen</code>.</p>
-<p>If you see <code>there is no package called 'palmerpenguins'</code>, run the <code>install.packages()</code> line again and read any red errors in the Console. If your R version is older than 4.3, follow <a href="../setup.html">setup.md</a> to update R.</p>
+<p>If you see <code>there is no package called 'tidyverse'</code> or <code>there is no package called 'palmerpenguins'</code>, install the missing package, then run the three lines again:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"palmerpenguins"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Installing the tidyverse can take several minutes. Wait for the <code>&gt;</code> prompt to return before you continue.</p>
 </section>
 <section id="open-your-ai-tool" class="level2">
 <h2 class="anchored" data-anchor-id="open-your-ai-tool">Open your AI tool</h2>
@@ -741,16 +754,16 @@ Tip
 <li>Search for <code>what is ggplot2 in R</code>.</li>
 <li>Select <strong>AI Mode</strong>, then ask: <code>Write R code that prints the first six rows of palmerpenguins::penguins.</code></li>
 </ol>
-<p>If AI Mode returns code, you are ready for Track A.</p>
+<p>If AI Mode returns code, you are ready.</p>
 </section>
-<section id="track-b-claude-code" class="level3">
-<h3 class="anchored" data-anchor-id="track-b-claude-code">Track B: Claude Code</h3>
+<section id="track-b-claude-code-optional" class="level3">
+<h3 class="anchored" data-anchor-id="track-b-claude-code-optional">Track B: Claude Code (optional)</h3>
+<p>Skip this section unless you already have Claude Code installed and an account to sign in with.</p>
 <ol type="1">
 <li>In RStudio, open the <strong>Terminal</strong> tab next to the Console. The Terminal opens in your project folder.</li>
 <li>Run <code>claude</code> and follow the sign-in prompts.</li>
 <li>Ask: <code>What files are in this project?</code> Approve any action the agent asks you to take.</li>
 </ol>
-<p>If the Terminal reports <code>claude: command not found</code>, follow the Claude Code section of <a href="../setup.html">setup.md</a>.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -761,7 +774,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Track B:</strong> the project folder is the agent’s workspace. Keep only data that you are allowed to share with an agent in that folder. <a href="02-rules-of-the-road.html">Episode 02</a> explains why.</p>
+<p><strong>Track B:</strong> the project folder is the agent’s workspace, so the agent can read every file in it. Keep this morning’s whakapapa and disease-risk files out of the folder. <a href="02-rules-of-the-road.html">Episode 02</a> explains why.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -774,7 +787,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong> Ask the agent to list the packages it can see in your project, then ask it to run <code>library(palmerpenguins)</code> and report the result. You approve each command before it runs.</p>
+<p><strong>Agent extension (Track B, optional)</strong> Ask the agent to list the packages it can see in your project, then ask it to run <code>library(palmerpenguins)</code> and report the result. You approve each command before it runs.</p>
 </div>
 </div>
 </section>
@@ -782,10 +795,11 @@ Tip
 <section id="key-points" class="level2">
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
+<li>This session adds AI-assisted coding, and checking the AI’s output, to the R you used this morning.</li>
 <li>You use the <code>ml103-penguins</code> project for every episode from 04 onwards.</li>
-<li>Track A uses Google Search AI Mode in a private window, with Duck.ai and a logged-out ChatGPT as backups.</li>
-<li>Track B uses Claude Code in the RStudio Terminal, and you approve each action.</li>
-<li>The workshop runs for 90 minutes with no break. Episode 08, the Quarto report, is an optional extra for afterwards.</li>
+<li>Everyone uses Track A: Google Search AI Mode in a private window, with Duck.ai and a logged-out ChatGPT as backups.</li>
+<li>Track B, Claude Code in the RStudio Terminal, is optional. If you use it, you approve each action.</li>
+<li>The session runs for 90 minutes with no break. Episode 08, the Quarto report, is an optional extra for afterwards.</li>
 </ul>
 
 

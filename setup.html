@@ -390,7 +390,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./episodes/02-rules-of-the-road.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">02. Rules of the Road: REANNZ Policies for AI Use</span></a>
+ <span class="menu-text">02. Rules of the Road: Data Rules and Guidelines for AI Use</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -547,13 +547,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#install-r-and-rstudio" id="toc-install-r-and-rstudio" class="nav-link active" data-scroll-target="#install-r-and-rstudio">Install R and RStudio</a></li>
+  <li><a href="#quick-check-start-here" id="toc-quick-check-start-here" class="nav-link active" data-scroll-target="#quick-check-start-here">Quick check (start here)</a></li>
+  <li><a href="#full-install" id="toc-full-install" class="nav-link" data-scroll-target="#full-install">Full install</a>
+  <ul class="collapse">
+  <li><a href="#install-r-and-rstudio" id="toc-install-r-and-rstudio" class="nav-link" data-scroll-target="#install-r-and-rstudio">Install R and RStudio</a></li>
   <li><a href="#install-quarto" id="toc-install-quarto" class="nav-link" data-scroll-target="#install-quarto">Install Quarto</a></li>
   <li><a href="#install-the-r-packages" id="toc-install-the-r-packages" class="nav-link" data-scroll-target="#install-the-r-packages">Install the R packages</a></li>
+  </ul></li>
   <li><a href="#set-up-your-ai-tools" id="toc-set-up-your-ai-tools" class="nav-link" data-scroll-target="#set-up-your-ai-tools">Set up your AI tools</a>
   <ul class="collapse">
   <li><a href="#track-a-google-search-ai-mode" id="toc-track-a-google-search-ai-mode" class="nav-link" data-scroll-target="#track-a-google-search-ai-mode">Track A: Google Search AI Mode</a></li>
-  <li><a href="#track-b-claude-code" id="toc-track-b-claude-code" class="nav-link" data-scroll-target="#track-b-claude-code">Track B: Claude Code</a></li>
+  <li><a href="#track-b-optional-claude-code" id="toc-track-b-optional-claude-code" class="nav-link" data-scroll-target="#track-b-optional-claude-code">Track B (optional): Claude Code</a></li>
   </ul></li>
   <li><a href="#check-your-setup" id="toc-check-your-setup" class="nav-link" data-scroll-target="#check-your-setup">Check your setup</a></li>
   </ul>
@@ -582,16 +586,34 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This page covers everything you install before the workshop: R and RStudio, Quarto, the packages, and your AI tool. Work through the sections in order.</p>
-<section id="install-r-and-rstudio" class="level2">
-<h2 class="anchored" data-anchor-id="install-r-and-rstudio">Install R and RStudio</h2>
+<p>If you were at the 10.15 workshop, R and RStudio are already installed on your laptop. Check these packages, open your AI tool, and you are ready. The full install steps further down are a fallback for anyone whose laptop is not ready.</p>
+<section id="quick-check-start-here" class="level2">
+<h2 class="anchored" data-anchor-id="quick-check-start-here">Quick check (start here)</h2>
+<p>Open RStudio, and in the Console run:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>R.version.string</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"palmerpenguins"</span>))</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(penguins)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li><code>R.version.string</code> must show R version 4.3.0 or later.</li>
+<li><code>install.packages()</code> is safe to run even if the packages are already installed. It can take several minutes on a slow connection.</li>
+<li><code>head(penguins)</code> prints the first six rows, with columns such as <code>species</code>, <code>island</code> and <code>bill_length_mm</code>.</li>
+</ol>
+<p>Then make a new folder for this session, for example <code>ml103</code>, and open your AI tool in a browser tab (see <a href="#track-a-google-search-ai-mode">Track A</a>).</p>
+<p>If any step fails, work through <a href="#full-install">Full install</a> below, or ask a helper.</p>
+</section>
+<section id="full-install" class="level2">
+<h2 class="anchored" data-anchor-id="full-install">Full install</h2>
+<p>Use this section only if R or RStudio is not yet working on your laptop.</p>
+<section id="install-r-and-rstudio" class="level3">
+<h3 class="anchored" data-anchor-id="install-r-and-rstudio">Install R and RStudio</h3>
 <p>You need R 4.3.0 or later and RStudio. Install R first, then RStudio.</p>
 <ol type="1">
 <li>Download R from <a href="https://cran.r-project.org/">CRAN</a> and install it for your operating system.</li>
 <li>Download RStudio Desktop from <a href="https://posit.co/download/rstudio-desktop/">posit.co/download/rstudio-desktop</a> and install it.</li>
 </ol>
 <p>Check your R version. Open RStudio, and in the Console run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>R.version.string</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>R.version.string</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The output must show R version 4.3.0 or later. If it does not, install the newer R, then restart RStudio.</p>
 <p>If you cannot install software on your computer, use one of these options instead:</p>
 <ul>
@@ -599,43 +621,44 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Your institution’s RStudio Server</strong> or Open OnDemand. Ask your IT team for the address and sign-in details.</li>
 </ul>
 </section>
-<section id="install-quarto" class="level2">
-<h2 class="anchored" data-anchor-id="install-quarto">Install Quarto</h2>
+<section id="install-quarto" class="level3">
+<h3 class="anchored" data-anchor-id="install-quarto">Install Quarto</h3>
 <p>Quarto builds the report in <a href="r/08-report.html">episode 08</a>, an optional extra that you can do after the workshop. Recent versions of RStudio include Quarto. To check, open the <strong>Terminal</strong> tab in RStudio (or any terminal) and run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> check</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> check</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The command reports the Quarto version it finds and checks the supporting software. If it reports that Quarto is missing, install it from <a href="https://quarto.org/docs/get-started/">quarto.org</a>, then run <code>quarto check</code> again.</p>
 </section>
-<section id="install-the-r-packages" class="level2">
-<h2 class="anchored" data-anchor-id="install-the-r-packages">Install the R packages</h2>
+<section id="install-the-r-packages" class="level3">
+<h3 class="anchored" data-anchor-id="install-the-r-packages">Install the R packages</h3>
 <p>In the RStudio Console, run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"palmerpenguins"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"palmerpenguins"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The tidyverse contains the packages you use for data wrangling and plotting. It can take several minutes. Confirm the install with:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(penguins)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(penguins)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
 </section>
 <section id="set-up-your-ai-tools" class="level2">
 <h2 class="anchored" data-anchor-id="set-up-your-ai-tools">Set up your AI tools</h2>
-<p>You need one of the two tracks.</p>
+<p>Everyone uses Track A in class. Track B is optional.</p>
 <section id="track-a-google-search-ai-mode" class="level3">
 <h3 class="anchored" data-anchor-id="track-a-google-search-ai-mode">Track A: Google Search AI Mode</h3>
 <p>Google Search AI Mode needs no sign-in. Open a private window and search at <a href="https://www.google.com/">google.com</a>. Select <strong>AI Mode</strong>. If it is not available, use Duck.ai at <a href="https://duck.ai">duck.ai</a>, or a logged-out ChatGPT at <a href="https://chatgpt.com">chatgpt.com</a>.</p>
 </section>
-<section id="track-b-claude-code" class="level3">
-<h3 class="anchored" data-anchor-id="track-b-claude-code">Track B: Claude Code</h3>
-<p>Track B requires a Claude account with access to Claude Code. Install Claude Code by following the instructions on <a href="https://docs.claude.com/en/docs/claude-code/overview">Claude Code overview</a>. After the install, check that the <code>claude</code> command runs:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">claude</span> <span class="at">--version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="track-b-optional-claude-code" class="level3">
+<h3 class="anchored" data-anchor-id="track-b-optional-claude-code">Track B (optional): Claude Code</h3>
+<p>Skip this section unless you already have access to Claude Code. You do not need a Claude account for this session. Track B requires a Claude account with access to Claude Code. Install Claude Code by following the instructions on <a href="https://docs.claude.com/en/docs/claude-code/overview">Claude Code overview</a>. After the install, check that the <code>claude</code> command runs:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">claude</span> <span class="at">--version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>If the command is not found, the install did not add Claude Code to your path. Reopen the terminal and try again, or follow the install steps on the overview page once more.</p>
-<p>Track B agents must follow the rules in <a href="episodes/02-rules-of-the-road.html">episode 02</a>. On REANNZ systems, install the rules with the command in that episode.</p>
+<p>Track B agents must follow the data rules in <a href="episodes/02-rules-of-the-road.html">episode 02</a>. Give the agent a rules file before you start; <code>extras/AGENTS.md</code> is an example.</p>
 </section>
 </section>
 <section id="check-your-setup" class="level2">
 <h2 class="anchored" data-anchor-id="check-your-setup">Check your setup</h2>
-<p>Before the workshop starts, confirm each item:</p>
+<p>Before the session starts, confirm each item:</p>
 <ul class="task-list">
 <li><label><input type="checkbox"><code>R.version.string</code> reports R 4.3.0 or later.</label></li>
-<li><label><input type="checkbox"><code>quarto check</code> runs without reporting a missing Quarto.</label></li>
 <li><label><input type="checkbox"><code>library(palmerpenguins)</code> and <code>head(penguins)</code> run in RStudio.</label></li>
 <li><label><input type="checkbox">Your AI tool answers a test question.</label></li>
+<li><label><input type="checkbox">Optional, for episode 08 only: <code>quarto check</code> runs without reporting a missing Quarto.</label></li>
 </ul>
 
 
