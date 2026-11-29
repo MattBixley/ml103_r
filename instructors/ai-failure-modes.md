@@ -13,9 +13,8 @@ AI output varies from run to run and between tools. Treat each entry as a patter
 | [Superseded arguments](#superseded-arguments) | `size =` on a line geom, or `gather()` and `spread()` | Episodes 05, 06 |
 | [Invented functions and arguments](#invented-functions-and-arguments) | A function or argument name that does not exist | Episodes 05, 06, 08 |
 | [Silently dropped NA values](#silently-dropped-na-values) | Row counts fall without a warning or a mention | Episodes 04, 05 |
-| [Wrong statistical interpretation](#wrong-statistical-interpretation) | A confident claim that a p-value is the probability the null is true | Episode 07 |
+| [Wrong statistical interpretation](#wrong-statistical-interpretation) | A confident claim that a p-value is the probability the null is true | Episode 08 (optional) |
 | [Simpson's paradox](#simpsons-paradox) | A correlation sign that flips when you group the data | Episode 07 |
-| [Invented Slurm modules and partitions](#invented-slurm-modules-and-partitions) | A module name or partition that `module spider` does not list | Episode 09 |
 | [Smart quotes from copy and paste](#smart-quotes-from-copy-and-paste) | `Error: unexpected input` on a line that looks correct | Episodes 04 to 08 |
 | [Truncated code in AI Mode](#truncated-code-in-ai-mode) | The answer ends mid-function, or shows `# ... rest of code` | Episodes 04 to 08 |
 | [Confidently wrong explanations](#confidently-wrong-explanations) | Plausible prose that contradicts the output | Episodes 07, 08 |
@@ -55,19 +54,13 @@ AI output varies from run to run and between tools. Treat each entry as a patter
 
 **What happens.** An AI assistant often explains a p-value as the probability that the null hypothesis is true, or treats a non-significant result as proof of no effect. Its interpretation can also ignore the assumptions of a test. The wording sounds confident, so learners tend to copy it into the report.
 
-**Teaching moment.** Use episode 07. Ask the AI to explain each line of the `summary()` output, then compare its explanation with a reference you trust. Ask it to name the assumptions and the conditions that would make the result wrong. Learners check one claim themselves before they accept any of them.
+**Teaching moment.** Use optional episode 08, where the report prints `summary(mass_model)`. Ask the AI to explain each line of the `summary()` output, then compare its explanation with a reference you trust. Ask it to name the assumptions and the conditions that would make the result wrong. Learners check one claim themselves before they accept any of them. In the live session, the nearest example is episode 07: an AI that reads the pooled slope as the relationship within each species.
 
 ## Simpson's Paradox
 
 **What happens.** In the penguins data, bill depth and bill length have a negative slope across all species combined, but a positive slope within each species. An AI answer that uses the pooled data gives a confident and wrong conclusion.
 
 **Teaching moment.** Ask learners to plot the data twice, once pooled and once coloured by species. Then ask the AI what the two plots show. The better prompt in episode 07 asks about grouping and confounders. Use it to show why prompt wording changes the answer.
-
-## Invented Slurm Modules and Partitions
-
-**What happens.** An AI assistant may invent a module name, such as an R or conda module with a version that the cluster does not install. It may also name a partition, account or resource limit that the cluster does not use. The script looks reasonable, and fails only when the scheduler rejects it.
-
-**Teaching moment.** Ask learners to run `module spider` on the cluster, or to check the documentation, before they accept any module name. Show how the AI's invented name differs from the real one. Do not criticise the learner who accepted it. Ask them to explain how they would check the name next time.
 
 ## Smart Quotes From Copy and Paste
 

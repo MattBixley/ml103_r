@@ -9,11 +9,11 @@
 **Objectives**
 - Create the `ml103-penguins` RStudio Project and install the two packages you need.
 - Open your AI tool and confirm it answers a test question.
-- Know the three-hour schedule and where the break falls.
+- Know the 90-minute schedule and what you can do afterwards.
 
 ## What you will build
 
-In this workshop, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots, run a basic statistical test, assemble a Quarto report, and write a Slurm job script. Slurm is the scheduler that runs jobs on a shared computing cluster.
+In this workshop, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots and check a statistical result. After the workshop, an optional extra shows you how to assemble the work into a Quarto report.
 
 The goal is not to let the AI do the work for you. The goal is to judge what it produces, check it, and say how you used it.
 
@@ -29,12 +29,14 @@ You work in one of two tracks. Both tracks run the same episodes at the same tim
 | What you do | Copy code from the AI, paste it into RStudio, run it, check it | Approve each action while the agent reads your project and runs R |
 | What the AI sees | Only what you paste | Every file in the project folder |
 
-Every episode from 04 onwards has an **Agent extension** callout for Track B.
+Most episodes have an **Agent extension** callout for Track B. In the R episodes, only 07 and the optional extra 08 have one; 04 to 06 leave it out.
 
 > [!TIP]
 > Test Google AI Mode in a private window before the session starts. Private windows are signed out, so your answers are not linked to your account. If AI Mode does not answer, use Duck.ai (https://duck.ai), then a logged-out ChatGPT (https://chatgpt.com).
 
-## The three-hour schedule
+## The 90-minute schedule
+
+The workshop runs for 90 minutes, with no break.
 
 | Episode | Topic | Minutes | Starts at minute |
 |---|---|---|---|
@@ -42,14 +44,13 @@ Every episode from 04 onwards has an **Agent extension** callout for Track B.
 | 01 | How LLMs work and AI ethics | 20 | 10 |
 | 02 | Rules of the road | 15 | 30 |
 | 03 | Anatomy of a good prompt | 10 | 45 |
-| 04 | Load and explore penguins | 15 | 55 |
-| 05 | Wrangle with dplyr | 25 | 70 |
-| | Break | 10 | 95 |
-| 06 | Visualise with ggplot2 | 20 | 105 |
-| 07 | Statistics: code you can run but do not understand | 15 | 125 |
-| 08 | Assemble the Quarto report and AI-use statement | 20 | 140 |
-| 09 | AI for Slurm scripts | 15 | 160 |
-| 10 | Verify and wrap-up | 5 | 175 |
+| 04 | Load and explore penguins | 5 | 55 |
+| 05 | Wrangle with dplyr | 10 | 60 |
+| 06 | Visualise with ggplot2 | 10 | 70 |
+| 07 | Statistics: code you can run but do not understand | 5 | 80 |
+| 10 | Verify and wrap-up | 5 | 85 |
+
+Episode 08, [Assemble the Quarto report and AI-use statement](../r/08-report.md), is an optional extra. Work through it after the workshop, or at your own pace.
 
 ## Set up your project
 
@@ -113,4 +114,4 @@ If the Terminal reports `claude: command not found`, follow the Claude Code sect
 - You use the `ml103-penguins` project for every episode from 04 onwards.
 - Track A uses Google Search AI Mode in a private window, with Duck.ai and a logged-out ChatGPT as backups.
 - Track B uses Claude Code in the RStudio Terminal, and you approve each action.
-- The break falls at minute 95.
+- The workshop runs for 90 minutes with no break. Episode 08, the Quarto report, is an optional extra for afterwards.

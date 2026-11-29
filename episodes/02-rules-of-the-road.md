@@ -53,7 +53,7 @@ squeue --me
 Better still, chain jobs so that the second one starts only when the first finishes successfully. Replace `4018273` with the job ID that `sbatch` printed for your first job:
 
 ```bash
-sbatch --dependency=afterok:4018273 report.sl
+sbatch --dependency=afterok:4018273 second_job.sh
 ```
 
 Do not run any of these:

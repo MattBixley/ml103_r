@@ -8,7 +8,6 @@ project:
     - r/0[4-7]-*.md
     - r/site-08-report.qmd
     - prompts/*.md
-    - slurm/README.md
     - extras/agent-track.md
     - instructors/*.md
     - resources.md
@@ -65,12 +64,8 @@ website:
             text: "06. Visualise with ggplot2"
           - href: r/07-statistics.md
             text: "07. Statistics: Code You Can Run but Do Not Understand"
-          - href: r/site-08-report.qmd
-            text: "08. Assemble the Quarto Report"
       - section: "Finishing up"
         contents:
-          - href: episodes/09-slurm-scripts.md
-            text: "09. AI for Slurm Scripts: Review and Write"
           - href: episodes/10-verify-wrap-up.md
             text: "10. Verify and Wrap-Up"
       - section: "Prompt library"
@@ -79,12 +74,10 @@ website:
             text: "Shared Prompts"
           - href: prompts/r-prompts.md
             text: "R Prompt Library"
-          - href: prompts/slurm-prompts.md
-            text: "Slurm Prompts (Episode 09)"
       - section: "Extras"
         contents:
-          - href: slurm/README.md
-            text: "Slurm Scripts for Episode 09"
+          - href: r/site-08-report.qmd
+            text: "Extra: Assemble the Quarto Report"
           - href: extras/agent-track.md
             text: "Agent Track: Going Further with Claude Code"
       - section: "Instructors"

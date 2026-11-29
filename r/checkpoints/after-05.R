@@ -46,4 +46,3 @@ nrow(penguins_clean)                                              # 333
 table(penguins_clean$species)                                     # 146, 68, 119
 colSums(is.na(penguins_clean))                                    # all zero
 tapply(penguins_clean$body_mass_g, penguins_clean$species, mean)  # matches body_mass_mean
-aggregate(body_mass_g ~ species, data = penguins_clean, FUN = sd) # matches body_mass_sd

@@ -6,7 +6,7 @@
   <img src="REANNZ_logo.png" alt="REANNZ logo" width="200"/>
 </div>
 
-In this three-hour workshop you use a generative AI assistant to write a complete, reproducible R report on the penguins dataset, plus a Slurm job script for running it on a cluster. You also learn to judge, check and disclose what the AI produces. Each coding step shows a weak prompt, the failures it typically causes, and a better prompt that fixes them. You write your own prompt before you see the better one.
+In this 90-minute workshop you use a generative AI assistant to explore, wrangle, plot and test the penguins dataset in R. An optional extra shows you how to turn the work into a reproducible Quarto report. You also learn to judge, check and disclose what the AI produces. Each coding step shows a weak prompt, the failures it typically causes, and a better prompt that fixes them. You write your own prompt before you see the better one.
 
 ## Who This Is For
 
@@ -35,11 +35,11 @@ Both tracks run in the same room at the same time. Choose the one that matches t
 | How you work | Write a prompt, copy the code, paste it into RStudio, run it, check it | The agent reads your project, edits files and runs R. You approve each action. |
 | Rules that apply | Ethics and your institution's AI policy | The same, plus agent rules (REANNZ `AGENTS.md` is the worked example) |
 
-Every episode has an **Agent extension** callout for Track B. It sets the same task as an agent task with acceptance criteria. Track B also asks the agent to render, review and fix its own output.
+Most episodes have an **Agent extension** callout for Track B (in the R episodes, 07 and the optional 08). It sets the same task as an agent task with acceptance criteria. Track B also asks the agent to render, review and fix its own output.
 
 ## Schedule
 
-The workshop runs for 180 minutes, including a 10-minute break after episode 05.
+The workshop runs for 90 minutes, with no break.
 
 | # | Episode | Minutes |
 |---|---|---|
@@ -47,17 +47,16 @@ The workshop runs for 180 minutes, including a 10-minute break after episode 05.
 | 01 | [How LLMs work and AI ethics in research](episodes/01-ai-and-ethics.md) | 20 |
 | 02 | [Rules of the road: REANNZ policies and agent rules](episodes/02-rules-of-the-road.md) | 15 |
 | 03 | [Anatomy of a good prompt](episodes/03-prompt-anatomy.md) | 10 |
-| 04 | [Load and explore penguins](r/04-explore.md) | 15 |
-| 05 | [Wrangle with dplyr](r/05-wrangle.md) | 25 |
-| | Break | 10 |
-| 06 | [Visualise with ggplot2](r/06-visualise.md) | 20 |
-| 07 | [Statistics, code you can run but do not yet understand](r/07-statistics.md) | 15 |
-| 08 | [Assemble the Quarto report and AI-use statement](r/08-report.md) | 20 |
-| 09 | [AI for Slurm scripts: review and write](episodes/09-slurm-scripts.md) | 15 |
+| 04 | [Load and explore penguins](r/04-explore.md) | 5 |
+| 05 | [Wrangle with dplyr](r/05-wrangle.md) | 10 |
+| 06 | [Visualise with ggplot2](r/06-visualise.md) | 10 |
+| 07 | [Statistics, code you can run but do not yet understand](r/07-statistics.md) | 5 |
 | 10 | [Verify and wrap up](episodes/10-verify-wrap-up.md) | 5 |
-| | **Total** | **180** |
+| | **Total** | **90** |
 
-Episodes 04 to 08 build one report. If you fall behind, copy the checkpoint file for the episode you missed from `r/checkpoints/` and carry on. Instructors can find a minute-by-minute plan in [instructors/timing.md](instructors/timing.md).
+Episode 08, [Assemble the Quarto report and AI-use statement](r/08-report.md), is an optional extra. Work through it after the workshop, or at your own pace if you are learning alone.
+
+Episodes 04 to 07 build one analysis, and episode 08 turns it into a report. If you fall behind, copy the checkpoint file for the episode you missed from `r/checkpoints/` and carry on. Instructors can find a minute-by-minute plan in [instructors/timing.md](instructors/timing.md).
 
 ## How to Use These Notes
 
@@ -79,12 +78,11 @@ Do the **Check it** step every time. Skipping it is the most common way to end u
 ml103_r/
 ├── README.md                 This file
 ├── setup.md                  R setup, for local, Posit Cloud and servers
-├── episodes/                 Episodes 00 to 03, 09 and 10
-├── r/                        R steps for episodes 04 to 08
+├── episodes/                 Episodes 00 to 03 and 10
+├── r/                        R steps for episodes 04 to 07, and the optional episode 08
 │   ├── checkpoints/          Catch-up files for each episode
 │   └── solutions/            Reference analysis.R and Quarto report
-├── prompts/                  Copy-paste library of weak and better prompts (R, Slurm)
-├── slurm/                    Flawed script to review, and R reference scripts
+├── prompts/                  Copy-paste library of weak and better prompts
 ├── extras/                   Deeper Track B material, and example agent rules files
 └── instructors/              Timing, AI failure modes and demo notes
 ```

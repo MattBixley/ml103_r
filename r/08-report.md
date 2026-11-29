@@ -1,6 +1,13 @@
 # 08. Assemble the Quarto Report
 
-**Time:** 20 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** about 20 min, self-paced · **Track A** (web AI) and **Track B** (agents)
+
+> [!NOTE]
+> **Optional extra.** This episode is not part of the timed 90-minute workshop.
+> Work through it after the session, or at your own pace if you are learning
+> alone. It turns the `analysis.R` you built in episodes 04 to 07 into a
+> reproducible Quarto report. If your script is incomplete, start from
+> `r/checkpoints/after-07.R`.
 
 **Questions**
 - How do I turn `analysis.R` into a report that anyone can re-run?
@@ -55,9 +62,8 @@ Try it in your AI assistant before reading on.
 
 ```text
 I have an R script analysis.R (tidyverse, palmerpenguins, native pipe |>) that
-creates penguins_clean, species_summary, p_bill, p_mass and
-mass_model <- lm(body_mass_g ~ species, data = penguins_clean).
-Here is the script:
+creates penguins_clean, species_summary and p_bill, and fits the overall and
+per-species slopes of bill_depth_mm on bill_length_mm. Here is the script:
 
 <paste analysis.R>
 
@@ -68,8 +74,10 @@ Turn it into a Quarto document penguins_report.qmd that renders to HTML with
 - A setup chunk that loads the packages (message: false)
 - Sections: Introduction and data source; Data cleaning; Summary tables
   (by species, island and sex, using knitr::kable); Figures; Simple comparison
-  (overall vs per-species slopes, mass_model); Limitations; AI-use statement;
+  (overall vs per-species slopes); Limitations; AI-use statement;
   Session information (sessionInfo())
+- In Simple comparison, also fit a new model in the report:
+  mass_model <- lm(body_mass_g ~ species, data = penguins_clean)
 - Use Quarto #| chunk options with labels, figure captions and fig-width: 7,
   fig-height: 5
 - Create every object inside the document. No install.packages(), setwd() or
@@ -82,6 +90,7 @@ placeholder sentence: I will write those myself.
 | Part of the prompt | What it fixes |
 |---|---|
 | Pasted `analysis.R` and the object names | The AI reuses your checked code, not new code |
+| The exact `mass_model <- lm(...)` line | The one new model is fitted the way you chose, not the AI's way |
 | `quarto render penguins_report.qmd` and `format: html` | A Quarto file, not R Markdown |
 | `embed-resources: true` | One HTML file you can email or upload, with figures inside it |
 | `code-fold: true` | Readers see results first; code is one click away |
@@ -170,11 +179,13 @@ Output created: penguins_report.html
 
 ### Write the Limitations and AI-use statement yourself
 
-**Limitations.** Use what you found in episode 07. At minimum: the data are
-observational; species and island are confounded (Chinstrap only on Dream,
-Gentoo only on Biscoe); the body mass model ignores sex; which rows you removed
-and why; which assumptions you did not check. If you left out an analysis
-because you could not explain it, say so here.
+**Limitations.** Start from what you found in episode 07: pooling the species
+reversed the bill length and depth slope, so species is a confounder. At
+minimum: the data are observational; species and island are confounded
+(Chinstrap only on Dream, Gentoo only on Biscoe); `mass_model` ignores sex,
+although males are heavier in every species; which rows you removed and why;
+which model assumptions (normal residuals, equal variance) you did not check.
+If you left out an analysis because you could not explain it, say so here.
 
 Also ask: could more data change this conclusion, or is it variation that more
 data would not remove
@@ -239,6 +250,9 @@ the `.qmd`. Open it in your browser.
 - **Numbers match.** The Data cleaning section should say 11 rows removed and
   333 rows left. The species table should match `species_summary` from
   `analysis.R`. The Simple comparison should report an overall slope of −0.082.
+- **Model matches base R.** The `mass_model` intercept is the Adelie mean body
+  mass: check it against
+  `tapply(penguins_clean$body_mass_g, penguins_clean$species, mean)` (3706 g).
 - **One file.** There should be no `penguins_report_files/` folder next to the
   HTML. If there is, `embed-resources: true` is missing or mis-indented.
 - **Every section present**, including Limitations, the AI-use statement and
@@ -308,7 +322,7 @@ sessionInfo()
 > **Agent extension (Track B)**
 > ```text
 > Create penguins_report.qmd from analysis.R with the YAML header and section
-> list in episode 08. Render it with `quarto render penguins_report.qmd`, read
+> list in this episode. Render it with `quarto render penguins_report.qmd`, read
 > any errors, fix them and render again. Acceptance: the render finishes with
 > no errors or warnings; no penguins_report_files/ folder; every number in the
 > text comes from inline R code; the Limitations and AI-use statement sections

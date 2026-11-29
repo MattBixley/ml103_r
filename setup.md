@@ -24,7 +24,7 @@ If you cannot install software on your computer, use one of these options instea
 
 ## Install Quarto
 
-Quarto builds the report in [episode 08](r/08-report.md). Recent versions of RStudio include Quarto. To check, open the **Terminal** tab in RStudio (or any terminal) and run:
+Quarto builds the report in [episode 08](r/08-report.md), an optional extra that you can do after the workshop. Recent versions of RStudio include Quarto. To check, open the **Terminal** tab in RStudio (or any terminal) and run:
 
 ```bash
 quarto check

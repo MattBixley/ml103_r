@@ -106,7 +106,7 @@ Try it in your AI assistant before reading on.
 Shared (language-agnostic) episodes may drop the prompt-pair sections where they do
 not apply (01, 02, 10), but keep the header block and Key points.
 
-## Shared R project contract (episodes 04 to 09 depend on these names)
+## Shared R project contract (episodes 04 to 07, and optional 08, depend on these names)
 
 - Project folder: `ml103-penguins/` (an RStudio Project, `ml103-penguins.Rproj`)
 - Data: `palmerpenguins::penguins` (canonical). Mention base R 4.5
@@ -115,7 +115,7 @@ not apply (01, 02, 10), but keep the header block and Key points.
 - Style: tidyverse, native pipe `|>`, R ≥ 4.3, `library(tidyverse)` +
   `library(palmerpenguins)`. ggplot2 `linewidth=` not `size=` for lines.
 - Working script: `analysis.R` (episodes 04 to 07). Report: `penguins_report.qmd`
-  (episode 08), rendered with `quarto render penguins_report.qmd` to HTML.
+  (optional episode 08), rendered with `quarto render penguins_report.qmd` to HTML.
 - Objects:
   - `penguins_clean`: rows with missing `sex` removed (the 11 incomplete rows, which
     include the 2 rows with missing measurements), plus column `body_mass_kg`
@@ -123,8 +123,11 @@ not apply (01, 02, 10), but keep the header block and Key points.
     species
   - `p_bill`: bill length vs depth scatter, coloured by species, + per-species `lm`
     lines
-  - `p_mass`: body mass by species, boxplot + jittered points, faceted or filled by sex
-  - `mass_model <- lm(body_mass_g ~ species, data = penguins_clean)`
+  - `p_mass`: body mass by species, boxplot + jittered points, faceted by sex. Not
+    taught in episode 06; created only by the catch-up files from `after-06.R` on,
+    for optional episode 08
+  - `mass_model <- lm(body_mass_g ~ species, data = penguins_clean)`: not in
+    `analysis.R`; fitted inside the report in optional episode 08
 - Figures saved to `figures/` with `ggsave(width = 7, height = 5, dpi = 300)`.
 - Checkpoints: `r/checkpoints/after-04.R` … `after-07.R`, `after-08.qmd`. Each file
   runs on its own from a fresh session.

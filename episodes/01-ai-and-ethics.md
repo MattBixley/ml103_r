@@ -10,7 +10,7 @@
 **Objectives**
 - Recognise the three typical kinds of invented code: a function, an argument and a column name.
 - Name the kinds of data you must not paste into a web AI tool.
-- Draft an AI-use disclosure statement that you reuse in episode 08 ([r/08-report.md](../r/08-report.md)).
+- Draft an AI-use disclosure statement. You can add it to a report in the optional episode 08 ([r/08-report.md](../r/08-report.md)).
 
 ## How a language model writes text
 
@@ -73,7 +73,7 @@ Research integrity covers three things:
 
 - **Authorship.** An AI tool cannot be an author. You are responsible for every claim in your work.
 - **Disclosure.** Say which tool you used and what it did. You write this statement in Exercise 2.
-- **Reproducibility.** Record the prompts you used and the package versions you ran. Episode 08 shows how to record versions with `sessionInfo()` ([r/08-report.md](../r/08-report.md)).
+- **Reproducibility.** Record the prompts you used and the package versions you ran. The optional episode 08 shows how to record versions with `sessionInfo()` ([r/08-report.md](../r/08-report.md)).
 
 For national guidance, read Royal Society Te Apārangi, *Guidelines for the best practice use of GenAI in research* (June 2025): [PDF](https://www.royalsociety.org.nz/assets/Guidelines-for-the-best-practice-use-of-GenAI-in-research_Royal-Society-Te-Aparangi_June-2025_English-.pdf). Read its section on disclosure before you finalise your statement.
 

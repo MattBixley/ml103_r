@@ -37,8 +37,8 @@ Example rules file from ML103: AI-Assisted Coding with R. Copy it into your
 
 - Never install, update or remove R packages without asking me.
 - Ask before deleting, moving or renaming any file.
-- Ask before running any command that is not R, Quarto, a read-only `git` command,
-  `bash -n` or `sbatch --test-only`. Always ask before a real `sbatch`, `scancel` or delete.
+- Ask before running any command that is not R, Quarto or a read-only `git`
+  command. Always ask before a delete.
 - If a request is unclear, ask a question instead of guessing.
 
 ## Secrets and Access
