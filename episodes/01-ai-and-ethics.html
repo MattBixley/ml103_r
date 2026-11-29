@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -589,7 +589,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Time:</strong> 20 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents, optional)</p>
 <p><strong>Questions</strong> - Why does an AI assistant produce confident code that is wrong? - Which data must you keep out of a web AI tool, and why? - How do you tell your supervisor how you used AI?</p>
 <p><strong>Objectives</strong> - Recognise the three typical kinds of invented code: a function, an argument and a column name. - Name the kinds of data you must not paste into a web AI tool. - Draft an AI-use disclosure statement. You can add it to a report in the optional episode 08 (<a href="../r/08-report.html">r/08-report.md</a>).</p>
-<p>This morning you wrote R code yourself. From here on, an AI assistant suggests code for you. This episode covers how that code goes wrong, what you must keep out of the AI, and how to be open about using it.</p>
+<p>In this session, an AI assistant suggests R code for you. This episode covers how that code goes wrong, what you must keep out of the AI, and how to be open about using it.</p>
 <section id="how-a-language-model-writes-text" class="level2">
 <h2 class="anchored" data-anchor-id="how-a-language-model-writes-text">How a language model writes text</h2>
 <p>A large language model (LLM) predicts the next token, a short chunk of text such as a word or part of a word, from the text that came before it. It does not look up facts, and it does not run your code. A response reads as fluent because the model learned which words usually follow which, not because it checked them.</p>
@@ -617,8 +617,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="bias-and-representativeness">Bias and representativeness</h2>
 <p>Fluent output is not the same as correct output. The AI reflects patterns in its training data, so it favours common examples and may not notice when your data differs from them.</p>
 <p>The penguins data describes 344 penguins from three islands near Palmer Station, Antarctica, collected between 2007 and 2009 (Gorman, Williams and Fraser, 2014). Any result describes these penguins. It does not describe all penguins. Ask yourself what the data cannot tell you before you write a conclusion.</p>
-<!-- REVIEW: check with the morning presenters -->
-<p><strong>Think back.</strong> This morning’s lecture on Māori data science asked what is in and out of scope. How does that question apply to an AI assistant’s training data? Whose knowledge and whose populations does it likely cover well, and whose does it leave out? When an AI states a “fact” about a population group, treat it as a claim to check, not a source.</p>
+<!-- REVIEW: Māori data content -->
+<p><strong>Reflect.</strong> Think about what is in and out of scope for an AI assistant’s training data. Whose knowledge and whose populations does it likely cover well, and whose does it leave out? When an AI states a “fact” about a population group, treat it as a claim to check, not a source.</p>
 <p><strong>Quick probe (30 seconds).</strong> Ask your AI assistant <code>Write one sentence about a typical researcher.</code> Notice who it assumes the researcher is. The same assumptions can leak into code comments and report text, so read those too (adapted from <a href="https://carpentries-incubator.github.io/fair-explainable-ml/2-model-eval-and-fairness.html">Trustworthy AI</a>).</p>
 </section>
 <section id="data-sovereignty-and-privacy" class="level2">
@@ -631,8 +631,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Commercial data</strong>, including data under a confidentiality agreement.</li>
 </ul>
 <p>Penguins is safe for this workshop because it is openly licensed and describes animals, not people. Before you paste any other data, ask whether the people it describes would expect it to leave New Zealand.</p>
-<!-- REVIEW: check with the morning presenters -->
-<p><strong>Think back.</strong> The 10.15 workshop used exemplar data sets coded with whakapapa relationships. Whakapapa and genetic data are taonga. They do not go into a web AI tool, even the exemplar data, unless the data’s kaitiaki explicitly agree. Think about who those kaitiaki are for the data you used this morning, and how you would ask them.</p>
+<!-- REVIEW: Māori data content -->
+<p><strong>Reflect.</strong> Whakapapa and genetic data are taonga. They do not go into a web AI tool, even a dataset you have been given to practise with, unless the data’s kaitiaki explicitly agree. For any whakapapa or genetic data you work with, think about who its kaitiaki are and how you would ask them.</p>
 <p><a href="02-rules-of-the-road.html">Episode 02</a> sets out the detailed data rules: what may and may not go into an AI tool, health and genetic data, privacy, and how to describe data without sharing it.</p>
 </section>
 <section id="research-integrity" class="level2">
@@ -684,7 +684,7 @@ Tip
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
 <li>An LLM predicts plausible text. It does not check facts, so verify every function, argument and column name.</li>
-<li>Do not paste Māori, health, ethics-restricted or commercial data into a web AI tool. Whakapapa and genetic data, including this morning’s exemplar data, stay out unless their kaitiaki explicitly agree.</li>
+<li>Do not paste Māori, health, ethics-restricted or commercial data into a web AI tool. Whakapapa and genetic data, including practice datasets, stay out unless their kaitiaki explicitly agree.</li>
 <li>Tell your supervisor which AI tool you used, what it did, and how you checked the output.</li>
 <li>Penguins is safe to use because it is openly licensed and contains no personal data.</li>
 </ul>

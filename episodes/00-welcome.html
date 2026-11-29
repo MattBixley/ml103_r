@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -547,7 +547,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#where-this-session-fits-in-your-day" id="toc-where-this-session-fits-in-your-day" class="nav-link active" data-scroll-target="#where-this-session-fits-in-your-day">Where this session fits in your day</a></li>
+  <li><a href="#where-this-session-fits" id="toc-where-this-session-fits" class="nav-link active" data-scroll-target="#where-this-session-fits">Where this session fits</a></li>
   <li><a href="#what-you-will-build" id="toc-what-you-will-build" class="nav-link" data-scroll-target="#what-you-will-build">What you will build</a></li>
   <li><a href="#your-ai-tool" id="toc-your-ai-tool" class="nav-link" data-scroll-target="#your-ai-tool">Your AI tool</a></li>
   <li><a href="#the-90-minute-schedule" id="toc-the-90-minute-schedule" class="nav-link" data-scroll-target="#the-90-minute-schedule">The 90-minute schedule</a></li>
@@ -585,16 +585,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents, optional)</p>
-<p><strong>Questions</strong> - How does this session build on the R you used this morning? - Is your laptop ready, and which AI tool do you use?</p>
+<p><strong>Questions</strong> - What does this session add to the R you already know? - Is your laptop ready, and which AI tool do you use?</p>
 <p><strong>Objectives</strong> - Open the <code>ml103-penguins</code> RStudio Project and load the two packages you need. - Open your AI tool and confirm it answers a test question. - Know the 90-minute schedule and what you can do afterwards.</p>
-<section id="where-this-session-fits-in-your-day" class="level2">
-<h2 class="anchored" data-anchor-id="where-this-session-fits-in-your-day">Where this session fits in your day</h2>
-<p>This is the third session of the day. This morning’s lecture asked what Māori data science covers and what is in or out of scope. In the 10.15 workshop you used R to calculate disease risk from exemplar data sets. This session adds one more skill on top of that R: using a generative AI assistant to help you write code, and checking what it gives you.</p>
+<section id="where-this-session-fits" class="level2">
+<h2 class="anchored" data-anchor-id="where-this-session-fits">Where this session fits</h2>
+<p>ML103 is for interns who may be new to R. It adds one skill on top of whatever R you already have: using a generative AI assistant to help you write code, and checking what it gives you.</p>
 </section>
 <section id="what-you-will-build" class="level2">
 <h2 class="anchored" data-anchor-id="what-you-will-build">What you will build</h2>
 <p>In this session, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots and check a statistical result. After the session, an optional extra shows you how to assemble the work into a Quarto report.</p>
-<p>The penguins data is open, and it describes animals, not people. That is why you use it here instead of this morning’s data. <a href="02-rules-of-the-road.html">Episode 02</a> explains which data may go into an AI tool.</p>
+<p>The penguins data is open, and it describes animals, not people. That is why you use it here instead of health or whakapapa data. <a href="02-rules-of-the-road.html">Episode 02</a> explains which data may go into an AI tool.</p>
 <p>The goal is not to let the AI do the work for you. The goal is to judge what it produces, check it, and say how you used it.</p>
 <p>Use the AI as a tutor or navigator, not an autopilot: ask it to explain, and you decide where the code goes. If an answer uses functions you have not met, add “I am new to R” to your prompt and ask again for the simplest version (adapted from <a href="https://carpentries.github.io/instructor-training-genai/expertise.html">GenAI in Workshops: Instructor Training Bonus Module</a>).</p>
 </section>
@@ -726,10 +726,10 @@ Tip
 </section>
 <section id="quick-check-your-laptop" class="level2">
 <h2 class="anchored" data-anchor-id="quick-check-your-laptop">Quick check: your laptop</h2>
-<p>R and RStudio are already on your laptop from the 10.15 workshop. This check takes two minutes. If R or RStudio is not installed, or your R version is older than 4.3, follow <a href="../setup.html">setup.md</a> and ask a helper.</p>
+<p>If R and RStudio are already installed on your laptop, check they work: this takes two minutes. Otherwise, or if your R version is older than 4.3, follow the full install in <a href="../setup.html">setup.md</a> and ask a helper.</p>
 <p><strong>1. Create the RStudio Project</strong></p>
 <ol type="1">
-<li>Open RStudio, as you did this morning.</li>
+<li>Open RStudio.</li>
 <li>Choose <strong>File</strong> &gt; <strong>New Project</strong> &gt; <strong>New Directory</strong> &gt; <strong>New Project</strong>.</li>
 <li>Type <code>ml103-penguins</code> in the <strong>Directory name</strong> box.</li>
 <li>Choose where to save the folder, then select <strong>Create Project</strong>.</li>
@@ -774,7 +774,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Track B:</strong> the project folder is the agent’s workspace, so the agent can read every file in it. Keep this morning’s whakapapa and disease-risk files out of the folder. <a href="02-rules-of-the-road.html">Episode 02</a> explains why.</p>
+<p><strong>Track B:</strong> the project folder is the agent’s workspace, so the agent can read every file in it. Keep any whakapapa, genetic or health data files out of the folder. <a href="02-rules-of-the-road.html">Episode 02</a> explains why.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -795,7 +795,7 @@ Tip
 <section id="key-points" class="level2">
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
-<li>This session adds AI-assisted coding, and checking the AI’s output, to the R you used this morning.</li>
+<li>This session adds AI-assisted coding, and checking the AI’s output, to the R you already know.</li>
 <li>You use the <code>ml103-penguins</code> project for every episode from 04 onwards.</li>
 <li>Everyone uses Track A: Google Search AI Mode in a private window, with Duck.ai and a logged-out ChatGPT as backups.</li>
 <li>Track B, Claude Code in the RStudio Terminal, is optional. If you use it, you approve each action.</li>
