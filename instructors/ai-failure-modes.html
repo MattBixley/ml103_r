@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -396,12 +396,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -410,12 +404,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -442,12 +430,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -458,8 +440,8 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -538,7 +520,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#silently-dropped-na-values" id="toc-silently-dropped-na-values" class="nav-link" data-scroll-target="#silently-dropped-na-values">Silently Dropped NA Values</a></li>
   <li><a href="#wrong-statistical-interpretation" id="toc-wrong-statistical-interpretation" class="nav-link" data-scroll-target="#wrong-statistical-interpretation">Wrong Statistical Interpretation</a></li>
   <li><a href="#simpsons-paradox" id="toc-simpsons-paradox" class="nav-link" data-scroll-target="#simpsons-paradox">Simpson’s Paradox</a></li>
-  <li><a href="#invented-slurm-modules-and-partitions" id="toc-invented-slurm-modules-and-partitions" class="nav-link" data-scroll-target="#invented-slurm-modules-and-partitions">Invented Slurm Modules and Partitions</a></li>
   <li><a href="#smart-quotes-from-copy-and-paste" id="toc-smart-quotes-from-copy-and-paste" class="nav-link" data-scroll-target="#smart-quotes-from-copy-and-paste">Smart Quotes From Copy and Paste</a></li>
   <li><a href="#truncated-code-in-ai-mode" id="toc-truncated-code-in-ai-mode" class="nav-link" data-scroll-target="#truncated-code-in-ai-mode">Truncated Code in AI Mode</a></li>
   <li><a href="#confidently-wrong-explanations" id="toc-confidently-wrong-explanations" class="nav-link" data-scroll-target="#confidently-wrong-explanations">Confidently Wrong Explanations</a></li>
@@ -610,7 +591,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td><a href="#wrong-statistical-interpretation">Wrong statistical interpretation</a></td>
 <td>A confident claim that a p-value is the probability the null is true</td>
-<td>Episode 07</td>
+<td>Episode 08 (optional)</td>
 </tr>
 <tr class="odd">
 <td><a href="#simpsons-paradox">Simpson’s paradox</a></td>
@@ -618,26 +599,21 @@ ul.task-list li input[type="checkbox"] {
 <td>Episode 07</td>
 </tr>
 <tr class="even">
-<td><a href="#invented-slurm-modules-and-partitions">Invented Slurm modules and partitions</a></td>
-<td>A module name or partition that <code>module spider</code> does not list</td>
-<td>Episode 09</td>
-</tr>
-<tr class="odd">
 <td><a href="#smart-quotes-from-copy-and-paste">Smart quotes from copy and paste</a></td>
 <td><code>Error: unexpected input</code> on a line that looks correct</td>
 <td>Episodes 04 to 08</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#truncated-code-in-ai-mode">Truncated code in AI Mode</a></td>
 <td>The answer ends mid-function, or shows <code># ... rest of code</code></td>
 <td>Episodes 04 to 08</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#confidently-wrong-explanations">Confidently wrong explanations</a></td>
 <td>Plausible prose that contradicts the output</td>
 <td>Episodes 07, 08</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#outdated-quarto-and-r-markdown-yaml">Outdated Quarto and R Markdown YAML</a></td>
 <td>YAML that renders in an old format or fails to render</td>
 <td>Episode 08</td>
@@ -673,17 +649,12 @@ ul.task-list li input[type="checkbox"] {
 <section id="wrong-statistical-interpretation" class="level2">
 <h2 class="anchored" data-anchor-id="wrong-statistical-interpretation">Wrong Statistical Interpretation</h2>
 <p><strong>What happens.</strong> An AI assistant often explains a p-value as the probability that the null hypothesis is true, or treats a non-significant result as proof of no effect. Its interpretation can also ignore the assumptions of a test. The wording sounds confident, so learners tend to copy it into the report.</p>
-<p><strong>Teaching moment.</strong> Use episode 07. Ask the AI to explain each line of the <code>summary()</code> output, then compare its explanation with a reference you trust. Ask it to name the assumptions and the conditions that would make the result wrong. Learners check one claim themselves before they accept any of them.</p>
+<p><strong>Teaching moment.</strong> Use optional episode 08, where the report prints <code>summary(mass_model)</code>. Ask the AI to explain each line of the <code>summary()</code> output, then compare its explanation with a reference you trust. Ask it to name the assumptions and the conditions that would make the result wrong. Learners check one claim themselves before they accept any of them. In the live session, the nearest example is episode 07: an AI that reads the pooled slope as the relationship within each species.</p>
 </section>
 <section id="simpsons-paradox" class="level2">
 <h2 class="anchored" data-anchor-id="simpsons-paradox">Simpson’s Paradox</h2>
 <p><strong>What happens.</strong> In the penguins data, bill depth and bill length have a negative slope across all species combined, but a positive slope within each species. An AI answer that uses the pooled data gives a confident and wrong conclusion.</p>
 <p><strong>Teaching moment.</strong> Ask learners to plot the data twice, once pooled and once coloured by species. Then ask the AI what the two plots show. The better prompt in episode 07 asks about grouping and confounders. Use it to show why prompt wording changes the answer.</p>
-</section>
-<section id="invented-slurm-modules-and-partitions" class="level2">
-<h2 class="anchored" data-anchor-id="invented-slurm-modules-and-partitions">Invented Slurm Modules and Partitions</h2>
-<p><strong>What happens.</strong> An AI assistant may invent a module name, such as an R or conda module with a version that the cluster does not install. It may also name a partition, account or resource limit that the cluster does not use. The script looks reasonable, and fails only when the scheduler rejects it.</p>
-<p><strong>Teaching moment.</strong> Ask learners to run <code>module spider</code> on the cluster, or to check the documentation, before they accept any module name. Show how the AI’s invented name differs from the real one. Do not criticise the learner who accepted it. Ask them to explain how they would check the name next time.</p>
 </section>
 <section id="smart-quotes-from-copy-and-paste" class="level2">
 <h2 class="anchored" data-anchor-id="smart-quotes-from-copy-and-paste">Smart Quotes From Copy and Paste</h2>

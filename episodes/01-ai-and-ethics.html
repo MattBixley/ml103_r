@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -606,7 +588,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <p><strong>Time:</strong> 20 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
 <p><strong>Questions</strong> - Why does an AI assistant produce confident code that is wrong? - Which data must you keep out of a web AI tool, and why? - How do you disclose AI use in research?</p>
-<p><strong>Objectives</strong> - Recognise the three typical kinds of invented code: a function, an argument and a column name. - Name the kinds of data you must not paste into a web AI tool. - Draft an AI-use disclosure statement that you reuse in episode 08 (<a href="../r/08-report.html">r/08-report.md</a>).</p>
+<p><strong>Objectives</strong> - Recognise the three typical kinds of invented code: a function, an argument and a column name. - Name the kinds of data you must not paste into a web AI tool. - Draft an AI-use disclosure statement. You can add it to a report in the optional episode 08 (<a href="../r/08-report.html">r/08-report.md</a>).</p>
 <section id="how-a-language-model-writes-text" class="level2">
 <h2 class="anchored" data-anchor-id="how-a-language-model-writes-text">How a language model writes text</h2>
 <p>A large language model (LLM) predicts the next token, a short chunk of text such as a word or part of a word, from the text that came before it. It does not look up facts, and it does not run your code. A response reads as fluent because the model learned which words usually follow which, not because it checked them.</p>
@@ -653,7 +635,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li><strong>Authorship.</strong> An AI tool cannot be an author. You are responsible for every claim in your work.</li>
 <li><strong>Disclosure.</strong> Say which tool you used and what it did. You write this statement in Exercise 2.</li>
-<li><strong>Reproducibility.</strong> Record the prompts you used and the package versions you ran. Episode 08 shows how to record versions with <code>sessionInfo()</code> (<a href="../r/08-report.html">r/08-report.md</a>).</li>
+<li><strong>Reproducibility.</strong> Record the prompts you used and the package versions you ran. The optional episode 08 shows how to record versions with <code>sessionInfo()</code> (<a href="../r/08-report.html">r/08-report.md</a>).</li>
 </ul>
 <p>For national guidance, read Royal Society Te Apārangi, <em>Guidelines for the best practice use of GenAI in research</em> (June 2025): <a href="https://www.royalsociety.org.nz/assets/Guidelines-for-the-best-practice-use-of-GenAI-in-research_Royal-Society-Te-Aparangi_June-2025_English-.pdf">PDF</a>. Read its section on disclosure before you finalise your statement.</p>
 </section>

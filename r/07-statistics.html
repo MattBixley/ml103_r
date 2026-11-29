@@ -71,7 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../r/08-report.html" rel="next">
+<link href="../episodes/10-verify-wrap-up.html" rel="next">
 <link href="../r/06-visualise.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -567,19 +549,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#bill-length-and-bill-depth" id="toc-bill-length-and-bill-depth" class="nav-link active" data-scroll-target="#bill-length-and-bill-depth">Bill Length and Bill Depth</a>
   <ul class="collapse">
-  <li><a href="#prompt-1-the-quick-version" id="toc-prompt-1-the-quick-version" class="nav-link" data-scroll-target="#prompt-1-the-quick-version">Prompt 1: the quick version</a></li>
-  <li><a href="#what-typically-goes-wrong" id="toc-what-typically-goes-wrong" class="nav-link" data-scroll-target="#what-typically-goes-wrong">What typically goes wrong</a></li>
-  <li><a href="#prompt-2-a-better-version" id="toc-prompt-2-a-better-version" class="nav-link" data-scroll-target="#prompt-2-a-better-version">Prompt 2: a better version</a></li>
+  <li><a href="#prompt" id="toc-prompt" class="nav-link" data-scroll-target="#prompt">Prompt</a></li>
   <li><a href="#check-it" id="toc-check-it" class="nav-link" data-scroll-target="#check-it">Check it</a></li>
-  </ul></li>
-  <li><a href="#body-mass-by-species" id="toc-body-mass-by-species" class="nav-link" data-scroll-target="#body-mass-by-species">Body Mass by Species</a>
-  <ul class="collapse">
-  <li><a href="#prompt-1-the-quick-version-1" id="toc-prompt-1-the-quick-version-1" class="nav-link" data-scroll-target="#prompt-1-the-quick-version-1">Prompt 1: the quick version</a></li>
-  <li><a href="#what-typically-goes-wrong-1" id="toc-what-typically-goes-wrong-1" class="nav-link" data-scroll-target="#what-typically-goes-wrong-1">What typically goes wrong</a></li>
-  <li><a href="#prompt-2-a-better-version-1" id="toc-prompt-2-a-better-version-1" class="nav-link" data-scroll-target="#prompt-2-a-better-version-1">Prompt 2: a better version</a></li>
-  <li><a href="#check-it-1" id="toc-check-it-1" class="nav-link" data-scroll-target="#check-it-1">Check it</a></li>
-  <li><a href="#optional-a-t-test-and-when-it-would-be-wrong" id="toc-optional-a-t-test-and-when-it-would-be-wrong" class="nav-link" data-scroll-target="#optional-a-t-test-and-when-it-would-be-wrong">Optional: a t-test, and when it would be wrong</a></li>
-  <li><a href="#optional-a-review-only-second-opinion" id="toc-optional-a-review-only-second-opinion" class="nav-link" data-scroll-target="#optional-a-review-only-second-opinion">Optional: a review-only second opinion</a></li>
   </ul></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
   </ul>
@@ -608,36 +579,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 15 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - Why is a confident AI answer to a statistics question dangerous? - How do I use an AI to understand model output, not just produce it?</p>
-<p><strong>Objectives</strong> - Show Simpson’s paradox in the penguins data with <code>lm()</code>. - Fit <code>mass_model</code> and check one AI claim about <code>summary(mass_model)</code> yourself. - Optional: ask an AI when a t-test would be wrong, and act on the answer.</p>
-<p>An AI assistant makes it trivial to produce statistical output. It does not make you able to interpret it. The rule for this episode, and for your report: <strong>if you cannot explain it, it does not go in the report.</strong></p>
+<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
+<p><strong>Questions</strong> - Why is a confident AI answer to a statistics question dangerous?</p>
+<p><strong>Objectives</strong> - Show Simpson’s paradox in the penguins data with <code>lm()</code>, and check the AI’s answer yourself.</p>
+<p>An AI assistant makes statistical output easy to produce, not to interpret. The rule: <strong>if you cannot explain it, it does not go in the report.</strong></p>
 <section id="bill-length-and-bill-depth" class="level2">
 <h2 class="anchored" data-anchor-id="bill-length-and-bill-depth">Bill Length and Bill Depth</h2>
-<section id="prompt-1-the-quick-version" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-1-the-quick-version">Prompt 1: the quick version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Is there a relationship between bill length and bill depth in penguins? Give me R code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Try it in your AI assistant before reading on.</p>
-</section>
-<section id="what-typically-goes-wrong" class="level3">
-<h3 class="anchored" data-anchor-id="what-typically-goes-wrong">What typically goes wrong</h3>
-<ul>
-<li><strong>One regression for all penguins.</strong> The usual answer is <code>lm(bill_depth_mm ~ bill_length_mm, data = penguins)</code> or <code>cor.test()</code>, with a conclusion like “longer bills are slightly shallower (negative correlation)”.</li>
-<li><strong>The conclusion is backwards for every species.</strong> The penguins data contain three species, and species is a confounder: Gentoo penguins have long but shallow bills. Pooling them reverses the relationship. This is <strong>Simpson’s paradox</strong>.</li>
-<li><strong>Confident wording.</strong> A small p-value is presented as a finding, with no mention of grouping, confounders or assumptions.</li>
-</ul>
-</section>
-<section id="prompt-2-a-better-version" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-2-a-better-version">Prompt 2: a better version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>I am using R with the tidyverse and the data frame penguins_clean</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>(palmerpenguins columns). The data contain three species.</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>I want to know how bill_depth_mm relates to bill_length_mm.</span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>1. Fit the relationship for all penguins together, then separately within</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>   each species, using lm() and the native pipe |&gt;.</span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>2. Tell me whether the two answers could disagree, and why.</span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>3. List the variables in this dataset that could confound the relationship.</span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>Do not state a conclusion until I have run the code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>A quick prompt such as “Is there a relationship between bill length and bill depth in penguins?” usually gets one regression for all penguins and a confident “longer bills are shallower”. That is backwards for every species: species is a confounder, and pooling reverses the relationship (<strong>Simpson’s paradox</strong>).</p>
+<section id="prompt" class="level3">
+<h3 class="anchored" data-anchor-id="prompt">Prompt</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>I am using R with the tidyverse and the data frame penguins_clean</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>(palmerpenguins columns). The data contain three species.</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>I want to know how bill_depth_mm relates to bill_length_mm.</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>1. Fit the relationship for all penguins together, then separately within</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>   each species, using lm() and the native pipe |&gt;.</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>2. Tell me whether the two answers could disagree, and why.</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>3. List the variables in this dataset that could confound the relationship.</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>Do not state a conclusion until I have run the code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -659,14 +618,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>Asks for both fits, so you can compare them</td>
 </tr>
 <tr class="odd">
-<td><code>could … disagree, and why</code></td>
-<td>Invites the Simpson’s paradox explanation instead of one answer</td>
-</tr>
-<tr class="even">
-<td><code>List … confounders</code></td>
-<td>Makes the AI reason about the design, not just the code</td>
-</tr>
-<tr class="odd">
 <td><code>Do not state a conclusion until I have run the code</code></td>
 <td>You see the numbers before any interpretation</td>
 </tr>
@@ -679,198 +630,39 @@ Example AI output (instructor testing)
 </summary>
 <p><strong>Tool:</strong> [AI tool, e.g.&nbsp;Google Search AI Mode] · <strong>Date tested:</strong> [YYYY-MM-DD]</p>
 <p><strong>Code returned:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 1a. All penguins together</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>fit_all <span class="ot">&lt;-</span> <span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm, <span class="at">data =</span> penguins_clean)</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">coef</span>(fit_all)</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 1b. Separately within each species</span></span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">intercept =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">1</span>],</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">slope =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">2</span>]</span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 1a. All penguins together</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>fit_all <span class="ot">&lt;-</span> <span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm, <span class="at">data =</span> penguins_clean)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">coef</span>(fit_all)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 1b. Separately within each species</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="sc">|&gt;</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">intercept =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">1</span>],</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">slope =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">2</span>]</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Output when run:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>   (Intercept) bill_length_mm</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>   20.78664867    -0.08232675</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a># A tibble: 3 × 3</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  species   intercept slope</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  &lt;fct&gt;         &lt;dbl&gt; &lt;dbl&gt;</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>1 Adelie        11.5  0.177</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>2 Chinstrap      7.57 0.222</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>3 Gentoo         5.12 0.208</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>   (Intercept) bill_length_mm</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>   20.78664867    -0.08232675</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a># A tibble: 3 × 3</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  species   intercept slope</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  &lt;fct&gt;         &lt;dbl&gt; &lt;dbl&gt;</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>1 Adelie        11.5  0.177</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>2 Chinstrap      7.57 0.222</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>3 Gentoo         5.12 0.208</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Notes:</strong> Overall slope −0.082; within-species slopes 0.177, 0.222 and 0.208, matching the Check it values. Read the AI’s explanation of why they disagree before accepting it.</p>
 </details>
 </section>
 <section id="check-it" class="level3">
 <h3 class="anchored" data-anchor-id="check-it">Check it</h3>
 <p>Run both fits and compare the slopes:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm, <span class="at">data =</span> penguins_clean))</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">slope =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">2</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>The second block is deliberately denser than anything so far: inside <code>summarise()</code>, <code>lm()</code> fits one model per species, <code>coef()</code> returns its intercept and slope, and <code>[2]</code> keeps the slope. Read it from the inside out. If an AI gives you code like this, ask it to explain each layer before you run it.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm, <span class="at">data =</span> penguins_clean))</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="sc">|&gt;</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">slope =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">2</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Across all 333 penguins, the slope is <strong>−0.082</strong> mm of depth per mm of length. Within species, the slopes are <strong>0.177</strong> (Adelie), <strong>0.222</strong> (Chinstrap) and <strong>0.208</strong> (Gentoo). All three are positive. Look back at <code>p_bill</code> from episode 06: each species’ line slopes up, while the three clusters as a whole run downhill.</p>
-<details>
-<summary>
-Reference solution
-</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># All penguins together: slope -0.082</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm, <span class="at">data =</span> penguins_clean))</span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Within each species: 0.177, 0.222, 0.208</span></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">slope =</span> <span class="fu">coef</span>(<span class="fu">lm</span>(bill_depth_mm <span class="sc">~</span> bill_length_mm))[<span class="dv">2</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</section>
-</section>
-<section id="body-mass-by-species" class="level2">
-<h2 class="anchored" data-anchor-id="body-mass-by-species">Body Mass by Species</h2>
-<p>Fit the model the report uses:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>mass_model <span class="ot">&lt;-</span> <span class="fu">lm</span>(body_mass_g <span class="sc">~</span> species, <span class="at">data =</span> penguins_clean)</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(mass_model)</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">anova</span>(mass_model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<section id="prompt-1-the-quick-version-1" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-1-the-quick-version-1">Prompt 1: the quick version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>what does this mean?</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>&lt;pasted summary(mass_model) output&gt;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Try it in your AI assistant before reading on.</p>
-</section>
-<section id="what-typically-goes-wrong-1" class="level3">
-<h3 class="anchored" data-anchor-id="what-typically-goes-wrong-1">What typically goes wrong</h3>
-<ul>
-<li><strong>“Chinstrap penguins are not different.”</strong> A p-value of 0.691 means the data do not show a difference from Adelie. That is not evidence that there is none.</li>
-<li><strong>Wrong reference level.</strong> The AI may describe <code>speciesGentoo</code> as the mean Gentoo mass. It is the <em>difference</em> from the reference level, Adelie.</li>
-<li><strong>Assumptions skipped.</strong> <code>lm()</code> assumes independent penguins, roughly normal residuals and similar spread in each group. A general answer rarely checks these.</li>
-<li><strong>Over-reach.</strong> “Species causes body mass differences” from observational data.</li>
-</ul>
-</section>
-<section id="prompt-2-a-better-version-1" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-2-a-better-version-1">Prompt 2: a better version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>I fitted lm(body_mass_g ~ species, data = penguins_clean) in R, where species</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>is a factor with levels Adelie, Chinstrap and Gentoo. Here is summary() output:</span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>&lt;paste summary(mass_model) output&gt;</span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>Explain each part of the output (Call, Residuals, each Coefficients row and</span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>column, Residual standard error, R-squared, F-statistic) in plain language for</span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>a biologist. Say which species is the reference level and what the intercept</span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>means. List the assumptions of this model and what would make the conclusions</span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>wrong. Finish with one claim from your explanation that I can check myself in</span>
-<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>base R, and the code to check it.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Part of the prompt</th>
-<th>What it fixes</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>The model formula and factor levels</td>
-<td>The AI knows how R coded the comparison</td>
-</tr>
-<tr class="even">
-<td><code>Explain each part</code></td>
-<td>A line-by-line explanation, not a one-line verdict</td>
-</tr>
-<tr class="odd">
-<td><code>which species is the reference level</code></td>
-<td>Prevents misreading the coefficients</td>
-</tr>
-<tr class="even">
-<td><code>assumptions … what would make the conclusions wrong</code></td>
-<td>Surfaces the caveats your Limitations section needs</td>
-</tr>
-<tr class="odd">
-<td><code>one claim … I can check myself</code></td>
-<td>Turns the explanation into something you verify</td>
-</tr>
-</tbody>
-</table>
-<!-- example-output: replace with your own test results -->
-<details>
-<summary>
-Example AI output (instructor testing)
-</summary>
-<p><strong>Tool:</strong> [AI tool, e.g.&nbsp;Google Search AI Mode] · <strong>Date tested:</strong> [YYYY-MM-DD]</p>
-<p><strong>Code returned:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Claim to check: the intercept is the mean body mass of Adelie penguins,</span></span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="co"># and each other coefficient is that species' mean minus the Adelie mean.</span></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>means <span class="ot">&lt;-</span> <span class="fu">tapply</span>(penguins_clean<span class="sc">$</span>body_mass_g, penguins_clean<span class="sc">$</span>species, mean)</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>means</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>means <span class="sc">-</span> means[<span class="st">"Adelie"</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Output when run:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>   Adelie Chinstrap    Gentoo</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a> 3706.164  3733.088  5092.437</span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    Adelie  Chinstrap     Gentoo</span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>   0.00000   26.92385 1386.27259</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Notes:</strong> The Chinstrap and Gentoo differences (26.92, 1386.27) match the coefficients in <code>summary(mass_model)</code>, so the AI’s claim about the reference level holds.</p>
-</details>
-</section>
-<section id="check-it-1" class="level3">
-<h3 class="anchored" data-anchor-id="check-it-1">Check it</h3>
-<p>Check one claim yourself. The intercept should be the mean Adelie body mass, and each other coefficient should be a difference from Adelie:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tapply</span>(penguins_clean<span class="sc">$</span>body_mass_g, penguins_clean<span class="sc">$</span>species, mean)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>You should get Adelie 3706.164, Chinstrap 3733.088 and Gentoo 5092.437. The intercept in <code>summary(mass_model)</code> is 3706.16. The Gentoo coefficient is 1386.27, which is 5092.437 − 3706.164. The Chinstrap coefficient (26.92) is 3733.088 − 3706.164. Species explains about 67% of the variation in body mass (R² = 0.6745).</p>
-<p>If the AI’s explanation got any of this wrong, note what it was. That is the kind of error you would otherwise have put in your report.</p>
-</section>
-<section id="optional-a-t-test-and-when-it-would-be-wrong" class="level3">
-<h3 class="anchored" data-anchor-id="optional-a-t-test-and-when-it-would-be-wrong">Optional: a t-test, and when it would be wrong</h3>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>If you have time.</strong> This section is optional. If you are short of time, skip to the Key points; the report in episode 08 does not need the t-test.</p>
-</div>
-</div>
-<p>Ask your AI assistant: “Write R code for a t-test of whether male and female penguins differ in body mass, and tell me when this test would be wrong.”</p>
-<p>A typical answer is <code>t.test(body_mass_g ~ sex, data = penguins_clean)</code>, which runs and gives a tiny p-value. Before you trust it, ask:</p>
-<ul>
-<li><strong>Are the groups comparable?</strong> This test pools three species of very different size, so the “male” and “female” groups are each a mixture. Compare within one species instead.</li>
-<li><strong>Which t-test?</strong> R’s <code>t.test()</code> runs Welch’s test (unequal variances) by default. Many AI explanations describe Student’s test with equal variances.</li>
-<li><strong>Are the observations independent?</strong> One row per penguin, measured once. Check this for your own data.</li>
-</ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>adelie <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(species <span class="sc">==</span> <span class="st">"Adelie"</span>)</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(body_mass_g <span class="sc">~</span> sex, <span class="at">data =</span> adelie)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Within Adelie penguins, males are on average 675 g heavier (females 3368.8 g, males 4043.5 g; 95% CI for the female minus male difference: −776 to −573 g).</p>
-<details>
-<summary>
-Reference solution
-</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>mass_model <span class="ot">&lt;-</span> <span class="fu">lm</span>(body_mass_g <span class="sc">~</span> species, <span class="at">data =</span> penguins_clean)</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(mass_model)</span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="fu">anova</span>(mass_model)</span>
-<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Check: intercept = Adelie mean; Gentoo coefficient = Gentoo mean - Adelie mean</span></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a><span class="fu">tapply</span>(penguins_clean<span class="sc">$</span>body_mass_g, penguins_clean<span class="sc">$</span>species, mean)</span>
-<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a><span class="co"># t-test within one species, not pooled across species</span></span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>adelie <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(species <span class="sc">==</span> <span class="st">"Adelie"</span>)</span>
-<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(body_mass_g <span class="sc">~</span> sex, <span class="at">data =</span> adelie)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Catch-up file: <a href="https://github.com/MattBixley/ml103_r/blob/main/r/checkpoints/after-07.R"><code>checkpoints/after-07.R</code></a>.</p>
-</details>
-</section>
-<section id="optional-a-review-only-second-opinion" class="level3">
-<h3 class="anchored" data-anchor-id="optional-a-review-only-second-opinion">Optional: a review-only second opinion</h3>
-<p>Paste your code into a fresh chat (or a different AI assistant) and ask:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>Review this code only. Do not change it. List any errors, and the</span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>assumptions this analysis makes.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>A fresh chat has not seen the earlier explanation, so it is less likely to repeat it. Check each point it raises yourself; it can be wrong too (<a href="https://carpentries-incubator.github.io/coding-with-llms-novice/06-validation.html">Carpentries: coding with LLMs</a>).</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -882,14 +674,9 @@ Tip
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Agent extension (Track B)</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>Add a "07 Statistics" section to analysis.R: the overall and per-species</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>slopes of bill_depth_mm on bill_length_mm, mass_model &lt;- lm(body_mass_g ~</span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>species, data = penguins_clean) with summary() and anova(), and a within-Adelie</span>
-<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>t-test of body_mass_g by sex. Run the script. Acceptance: the overall slope is</span>
-<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>negative and all three species slopes are positive; the model intercept equals</span>
-<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>the Adelie mean from tapply(). Then write three sentences I could put in a</span>
-<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>Limitations section, and list any claim you are not sure of.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Agents explain output as confidently as web AIs. Verify one claim from its explanation yourself before you accept the edit.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>Add a "07 Statistics" section to analysis.R with the overall and per-species</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>slopes of bill_depth_mm on bill_length_mm. Run the script. Acceptance: the</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>overall slope is negative and all three species slopes are positive.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </section>
@@ -898,11 +685,9 @@ Tip
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
 <li>Pooling groups can reverse a relationship (Simpson’s paradox). Ask the AI about grouping and confounders, then fit both ways.</li>
-<li>An overall summary can hide or reverse what happens in subgroups, so report results by group when groups differ; fairness audits use the same check (<a href="https://carpentries-incubator.github.io/fair-explainable-ml/2-model-eval-and-fairness.html">Carpentries: FAIR explainable ML</a>).</li>
-<li>Ask the AI to explain each part of <code>summary()</code> output, then check one claim with base R.</li>
-<li>Ask what would make a test wrong before you report it.</li>
-<li>If you cannot explain a result, it does not go in the report. Record what you did not check in the Limitations section.</li>
+<li>If you cannot explain a result, it does not go in the report.</li>
 </ul>
+<p>Next: <a href="../episodes/10-verify-wrap-up.html">10. Verify and wrap up</a>. If you have time afterwards, <a href="08-report.html">08. Quarto report</a> is an optional extra.</p>
 
 
 </section>
@@ -1439,8 +1224,8 @@ Tip
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../r/08-report.html" class="pagination-link" aria-label="08. Assemble the Quarto Report">
-        <span class="nav-page-text">08. Assemble the Quarto Report</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../episodes/10-verify-wrap-up.html" class="pagination-link" aria-label="10. Verify and Wrap-Up">
+        <span class="nav-page-text">10. Verify and Wrap-Up</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

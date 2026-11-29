@@ -84,9 +84,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -430,12 +430,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -444,12 +438,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -476,12 +464,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -492,8 +474,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="./r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -603,7 +585,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div data-align="center">
 <p><img src="REANNZ_logo.png" alt="REANNZ logo" width="200"></p>
 </div>
-<p>In this three-hour workshop you use a generative AI assistant to write a complete, reproducible R report on the penguins dataset, plus a Slurm job script for running it on a cluster. You also learn to judge, check and disclose what the AI produces. Each coding step shows a weak prompt, the failures it typically causes, and a better prompt that fixes them. You write your own prompt before you see the better one.</p>
+<p>In this 90-minute workshop you use a generative AI assistant to explore, wrangle, plot and test the penguins dataset in R. An optional extra shows you how to turn the work into a reproducible Quarto report. You also learn to judge, check and disclose what the AI produces. Each coding step shows a weak prompt, the failures it typically causes, and a better prompt that fixes them. You write your own prompt before you see the better one.</p>
 </section>
 <section id="who-this-is-for" class="level2">
 <h2 class="anchored" data-anchor-id="who-this-is-for">Who This Is For</h2>
@@ -659,11 +641,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p>Every episode has an <strong>Agent extension</strong> callout for Track B. It sets the same task as an agent task with acceptance criteria. Track B also asks the agent to render, review and fix its own output.</p>
+<p>Most episodes have an <strong>Agent extension</strong> callout for Track B (in the R episodes, 07 and the optional 08). It sets the same task as an agent task with acceptance criteria. Track B also asks the agent to render, review and fix its own output.</p>
 </section>
 <section id="schedule" class="level2">
 <h2 class="anchored" data-anchor-id="schedule">Schedule</h2>
-<p>The workshop runs for 180 minutes, including a 10-minute break after episode 05.</p>
+<p>The workshop runs for 90 minutes, with no break.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -696,51 +678,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>04</td>
 <td><a href="r/04-explore.html">Load and explore penguins</a></td>
-<td>15</td>
+<td>5</td>
 </tr>
 <tr class="even">
 <td>05</td>
 <td><a href="r/05-wrangle.html">Wrangle with dplyr</a></td>
-<td>25</td>
+<td>10</td>
 </tr>
 <tr class="odd">
-<td></td>
-<td>Break</td>
+<td>06</td>
+<td><a href="r/06-visualise.html">Visualise with ggplot2</a></td>
 <td>10</td>
 </tr>
 <tr class="even">
-<td>06</td>
-<td><a href="r/06-visualise.html">Visualise with ggplot2</a></td>
-<td>20</td>
-</tr>
-<tr class="odd">
 <td>07</td>
 <td><a href="r/07-statistics.html">Statistics, code you can run but do not yet understand</a></td>
-<td>15</td>
-</tr>
-<tr class="even">
-<td>08</td>
-<td><a href="r/08-report.html">Assemble the Quarto report and AI-use statement</a></td>
-<td>20</td>
+<td>5</td>
 </tr>
 <tr class="odd">
-<td>09</td>
-<td><a href="episodes/09-slurm-scripts.html">AI for Slurm scripts: review and write</a></td>
-<td>15</td>
-</tr>
-<tr class="even">
 <td>10</td>
 <td><a href="episodes/10-verify-wrap-up.html">Verify and wrap up</a></td>
 <td>5</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td></td>
 <td><strong>Total</strong></td>
-<td><strong>180</strong></td>
+<td><strong>90</strong></td>
 </tr>
 </tbody>
 </table>
-<p>Episodes 04 to 08 build one report. If you fall behind, copy the checkpoint file for the episode you missed from <code>r/checkpoints/</code> and carry on. Instructors can find a minute-by-minute plan in <a href="instructors/timing.html">instructors/timing.md</a>.</p>
+<p>Episode 08, <a href="r/08-report.html">Assemble the Quarto report and AI-use statement</a>, is an optional extra. Work through it after the workshop, or at your own pace if you are learning alone.</p>
+<p>Episodes 04 to 07 build one analysis, and episode 08 turns it into a report. If you fall behind, copy the checkpoint file for the episode you missed from <code>r/checkpoints/</code> and carry on. Instructors can find a minute-by-minute plan in <a href="instructors/timing.html">instructors/timing.md</a>.</p>
 </section>
 <section id="how-to-use-these-notes" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-use-these-notes">How to Use These Notes</h2>
@@ -760,14 +728,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>ml103_r/</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>├── README.md                 This file</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>├── setup.md                  R setup, for local, Posit Cloud and servers</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>├── episodes/                 Episodes 00 to 03, 09 and 10</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>├── r/                        R steps for episodes 04 to 08</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>├── episodes/                 Episodes 00 to 03 and 10</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>├── r/                        R steps for episodes 04 to 07, and the optional episode 08</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>│   ├── checkpoints/          Catch-up files for each episode</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>│   └── solutions/            Reference analysis.R and Quarto report</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>├── prompts/                  Copy-paste library of weak and better prompts (R, Slurm)</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>├── slurm/                    Flawed script to review, and R reference scripts</span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>├── extras/                   Deeper Track B material, and example agent rules files</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>└── instructors/              Timing, AI failure modes and demo notes</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>├── prompts/                  Copy-paste library of weak and better prompts</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>├── extras/                   Deeper Track B material, and example agent rules files</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>└── instructors/              Timing, AI failure modes and demo notes</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="licence" class="level2">
 <h2 class="anchored" data-anchor-id="licence">Licence</h2>

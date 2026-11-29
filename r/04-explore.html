@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -565,12 +547,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#set-up-the-script" id="toc-set-up-the-script" class="nav-link active" data-scroll-target="#set-up-the-script">Set Up the Script</a></li>
-  <li><a href="#explore-the-data" id="toc-explore-the-data" class="nav-link" data-scroll-target="#explore-the-data">Explore the Data</a>
+  <li><a href="#explore-the-data" id="toc-explore-the-data" class="nav-link active" data-scroll-target="#explore-the-data">Explore the Data</a>
   <ul class="collapse">
-  <li><a href="#prompt-1-the-quick-version" id="toc-prompt-1-the-quick-version" class="nav-link" data-scroll-target="#prompt-1-the-quick-version">Prompt 1: the quick version</a></li>
-  <li><a href="#what-typically-goes-wrong" id="toc-what-typically-goes-wrong" class="nav-link" data-scroll-target="#what-typically-goes-wrong">What typically goes wrong</a></li>
-  <li><a href="#prompt-2-a-better-version" id="toc-prompt-2-a-better-version" class="nav-link" data-scroll-target="#prompt-2-a-better-version">Prompt 2: a better version</a></li>
+  <li><a href="#prompt-a-better-version" id="toc-prompt-a-better-version" class="nav-link" data-scroll-target="#prompt-a-better-version">Prompt: a better version</a></li>
   <li><a href="#check-it" id="toc-check-it" class="nav-link" data-scroll-target="#check-it">Check it</a></li>
   </ul></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
@@ -600,15 +579,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 15 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - How do I give an AI assistant enough context to write code for <em>my</em> data? - How do I know the AI used the right dataset and the right column names?</p>
-<p><strong>Objectives</strong> - Load the tidyverse and <code>palmerpenguins</code> in a fresh R session. - Paste <code>glimpse()</code> output into a prompt so the AI sees the real column names. - Check AI-written exploration code against base R (<code>nrow()</code>, <code>table()</code>, <code>is.na()</code>). - Explain why R 4.5 and later has two different <code>penguins</code> datasets.</p>
-<section id="set-up-the-script" class="level2">
-<h2 class="anchored" data-anchor-id="set-up-the-script">Set Up the Script</h2>
-<p>Open your <code>ml103-penguins</code> RStudio Project and create a new script called <code>analysis.R</code>. You will add to this one script in episodes 04 to 07. Start it with two lines and run them:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Then run <code>glimpse(penguins)</code> and keep the output on screen. You will paste it into your prompt.</p>
+<p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
+<p><strong>Questions</strong> - How do I make sure the AI uses the right dataset and column names?</p>
+<p><strong>Objectives</strong> - Paste <code>glimpse()</code> output into a prompt so the AI sees the real column names. - Check AI-written code against base R (<code>nrow()</code>, <code>table()</code>, <code>is.na()</code>).</p>
+<section id="explore-the-data" class="level2">
+<h2 class="anchored" data-anchor-id="explore-the-data">Explore the Data</h2>
+<p>In your <code>ml103-penguins</code> RStudio Project, create <code>analysis.R</code> (you will add to it in episodes 04 to 07). Run <code>library(tidyverse)</code>, then <code>library(palmerpenguins)</code>, then <code>glimpse(penguins)</code>, and keep the output on screen.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -622,76 +598,20 @@ Warning
 <p>Paste code, error messages and <code>glimpse()</code> output into a web AI. Do not paste real research data. The penguins data are public, which is why we use them.</p>
 </div>
 </div>
-</section>
-<section id="explore-the-data" class="level2">
-<h2 class="anchored" data-anchor-id="explore-the-data">Explore the Data</h2>
-<section id="prompt-1-the-quick-version" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-1-the-quick-version">Prompt 1: the quick version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>analyse the penguins data in R</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Try it in your AI assistant before reading on.</p>
-</section>
-<section id="what-typically-goes-wrong" class="level3">
-<h3 class="anchored" data-anchor-id="what-typically-goes-wrong">What typically goes wrong</h3>
-<ul>
-<li><strong>No question, so no useful answer.</strong> “Analyse” can mean anything. AI assistants often return a long tour: a summary, a correlation matrix, three plots and a regression, none of which you asked for or can check in 15 minutes.</li>
-<li><strong>The wrong <code>penguins</code>.</strong> Since R 4.5.0, base R ships its own <code>penguins</code> in the <code>datasets</code> package with short column names (<code>bill_len</code>, <code>bill_dep</code>, <code>flipper_len</code>, <code>body_mass</code>). The <code>palmerpenguins</code> package uses <code>bill_length_mm</code>, <code>bill_depth_mm</code>, <code>flipper_length_mm</code> and <code>body_mass_g</code>. The AI cannot see which one you have, so it may mix the two sets of names in one script.</li>
-<li><strong>Missing <code>library()</code> calls.</strong> Code that uses <code>glimpse()</code> or <code>count()</code> without <code>library(tidyverse)</code> stops with <code>could not find function "glimpse"</code>.</li>
-<li><strong>Mixed styles.</strong> Base R, <code>%&gt;%</code> and <code>|&gt;</code> in the same answer, or functions from packages you have not installed (<code>skimr</code>, <code>GGally</code>, <code>janitor</code>).</li>
-<li><strong>Silent NA handling.</strong> Means and correlations computed with <code>na.rm = TRUE</code> without saying so, or <code>NA</code> results that the answer does not mention.</li>
-</ul>
-</section>
-<section id="prompt-2-a-better-version" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-2-a-better-version">Prompt 2: a better version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x in RStudio with the tidyverse and the palmerpenguins package.</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>I ran library(tidyverse), library(palmerpenguins) and glimpse(penguins).</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>This is the output:</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>&lt;paste your glimpse(penguins) output here&gt;</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>Using only the column names shown above, write R code that:</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>1. counts the penguins of each species</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>2. counts the missing values in every column</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>Use tidyverse functions and the native pipe |&gt;. Do not use other packages.</span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>Give the complete code in one block, then explain each line in one sentence.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Part of the prompt</th>
-<th>What it fixes</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><code>R 4.x … tidyverse and the palmerpenguins package</code></td>
-<td>Tells the AI which <code>penguins</code> you mean and which style to write</td>
-</tr>
-<tr class="even">
-<td>Pasted <code>glimpse()</code> output</td>
-<td>Real column names and types, so the AI does not guess them</td>
-</tr>
-<tr class="odd">
-<td><code>Using only the column names shown above</code></td>
-<td>Stops the AI switching to <code>bill_len</code> or inventing columns</td>
-</tr>
-<tr class="even">
-<td>Two numbered, specific questions</td>
-<td>Small answers you can check in a minute</td>
-</tr>
-<tr class="odd">
-<td><code>native pipe |&gt;</code> and <code>no other packages</code></td>
-<td>Consistent style that runs on your setup</td>
-</tr>
-<tr class="even">
-<td><code>explain each line</code></td>
-<td>You read the code before you run it</td>
-</tr>
-</tbody>
-</table>
+<section id="prompt-a-better-version" class="level3">
+<h3 class="anchored" data-anchor-id="prompt-a-better-version">Prompt: a better version</h3>
+<p>A quick prompt such as “analyse the penguins data in R” gives the AI no question and no column names, so you often get a long tour you cannot check. Replace <code>4.x</code> below with your version (run <code>R.version.string</code>).</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x in RStudio with the tidyverse and the palmerpenguins package.</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>I ran library(tidyverse), library(palmerpenguins) and glimpse(penguins).</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>This is the output:</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>&lt;paste your glimpse(penguins) output here&gt;</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>Using only the column names shown above, write R code that:</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>1. counts the penguins of each species</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>2. counts the missing values in every column</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>Use tidyverse functions and the native pipe |&gt;. Do not use other packages.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <!-- example-output: replace with your own test results -->
 <details>
 <summary>
@@ -699,95 +619,30 @@ Example AI output (instructor testing)
 </summary>
 <p><strong>Tool:</strong> [AI tool, e.g.&nbsp;Google Search AI Mode] · <strong>Date tested:</strong> [YYYY-MM-DD]</p>
 <p><strong>Code returned:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Count the penguins of each species</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(species)</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Count the missing values in every column</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="fu">everything</span>(), <span class="sc">~</span> <span class="fu">sum</span>(<span class="fu">is.na</span>(.x))))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Output when run:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a># A tibble: 3 × 2</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  species       n</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  &lt;fct&gt;     &lt;int&gt;</span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>1 Adelie      152</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>2 Chinstrap    68</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>3 Gentoo      124</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a># A tibble: 1 × 8</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  species island bill_length_mm bill_depth_mm flipper_length_mm body_mass_g</span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>    &lt;int&gt;  &lt;int&gt;          &lt;int&gt;         &lt;int&gt;             &lt;int&gt;       &lt;int&gt;</span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>1       0      0              2             2                 2           2</span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a># ℹ 2 more variables: sex &lt;int&gt;, year &lt;int&gt;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Notes:</strong> Counts match the base R check (152, 68, 124; 2 NAs per measurement column, 11 in <code>sex</code>). The AI used <code>~ sum(is.na(.x))</code> rather than <code>\(x)</code>; both work.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(species)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="fu">everything</span>(), <span class="sc">~</span> <span class="fu">sum</span>(<span class="fu">is.na</span>(.x))))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Output when run:</strong> species counts 152, 68 and 124; 2 <code>NA</code>s in each measurement column and 11 in <code>sex</code>.</p>
+<p><strong>Notes:</strong> Matches the base R check. <code>~ sum(is.na(.x))</code> and <code>\(x)</code> both work.</p>
 </details>
-<p>Replace <code>4.x</code> with your version (run <code>R.version.string</code>).</p>
 </section>
 <section id="check-it" class="level3">
 <h3 class="anchored" data-anchor-id="check-it">Check it</h3>
-<p>Run the AI’s code, then check its answers with base R you already know:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(penguins)            <span class="co"># total rows</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins<span class="sc">$</span>species)   <span class="co"># penguins per species</span></span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(penguins))  <span class="co"># missing values per column</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>You should get 344 rows: 152 Adelie, 68 Chinstrap and 124 Gentoo. Four measurement columns have 2 missing values each and <code>sex</code> has 11. If the AI’s counts differ, find out why before you go on.</p>
-<p><strong>The two-penguins trap.</strong> On R 4.5 or later, restart R (<em>Session &gt; Restart R</em>) and run this <em>before</em> loading <code>palmerpenguins</code>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(penguins)                  <span class="co"># base R version: bill_len, bill_dep, ...</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(penguins)                  <span class="co"># now: bill_length_mm, bill_depth_mm, ...</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(datasets<span class="sc">::</span>penguins)        <span class="co"># base R version, by its full name</span></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(palmerpenguins<span class="sc">::</span>penguins)  <span class="co"># package version, by its full name</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>When you load <code>palmerpenguins</code>, R prints that <code>penguins</code> and <code>penguins_raw</code> are masked from <code>package:datasets</code>. From then on, <code>penguins</code> means the package version. The order matters: if your script uses <code>bill_length_mm</code> but you forgot <code>library(palmerpenguins)</code>, R 4.5 finds the base R <code>penguins</code> instead and you get errors such as <code>Column `bill_length_mm` doesn't exist</code>. Worse, base R code like <code>mean(penguins$bill_length_mm)</code> returns <code>NA</code> with only a warning. Code written with <code>bill_len</code> runs only on R 4.5 or later and fails on R 4.3 and 4.4. The two datasets hold the same 344 penguins, so the numbers agree once the names match.</p>
-<p>On R 4.3 or 4.4, the first <code>names(penguins)</code> gives an “object not found” error, because base R has no <code>penguins</code> yet.</p>
-<p>Ask your AI assistant: “Which column names does the penguins dataset have?” Note whether its answer matches <code>glimpse()</code>.</p>
-<details>
-<summary>
-Reference solution
-</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins) <span class="co"># load AFTER tidyverse; masks datasets::penguins on R &gt;= 4.5</span></span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="fu">glimpse</span>(penguins)</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="co"># How many penguins of each species?</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(species)</span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="co"># How many missing values in each column?</span></span>
-<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="fu">everything</span>(), \(x) <span class="fu">sum</span>(<span class="fu">is.na</span>(x))))</span>
-<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Check it with base R</span></span>
-<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(penguins)              <span class="co"># 344</span></span>
-<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins<span class="sc">$</span>species)     <span class="co"># Adelie 152, Chinstrap 68, Gentoo 124</span></span>
-<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(penguins))    <span class="co"># 2 in each measurement column, 11 in sex</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Catch-up file: <a href="https://github.com/MattBixley/ml103_r/blob/main/r/checkpoints/after-04.R"><code>checkpoints/after-04.R</code></a>.</p>
-</details>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong> Give the agent the task with acceptance criteria instead of pasting output:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>Create analysis.R in this project. It must start with library(tidyverse)</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>then library(palmerpenguins), use the native pipe |&gt;, count penguins per</span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>species and count missing values per column. Run it with Rscript and show me</span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>the output. Acceptance: 344 rows; species counts match table(penguins$species);</span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>the script uses only palmerpenguins column names (bill_length_mm, not bill_len).</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Approve each file edit and each <code>Rscript</code> run. Then ask the agent to check which <code>penguins</code> the script uses with <code>find("penguins")</code> and to explain the result.</p>
-</div>
-</div>
+<p>Check the AI’s answers with base R you already know. If the counts differ, find out why before you go on.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(penguins)            <span class="co"># 344</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins<span class="sc">$</span>species)   <span class="co"># Adelie 152, Chinstrap 68, Gentoo 124</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(penguins))  <span class="co"># 2 in each measurement column, 11 in sex</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>The two-penguins trap.</strong> Since R 4.5, base R has its own <code>penguins</code> with short names (<code>bill_len</code>, <code>flipper_len</code>). <code>palmerpenguins</code> uses <code>bill_length_mm</code> and <code>flipper_length_mm</code>, and masks the base R version once loaded. If the AI’s code uses <code>bill_len</code>, or you forget <code>library(palmerpenguins)</code>, expect errors such as <code>Column `bill_length_mm` doesn't exist</code>.</p>
+<p>Reference solution and catch-up file: <a href="https://github.com/MattBixley/ml103_r/blob/main/r/checkpoints/after-04.R"><code>checkpoints/after-04.R</code></a>.</p>
 </section>
 </section>
 <section id="key-points" class="level2">
 <h2 class="anchored" data-anchor-id="key-points">Key points</h2>
 <ul>
-<li>Paste <code>glimpse()</code> output and your R version into the prompt so the AI uses your real column names.</li>
-<li>Ask one or two specific questions, not “analyse the data”.</li>
-<li>R 4.5 and later has a base R <code>penguins</code> with different column names. Load <code>palmerpenguins</code> and use its names (<code>bill_length_mm</code>).</li>
+<li>Paste <code>glimpse()</code> output into the prompt so the AI uses your real column names.</li>
+<li>Load <code>palmerpenguins</code> and use its names (<code>bill_length_mm</code>, not <code>bill_len</code>).</li>
 <li>Check every AI answer with base R you trust: <code>nrow()</code>, <code>table()</code>, <code>is.na()</code>.</li>
 </ul>
 

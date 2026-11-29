@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -567,7 +549,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#what-you-will-build" id="toc-what-you-will-build" class="nav-link active" data-scroll-target="#what-you-will-build">What you will build</a></li>
   <li><a href="#two-tracks-one-room" id="toc-two-tracks-one-room" class="nav-link" data-scroll-target="#two-tracks-one-room">Two tracks, one room</a></li>
-  <li><a href="#the-three-hour-schedule" id="toc-the-three-hour-schedule" class="nav-link" data-scroll-target="#the-three-hour-schedule">The three-hour schedule</a></li>
+  <li><a href="#the-90-minute-schedule" id="toc-the-90-minute-schedule" class="nav-link" data-scroll-target="#the-90-minute-schedule">The 90-minute schedule</a></li>
   <li><a href="#set-up-your-project" id="toc-set-up-your-project" class="nav-link" data-scroll-target="#set-up-your-project">Set up your project</a></li>
   <li><a href="#open-your-ai-tool" id="toc-open-your-ai-tool" class="nav-link" data-scroll-target="#open-your-ai-tool">Open your AI tool</a>
   <ul class="collapse">
@@ -603,10 +585,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <p><strong>Time:</strong> 10 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
 <p><strong>Questions</strong> - What will you build in this workshop? - Which AI tool do you use, and how do you set up your project?</p>
-<p><strong>Objectives</strong> - Create the <code>ml103-penguins</code> RStudio Project and install the two packages you need. - Open your AI tool and confirm it answers a test question. - Know the three-hour schedule and where the break falls.</p>
+<p><strong>Objectives</strong> - Create the <code>ml103-penguins</code> RStudio Project and install the two packages you need. - Open your AI tool and confirm it answers a test question. - Know the 90-minute schedule and what you can do afterwards.</p>
 <section id="what-you-will-build" class="level2">
 <h2 class="anchored" data-anchor-id="what-you-will-build">What you will build</h2>
-<p>In this workshop, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots, run a basic statistical test, assemble a Quarto report, and write a Slurm job script. Slurm is the scheduler that runs jobs on a shared computing cluster.</p>
+<p>In this workshop, you use a generative AI assistant to write a complete, reproducible analysis of the penguins dataset. You load and clean the data, make plots and check a statistical result. After the workshop, an optional extra shows you how to assemble the work into a Quarto report.</p>
 <p>The goal is not to let the AI do the work for you. The goal is to judge what it produces, check it, and say how you used it.</p>
 <p>Use the AI as a tutor or navigator, not an autopilot: ask it to explain, and you decide where the code goes. If an answer uses functions you have not met, add “I am new to R” to your prompt and ask again for the simplest version (adapted from <a href="https://carpentries.github.io/instructor-training-genai/expertise.html">GenAI in Workshops: Instructor Training Bonus Module</a>).</p>
 </section>
@@ -644,7 +626,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p>Every episode from 04 onwards has an <strong>Agent extension</strong> callout for Track B.</p>
+<p>Most episodes have an <strong>Agent extension</strong> callout for Track B. In the R episodes, only 07 and the optional extra 08 have one; 04 to 06 leave it out.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -659,8 +641,9 @@ Tip
 </div>
 </div>
 </section>
-<section id="the-three-hour-schedule" class="level2">
-<h2 class="anchored" data-anchor-id="the-three-hour-schedule">The three-hour schedule</h2>
+<section id="the-90-minute-schedule" class="level2">
+<h2 class="anchored" data-anchor-id="the-90-minute-schedule">The 90-minute schedule</h2>
+<p>The workshop runs for 90 minutes, with no break.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -698,53 +681,36 @@ Tip
 <tr class="odd">
 <td>04</td>
 <td>Load and explore penguins</td>
-<td>15</td>
+<td>5</td>
 <td>55</td>
 </tr>
 <tr class="even">
 <td>05</td>
 <td>Wrangle with dplyr</td>
-<td>25</td>
-<td>70</td>
+<td>10</td>
+<td>60</td>
 </tr>
 <tr class="odd">
-<td></td>
-<td>Break</td>
-<td>10</td>
-<td>95</td>
-</tr>
-<tr class="even">
 <td>06</td>
 <td>Visualise with ggplot2</td>
-<td>20</td>
-<td>105</td>
+<td>10</td>
+<td>70</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>07</td>
 <td>Statistics: code you can run but do not understand</td>
-<td>15</td>
-<td>125</td>
-</tr>
-<tr class="even">
-<td>08</td>
-<td>Assemble the Quarto report and AI-use statement</td>
-<td>20</td>
-<td>140</td>
+<td>5</td>
+<td>80</td>
 </tr>
 <tr class="odd">
-<td>09</td>
-<td>AI for Slurm scripts</td>
-<td>15</td>
-<td>160</td>
-</tr>
-<tr class="even">
 <td>10</td>
 <td>Verify and wrap-up</td>
 <td>5</td>
-<td>175</td>
+<td>85</td>
 </tr>
 </tbody>
 </table>
+<p>Episode 08, <a href="../r/08-report.html">Assemble the Quarto report and AI-use statement</a>, is an optional extra. Work through it after the workshop, or at your own pace.</p>
 </section>
 <section id="set-up-your-project" class="level2">
 <h2 class="anchored" data-anchor-id="set-up-your-project">Set up your project</h2>
@@ -819,7 +785,7 @@ Tip
 <li>You use the <code>ml103-penguins</code> project for every episode from 04 onwards.</li>
 <li>Track A uses Google Search AI Mode in a private window, with Duck.ai and a logged-out ChatGPT as backups.</li>
 <li>Track B uses Claude Code in the RStudio Terminal, and you approve each action.</li>
-<li>The break falls at minute 95.</li>
+<li>The workshop runs for 90 minutes with no break. Episode 08, the Quarto report, is an optional extra for afterwards.</li>
 </ul>
 
 

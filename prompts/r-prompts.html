@@ -71,7 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../prompts/slurm-prompts.html" rel="next">
+<link href="../r/08-report.html" rel="next">
 <link href="../prompts/shared-prompts.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -569,24 +551,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul class="collapse">
   <li><a href="#explore-the-data" id="toc-explore-the-data" class="nav-link" data-scroll-target="#explore-the-data">Explore the Data</a></li>
   </ul></li>
-  <li><a href="#wrangle-with-dplyr-and-debug" id="toc-wrangle-with-dplyr-and-debug" class="nav-link" data-scroll-target="#wrangle-with-dplyr-and-debug">05. Wrangle with dplyr and Debug</a>
+  <li><a href="#wrangle-with-dplyr" id="toc-wrangle-with-dplyr" class="nav-link" data-scroll-target="#wrangle-with-dplyr">05. Wrangle with dplyr</a>
   <ul class="collapse">
   <li><a href="#clean-and-summarise" id="toc-clean-and-summarise" class="nav-link" data-scroll-target="#clean-and-summarise">Clean and Summarise</a></li>
-  <li><a href="#debug-with-an-ai" id="toc-debug-with-an-ai" class="nav-link" data-scroll-target="#debug-with-an-ai">Debug with an AI</a></li>
   </ul></li>
   <li><a href="#visualise-with-ggplot2" id="toc-visualise-with-ggplot2" class="nav-link" data-scroll-target="#visualise-with-ggplot2">06. Visualise with ggplot2</a>
   <ul class="collapse">
   <li><a href="#bill-length-vs-bill-depth" id="toc-bill-length-vs-bill-depth" class="nav-link" data-scroll-target="#bill-length-vs-bill-depth">Bill Length vs Bill Depth</a></li>
-  <li><a href="#body-mass-by-species-and-sex" id="toc-body-mass-by-species-and-sex" class="nav-link" data-scroll-target="#body-mass-by-species-and-sex">Body Mass by Species and Sex</a></li>
   </ul></li>
   <li><a href="#statistics" id="toc-statistics" class="nav-link" data-scroll-target="#statistics">07. Statistics</a>
   <ul class="collapse">
   <li><a href="#bill-length-and-bill-depth" id="toc-bill-length-and-bill-depth" class="nav-link" data-scroll-target="#bill-length-and-bill-depth">Bill Length and Bill Depth</a></li>
-  <li><a href="#body-mass-by-species" id="toc-body-mass-by-species" class="nav-link" data-scroll-target="#body-mass-by-species">Body Mass by Species</a></li>
-  <li><a href="#t-test-check" id="toc-t-test-check" class="nav-link" data-scroll-target="#t-test-check">t-Test Check</a></li>
-  <li><a href="#review-only-second-opinion" id="toc-review-only-second-opinion" class="nav-link" data-scroll-target="#review-only-second-opinion">Review-Only Second Opinion</a></li>
   </ul></li>
-  <li><a href="#assemble-the-quarto-report" id="toc-assemble-the-quarto-report" class="nav-link" data-scroll-target="#assemble-the-quarto-report">08. Assemble the Quarto Report</a>
+  <li><a href="#assemble-the-quarto-report-optional-extra" id="toc-assemble-the-quarto-report-optional-extra" class="nav-link" data-scroll-target="#assemble-the-quarto-report-optional-extra">08. Assemble the Quarto Report (Optional Extra)</a>
   <ul class="collapse">
   <li><a href="#build-the-report" id="toc-build-the-report" class="nav-link" data-scroll-target="#build-the-report">Build the Report</a></li>
   </ul></li>
@@ -616,7 +593,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Copy-paste prompts from the R episodes 04 to 08. Each pair shows the quick version a learner might type and a better version. Replace anything in <code>&lt;angle brackets&gt;</code> and <code>4.x</code> with your own details before you send it.</p>
+<p>Copy-paste prompts from the R episodes 04 to 07, plus the optional extra episode 08. Each pair shows the quick version a learner might type and a better version. Replace anything in <code>&lt;angle brackets&gt;</code> and <code>4.x</code> with your own details before you send it.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -648,12 +625,11 @@ Warning
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>1. counts the penguins of each species</span>
 <span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>2. counts the missing values in every column</span>
 <span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>Use tidyverse functions and the native pipe |&gt;. Do not use other packages.</span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>Give the complete code in one block, then explain each line in one sentence.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>Use tidyverse functions and the native pipe |&gt;. Do not use other packages.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
-<section id="wrangle-with-dplyr-and-debug" class="level2">
-<h2 class="anchored" data-anchor-id="wrangle-with-dplyr-and-debug">05. Wrangle with dplyr and Debug</h2>
+<section id="wrangle-with-dplyr" class="level2">
+<h2 class="anchored" data-anchor-id="wrangle-with-dplyr">05. Wrangle with dplyr</h2>
 <p>Episode: <a href="../r/05-wrangle.html"><code>r/05-wrangle.md</code></a></p>
 <section id="clean-and-summarise" class="level3">
 <h3 class="anchored" data-anchor-id="clean-and-summarise">Clean and Summarise</h3>
@@ -676,32 +652,6 @@ Warning
 <span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>After the code, give me base R lines (nrow, table, tapply) that I can use to</span>
 <span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>check the results.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="debug-with-an-ai" class="level3">
-<h3 class="anchored" data-anchor-id="debug-with-an-ai">Debug with an AI</h3>
-<p><strong>Quick version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>my R code doesn't work</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Better version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x with dplyr (from the tidyverse) and palmerpenguins.</span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>This code:</span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>males &lt;- penguins_clean |&gt;</span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  filter(sex = "male")</span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>gives this error:</span>
-<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>Error in filter(penguins_clean, sex = "male") : We detected a named input.</span>
-<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>ℹ This usually means that you've used `=` instead of `==`.</span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>ℹ Did you mean `sex == "male"`?</span>
-<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>Relevant lines from sessionInfo():</span>
-<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>R version 4.x.x ...</span>
-<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>other attached packages: dplyr_1.x.x ...</span>
-<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>penguins_clean has 333 rows and a factor column sex with levels female and</span>
-<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a>male. I expected a data frame of the male penguins only.</span>
-<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>Explain the cause in one or two sentences and give me the corrected line.</span>
-<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>Do not change anything else.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
 </section>
 <section id="visualise-with-ggplot2" class="level2">
 <h2 class="anchored" data-anchor-id="visualise-with-ggplot2">06. Visualise with ggplot2</h2>
@@ -709,34 +659,22 @@ Warning
 <section id="bill-length-vs-bill-depth" class="level3">
 <h3 class="anchored" data-anchor-id="bill-length-vs-bill-depth">Bill Length vs Bill Depth</h3>
 <p><strong>Quick version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>plot penguins in ggplot</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>plot penguins in ggplot</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Better version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x with ggplot2 4.x (tidyverse) and the data frame</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>penguins_clean (palmerpenguins columns, no missing values).</span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>Write ggplot2 code that creates an object called p_bill:</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>- x = bill_length_mm, y = bill_depth_mm, points coloured by species</span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>- one straight-line fit per species: geom_smooth(method = "lm",</span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>  formula = y ~ x, se = FALSE), using linewidth not size</span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>- a colour-blind-safe palette (scale_colour_viridis_d)</span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>- axis labels with units: "Bill length (mm)", "Bill depth (mm)"; legend title "Species"</span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>- theme_minimal()</span>
-<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>Then print p_bill and save it with</span>
-<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>ggsave("figures/bill_length_depth.png", p_bill, width = 7, height = 5, dpi = 300),</span>
-<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>creating the figures folder if it does not exist.</span>
-<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>Give the complete code in one block.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="body-mass-by-species-and-sex" class="level3">
-<h3 class="anchored" data-anchor-id="body-mass-by-species-and-sex">Body Mass by Species and Sex</h3>
-<p><strong>Quick version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>make a boxplot of penguin weight</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Better version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>Using penguins_clean (palmerpenguins columns) and ggplot2, create p_mass:</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>body_mass_g by species as a boxplot (outlier.shape = NA) with the individual</span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>penguins as jittered points (width = 0.2, height = 0), one panel per sex</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>(facet_wrap), boxes filled by species with scale_fill_viridis_d, y label</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>"Body mass (g)", no x label, no legend, theme_minimal().</span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>Save it with ggsave("figures/body_mass.png", p_mass, width = 7, height = 5, dpi = 300).</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x with ggplot2 4.x (tidyverse) and the data frame</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>penguins_clean (palmerpenguins columns, no missing values).</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>Write ggplot2 code that creates an object called p_bill:</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>- x = bill_length_mm, y = bill_depth_mm, points coloured by species</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>- one straight-line fit per species: geom_smooth(method = "lm",</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>  formula = y ~ x, se = FALSE), using linewidth not size</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>- a colour-blind-safe palette (scale_colour_viridis_d)</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>- axis labels with units: "Bill length (mm)", "Bill depth (mm)"; legend title "Species"</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>- theme_minimal()</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>Then print p_bill and save it with</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>ggsave("figures/bill_length_depth.png", p_bill, width = 7, height = 5, dpi = 300),</span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>creating the figures folder if it does not exist.</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>Give the complete code in one block.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="statistics" class="level2">
@@ -745,79 +683,51 @@ Warning
 <section id="bill-length-and-bill-depth" class="level3">
 <h3 class="anchored" data-anchor-id="bill-length-and-bill-depth">Bill Length and Bill Depth</h3>
 <p><strong>Quick version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>Is there a relationship between bill length and bill depth in penguins? Give me R code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>Is there a relationship between bill length and bill depth in penguins? Give me R code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Better version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>I am using R with the tidyverse and the data frame penguins_clean</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>(palmerpenguins columns). The data contain three species.</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>I want to know how bill_depth_mm relates to bill_length_mm.</span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>1. Fit the relationship for all penguins together, then separately within</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>   each species, using lm() and the native pipe |&gt;.</span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>2. Tell me whether the two answers could disagree, and why.</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>3. List the variables in this dataset that could confound the relationship.</span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>Do not state a conclusion until I have run the code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="body-mass-by-species" class="level3">
-<h3 class="anchored" data-anchor-id="body-mass-by-species">Body Mass by Species</h3>
-<p><strong>Quick version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>what does this mean?</span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>&lt;pasted summary(mass_model) output&gt;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Better version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>I fitted lm(body_mass_g ~ species, data = penguins_clean) in R, where species</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>is a factor with levels Adelie, Chinstrap and Gentoo. Here is summary() output:</span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>&lt;paste summary(mass_model) output&gt;</span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>Explain each part of the output (Call, Residuals, each Coefficients row and</span>
-<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>column, Residual standard error, R-squared, F-statistic) in plain language for</span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>a biologist. Say which species is the reference level and what the intercept</span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>means. List the assumptions of this model and what would make the conclusions</span>
-<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>wrong. Finish with one claim from your explanation that I can check myself in</span>
-<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>base R, and the code to check it.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="t-test-check" class="level3">
-<h3 class="anchored" data-anchor-id="t-test-check">t-Test Check</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>Write R code for a t-test of whether male and female penguins differ in body</span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>mass, and tell me when this test would be wrong.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="review-only-second-opinion" class="level3">
-<h3 class="anchored" data-anchor-id="review-only-second-opinion">Review-Only Second Opinion</h3>
-<p>Paste your code into a fresh chat (or a different AI assistant) first.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>Review this code only. Do not change it. List any errors, and the</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>assumptions this analysis makes.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>I am using R with the tidyverse and the data frame penguins_clean</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>(palmerpenguins columns). The data contain three species.</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>I want to know how bill_depth_mm relates to bill_length_mm.</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>1. Fit the relationship for all penguins together, then separately within</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>   each species, using lm() and the native pipe |&gt;.</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>2. Tell me whether the two answers could disagree, and why.</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>3. List the variables in this dataset that could confound the relationship.</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>Do not state a conclusion until I have run the code.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
-<section id="assemble-the-quarto-report" class="level2">
-<h2 class="anchored" data-anchor-id="assemble-the-quarto-report">08. Assemble the Quarto Report</h2>
-<p>Episode: <a href="../r/08-report.html"><code>r/08-report.md</code></a></p>
+<section id="assemble-the-quarto-report-optional-extra" class="level2">
+<h2 class="anchored" data-anchor-id="assemble-the-quarto-report-optional-extra">08. Assemble the Quarto Report (Optional Extra)</h2>
+<p>Self-paced, outside the 90-minute session. Episode: <a href="../r/08-report.html"><code>r/08-report.md</code></a></p>
 <section id="build-the-report" class="level3">
 <h3 class="anchored" data-anchor-id="build-the-report">Build the Report</h3>
 <p><strong>Quick version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>write a report about the penguins data</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>write a report about the penguins data</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Better version</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>I have an R script analysis.R (tidyverse, palmerpenguins, native pipe |&gt;) that</span>
-<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>creates penguins_clean, species_summary, p_bill, p_mass and</span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>mass_model &lt;- lm(body_mass_g ~ species, data = penguins_clean).</span>
-<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>Here is the script:</span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>&lt;paste analysis.R&gt;</span>
-<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>Turn it into a Quarto document penguins_report.qmd that renders to HTML with</span>
-<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>`quarto render penguins_report.qmd`.</span>
-<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>- YAML header: title, author, date: today, format: html with</span>
-<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>  embed-resources: true, code-fold: true and toc: true</span>
-<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>- A setup chunk that loads the packages (message: false)</span>
-<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>- Sections: Introduction and data source; Data cleaning; Summary tables</span>
-<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>  (by species, island and sex, using knitr::kable); Figures; Simple comparison</span>
-<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a>  (overall vs per-species slopes, mass_model); Limitations; AI-use statement;</span>
-<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>  Session information (sessionInfo())</span>
-<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a>- Use Quarto #| chunk options with labels, figure captions and fig-width: 7,</span>
-<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>  fig-height: 5</span>
-<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>- Create every object inside the document. No install.packages(), setwd() or</span>
-<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>  rm(list = ls()).</span>
-<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>- Use inline R code for every number in the text.</span>
-<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>Leave the Limitations and AI-use statement sections as headings with a</span>
-<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>placeholder sentence: I will write those myself.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>I have an R script analysis.R (tidyverse, palmerpenguins, native pipe |&gt;) that</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>creates penguins_clean, species_summary and p_bill, and fits the overall and</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>per-species slopes of bill_depth_mm on bill_length_mm. Here is the script:</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>&lt;paste analysis.R&gt;</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>Turn it into a Quarto document penguins_report.qmd that renders to HTML with</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>`quarto render penguins_report.qmd`.</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>- YAML header: title, author, date: today, format: html with</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>  embed-resources: true, code-fold: true and toc: true</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>- A setup chunk that loads the packages (message: false)</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>- Sections: Introduction and data source; Data cleaning; Summary tables</span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>  (by species, island and sex, using knitr::kable); Figures; Simple comparison</span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>  (overall vs per-species slopes); Limitations; AI-use statement;</span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>  Session information (sessionInfo())</span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a>- In Simple comparison, also fit a new model in the report:</span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>  mass_model &lt;- lm(body_mass_g ~ species, data = penguins_clean)</span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a>- Use Quarto #| chunk options with labels, figure captions and fig-width: 7,</span>
+<span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a>  fig-height: 5</span>
+<span id="cb10-20"><a href="#cb10-20" aria-hidden="true" tabindex="-1"></a>- Create every object inside the document. No install.packages(), setwd() or</span>
+<span id="cb10-21"><a href="#cb10-21" aria-hidden="true" tabindex="-1"></a>  rm(list = ls()).</span>
+<span id="cb10-22"><a href="#cb10-22" aria-hidden="true" tabindex="-1"></a>- Use inline R code for every number in the text.</span>
+<span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>Leave the Limitations and AI-use statement sections as headings with a</span>
+<span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a>placeholder sentence: I will write those myself.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
 </section>
@@ -1355,8 +1265,8 @@ Warning
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../prompts/slurm-prompts.html" class="pagination-link" aria-label="Slurm Prompts (Episode 09)">
-        <span class="nav-page-text">Slurm Prompts (Episode 09)</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../r/08-report.html" class="pagination-link" aria-label="Extra: Assemble the Quarto Report">
+        <span class="nav-page-text">Extra: Assemble the Quarto Report</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

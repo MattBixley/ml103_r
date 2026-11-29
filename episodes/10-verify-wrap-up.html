@@ -72,7 +72,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../prompts/shared-prompts.html" rel="next">
-<link href="../episodes/09-slurm-scripts.html" rel="prev">
+<link href="../r/07-statistics.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -345,7 +345,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/09-slurm-scripts.html">Finishing up</a></li><li class="breadcrumb-item"><a href="../episodes/10-verify-wrap-up.html">10. Verify and Wrap-Up</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/10-verify-wrap-up.html">Finishing up</a></li><li class="breadcrumb-item"><a href="../episodes/10-verify-wrap-up.html">10. Verify and Wrap-Up</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link active">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -576,7 +558,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/09-slurm-scripts.html">Finishing up</a></li><li class="breadcrumb-item"><a href="../episodes/10-verify-wrap-up.html">10. Verify and Wrap-Up</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../episodes/10-verify-wrap-up.html">Finishing up</a></li><li class="breadcrumb-item"><a href="../episodes/10-verify-wrap-up.html">10. Verify and Wrap-Up</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">10. Verify and Wrap-Up</h1>
 </div>
@@ -597,7 +579,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <p><strong>Time:</strong> 5 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
 <p><strong>Questions</strong> - How do you know that the AI’s output is correct? - What do you do next?</p>
-<p><strong>Objectives</strong> - Work through the verification checklist for your report. - Find the next resource for the skill you want to build.</p>
+<p><strong>Objectives</strong> - Work through the verification checklist for your analysis. - Find the next resource for the skill you want to build.</p>
 <section id="verification-checklist" class="level2">
 <h2 class="anchored" data-anchor-id="verification-checklist">Verification checklist</h2>
 <p>Before you submit or share your analysis, tick each item. If you cannot tick an item, go back and fix it.</p>
@@ -607,14 +589,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><label><input type="checkbox">Every column name exists in the data. Check with <code>names(penguins)</code>.</label></li>
 <li><label><input type="checkbox">You can explain what each line of code does, without reading the AI’s explanation again.</label></li>
 <li><label><input type="checkbox">You can explain each part of the statistical output, including the assumptions it makes.</label></li>
-<li><label><input type="checkbox">Your report includes the AI-use statement from <a href="01-ai-and-ethics.html">episode 01</a>.</label></li>
+<li><label><input type="checkbox">You have an AI-use statement from <a href="01-ai-and-ethics.html">episode 01</a> to go with your analysis. If you build the report in the optional <a href="../r/08-report.html">episode 08</a>, include the statement in it.</label></li>
 <li><label><input type="checkbox">You did not paste any sensitive data into an AI tool.</label></li>
 <li><label><input type="checkbox">You allocated your rigour: most of your checking effort went on filters, joins and statistics, and less on plot styling (adapted from <a href="https://carpentries-incubator.github.io/coding-with-llms-novice/06-validation.html">Learning to Code with AI Chatbots</a>).</label></li>
 </ul>
 </section>
 <section id="where-next" class="level2">
 <h2 class="anchored" data-anchor-id="where-next">Where next</h2>
-<p>For books, documentation and courses, see <a href="../resources.html">Resources and References</a>.</p>
+<p>To turn today’s analysis into a reproducible Quarto report, work through the optional <a href="../r/08-report.html">episode 08</a>. For books, documentation and courses, see <a href="../resources.html">Resources and References</a>.</p>
 <p>To keep practising, ask your AI assistant for exercises rather than answers (adapted from <a href="https://carpentries-incubator.github.io/coding-with-llms-novice/04-learning-concepts.html">Learning to Code with AI Chatbots</a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Give me three short exercises on dplyr using the penguins data. Give hints only, no answers unless I say I give up.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
@@ -1173,8 +1155,8 @@ Tip
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../episodes/09-slurm-scripts.html" class="pagination-link" aria-label="09. AI for Slurm Scripts: Review and Write">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">09. AI for Slurm Scripts: Review and Write</span>
+      <a href="../r/07-statistics.html" class="pagination-link" aria-label="07. Statistics: Code You Can Run but Do Not Understand">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">07. Statistics: Code You Can Run but Do Not Understand</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

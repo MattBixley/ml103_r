@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-4f50201bbf80be6b23bfe15838b882cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-08321766520ca4e8cde501757bbf4c28.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-dc744d9d4cdc248ad20e08373c429538.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6c597db1dff3426d053d31f9afbe0a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -431,12 +431,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">07. Statistics: Code You Can Run but Do Not Understand</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">08. Assemble the Quarto Report</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -445,12 +439,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text" id="quarto-sidebar-section-3-label">Finishing up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../episodes/09-slurm-scripts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">09. AI for Slurm Scripts: Review and Write</span></a>
-  </div>
-</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../episodes/10-verify-wrap-up.html" class="sidebar-item-text sidebar-link">
@@ -477,12 +465,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">R Prompt Library</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../prompts/slurm-prompts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Prompts (Episode 09)</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -493,8 +475,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../slurm/README.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Slurm Scripts for Episode 09</span></a>
+  <a href="../r/08-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extra: Assemble the Quarto Report</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -573,13 +555,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#prompt-2-a-better-version" id="toc-prompt-2-a-better-version" class="nav-link" data-scroll-target="#prompt-2-a-better-version">Prompt 2: a better version</a></li>
   <li><a href="#check-it" id="toc-check-it" class="nav-link" data-scroll-target="#check-it">Check it</a></li>
   </ul></li>
-  <li><a href="#debug-with-an-ai" id="toc-debug-with-an-ai" class="nav-link" data-scroll-target="#debug-with-an-ai">Debug with an AI</a>
-  <ul class="collapse">
-  <li><a href="#prompt-1-the-quick-version-1" id="toc-prompt-1-the-quick-version-1" class="nav-link" data-scroll-target="#prompt-1-the-quick-version-1">Prompt 1: the quick version</a></li>
-  <li><a href="#what-typically-goes-wrong-1" id="toc-what-typically-goes-wrong-1" class="nav-link" data-scroll-target="#what-typically-goes-wrong-1">What typically goes wrong</a></li>
-  <li><a href="#prompt-2-a-better-version-1" id="toc-prompt-2-a-better-version-1" class="nav-link" data-scroll-target="#prompt-2-a-better-version-1">Prompt 2: a better version</a></li>
-  <li><a href="#check-it-1" id="toc-check-it-1" class="nav-link" data-scroll-target="#check-it-1">Check it</a></li>
-  </ul></li>
   <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key points</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/MattBixley/ml103_r/blob/main/r/05-wrangle.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/MattBixley/ml103_r/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -607,12 +582,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>Time:</strong> 25 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
-<p><strong>Questions</strong> - How do dplyr verbs relate to the base R subsetting I already know? - How do I make an AI state exactly what it does with missing values? - How do I ask an AI for help with an error so that it can actually help?</p>
-<p><strong>Objectives</strong> - Read <code>filter()</code>, <code>mutate()</code>, <code>group_by()</code> and <code>summarise()</code> as base R operations. - Create <code>penguins_clean</code> and <code>species_summary</code> with a prompt that names the verbs, the NA policy and the pipe. - Write a debugging prompt that includes the code, the full error, your package versions and the result you expected.</p>
+<p><strong>Time:</strong> 10 min · <strong>Track A</strong> (web AI) and <strong>Track B</strong> (agents)</p>
+<p><strong>Questions</strong> - How do dplyr verbs relate to the base R subsetting I already know? - How do I make an AI state exactly what it does with missing values?</p>
+<p><strong>Objectives</strong> - Read <code>filter()</code>, <code>mutate()</code>, <code>group_by()</code> and <code>summarise()</code> as base R operations. - Create <code>penguins_clean</code> and <code>species_summary</code> with a prompt that names the verbs, the NA policy and the pipe, then check them against base R.</p>
 <section id="from-base-r-to-dplyr" class="level2">
 <h2 class="anchored" data-anchor-id="from-base-r-to-dplyr">From Base R to dplyr</h2>
-<p>You already know how to subset a data frame with <code>[rows, columns]</code>. dplyr gives each common job its own verb, and the pipe <code>|&gt;</code> passes the result of one step into the next. Read <code>|&gt;</code> as “and then”.</p>
+<p>dplyr gives each common subsetting job its own verb, and the pipe <code>|&gt;</code> passes the result of one step into the next. Read <code>|&gt;</code> as “and then”. Inside a verb you write <code>sex</code>, not <code>penguins$sex</code>.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -633,67 +608,45 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td><code>penguins |&gt; filter(!is.na(sex))</code></td>
 </tr>
 <tr class="even">
-<td>Keep columns</td>
-<td><code>penguins[, c("species", "sex")]</code></td>
-<td><code>penguins |&gt; select(species, sex)</code></td>
-</tr>
-<tr class="odd">
 <td>Add a column</td>
 <td><code>penguins$body_mass_kg &lt;- penguins$body_mass_g / 1000</code></td>
 <td><code>penguins |&gt; mutate(body_mass_kg = body_mass_g / 1000)</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Summarise by group</td>
 <td><code>tapply(penguins$body_mass_g, penguins$species, mean)</code></td>
 <td><code>penguins |&gt; group_by(species) |&gt; summarise(mean = mean(body_mass_g))</code></td>
 </tr>
 </tbody>
 </table>
-<p>Here is the cleaning step for this workshop, written both ways:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Base R</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>penguins_clean_base <span class="ot">&lt;-</span> penguins[<span class="sc">!</span><span class="fu">is.na</span>(penguins<span class="sc">$</span>sex), ]</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>penguins_clean_base<span class="sc">$</span>body_mass_kg <span class="ot">&lt;-</span> penguins_clean_base<span class="sc">$</span>body_mass_g <span class="sc">/</span> <span class="dv">1000</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># dplyr</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="ot">&lt;-</span> penguins <span class="sc">|&gt;</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(sex)) <span class="sc">|&gt;</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">body_mass_kg =</span> body_mass_g <span class="sc">/</span> <span class="dv">1000</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Inside dplyr verbs you write <code>sex</code>, not <code>penguins$sex</code>: the verb looks up column names in the data frame you piped in.</p>
 </section>
 <section id="clean-and-summarise" class="level2">
 <h2 class="anchored" data-anchor-id="clean-and-summarise">Clean and Summarise</h2>
 <section id="prompt-1-the-quick-version" class="level3">
 <h3 class="anchored" data-anchor-id="prompt-1-the-quick-version">Prompt 1: the quick version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>clean the penguins data and summarise it</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Try it in your AI assistant before reading on.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>clean the penguins data and summarise it</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="what-typically-goes-wrong" class="level3">
 <h3 class="anchored" data-anchor-id="what-typically-goes-wrong">What typically goes wrong</h3>
-<ul>
-<li><strong>An NA policy you did not choose.</strong> AI code often uses <code>drop_na()</code> or <code>na.omit()</code>, which remove a row if <em>any</em> column is missing. On penguins this happens to give the same 333 rows as dropping missing <code>sex</code>, because the 2 rows with no measurements also lack <code>sex</code>. On your own data the two rules can give very different answers, and the AI rarely tells you which rows it removed.</li>
-<li><strong><code>na.rm</code> left out, or added silently.</strong> <code>mean(body_mass_g)</code> on the raw data returns <code>NA</code> for Adelie and Gentoo. Some answers fix this by adding <code>na.rm = TRUE</code> everywhere, which hides how many values each mean used.</li>
-<li><strong><code>filter(sex != NA)</code></strong>: this returns 0 rows, because any comparison with <code>NA</code> gives <code>NA</code>. Use <code>!is.na(sex)</code>.</li>
-<li><strong>Superseded functions.</strong> <code>%&gt;%</code> instead of <code>|&gt;</code>, <code>gather()</code>/<code>spread()</code> instead of <code>pivot_longer()</code>/<code>pivot_wider()</code>, <code>summarise_at()</code> or <code>mutate_each()</code>. They still work (mostly), but they mix styles and confuse later prompts.</li>
-<li><strong>The grouping message.</strong> When you group by two columns, <code>summarise()</code> prints a message about regrouped output. The exact wording depends on your dplyr version. It is a message, not an error. Add <code>.groups = "drop"</code> to get an ungrouped result and no message.</li>
-</ul>
+<p>The AI chooses an NA policy for you, often <code>drop_na()</code>, <code>na.omit()</code> or <code>na.rm = TRUE</code> everywhere, and rarely says which rows it removed. On penguins this happens to give the right 333 rows; on your own data it may not.</p>
 </section>
 <section id="prompt-2-a-better-version" class="level3">
 <h3 class="anchored" data-anchor-id="prompt-2-a-better-version">Prompt 2: a better version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x with the tidyverse and palmerpenguins. The data frame is</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>`penguins` with these columns:</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>&lt;paste your glimpse(penguins) output here&gt;</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>Write tidyverse code with the native pipe |&gt; that:</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>1. creates penguins_clean: remove only the rows where sex is NA, then add a</span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>   column body_mass_kg = body_mass_g / 1000</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>2. creates species_summary: for each species, the number of penguins (n) and</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>   the mean and standard deviation of bill_length_mm, flipper_length_mm and</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>   body_mass_g. Use .groups = "drop".</span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>Use filter(), mutate(), group_by() and summarise(). Do not use drop_na(),</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>na.omit() or na.rm = TRUE: penguins_clean should have no missing values left.</span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>After the code, give me base R lines (nrow, table, tapply) that I can use to</span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>check the results.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x with the tidyverse and palmerpenguins. The data frame is</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>`penguins` with these columns:</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>&lt;paste your glimpse(penguins) output here&gt;</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>Write tidyverse code with the native pipe |&gt; that:</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>1. creates penguins_clean: remove only the rows where sex is NA, then add a</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>   column body_mass_kg = body_mass_g / 1000</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>2. creates species_summary: for each species, the number of penguins (n) and</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>   the mean and standard deviation of bill_length_mm, flipper_length_mm and</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>   body_mass_g. Use .groups = "drop".</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>Use filter(), mutate(), group_by() and summarise(). Do not use drop_na(),</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>na.omit() or na.rm = TRUE: penguins_clean should have no missing values left.</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>After the code, give me base R lines (nrow, table, tapply) that I can use to</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>check the results.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -712,19 +665,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="even">
 <td>Object names <code>penguins_clean</code>, <code>species_summary</code></td>
-<td>Later episodes and the report depend on these names</td>
+<td>Later episodes depend on these names</td>
 </tr>
 <tr class="odd">
-<td>Named verbs and <code>|&gt;</code></td>
-<td>One consistent, current tidyverse style</td>
-</tr>
-<tr class="even">
 <td><code>Do not use drop_na(), na.omit() or na.rm = TRUE</code></td>
 <td>No hidden row loss; a leftover NA shows up as <code>NA</code></td>
-</tr>
-<tr class="odd">
-<td><code>.groups = "drop"</code></td>
-<td>No grouping surprises in the next step</td>
 </tr>
 <tr class="even">
 <td><code>give me base R lines … to check</code></td>
@@ -738,211 +683,47 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 Example AI output (instructor testing)
 </summary>
 <p><strong>Tool:</strong> [AI tool, e.g.&nbsp;Google Search AI Mode] · <strong>Date tested:</strong> [YYYY-MM-DD]</p>
-<p><strong>Code returned:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="ot">&lt;-</span> penguins <span class="sc">|&gt;</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(sex)) <span class="sc">|&gt;</span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">body_mass_kg =</span> body_mass_g <span class="sc">/</span> <span class="dv">1000</span>)</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>species_summary <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">n</span>(),</span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_bill_length =</span> <span class="fu">mean</span>(bill_length_mm),</span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">sd_bill_length =</span> <span class="fu">sd</span>(bill_length_mm),</span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_flipper_length =</span> <span class="fu">mean</span>(flipper_length_mm),</span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">sd_flipper_length =</span> <span class="fu">sd</span>(flipper_length_mm),</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_body_mass =</span> <span class="fu">mean</span>(body_mass_g),</span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">sd_body_mass =</span> <span class="fu">sd</span>(body_mass_g),</span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
-<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>species_summary</span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Base R checks</span></span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(penguins_clean)</span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins_clean<span class="sc">$</span>species)</span>
-<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a><span class="fu">tapply</span>(penguins_clean<span class="sc">$</span>body_mass_g, penguins_clean<span class="sc">$</span>species, mean)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Output when run:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a># A tibble: 3 × 8</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  species       n mean_bill_length sd_bill_length mean_flipper_length</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  &lt;fct&gt;     &lt;int&gt;            &lt;dbl&gt;          &lt;dbl&gt;               &lt;dbl&gt;</span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>1 Adelie      146             38.8           2.66                190.</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>2 Chinstrap    68             48.8           3.34                196.</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>3 Gentoo      119             47.6           3.11                217.</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a># ℹ 3 more variables: sd_flipper_length &lt;dbl&gt;, mean_body_mass &lt;dbl&gt;,</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>#   sd_body_mass &lt;dbl&gt;</span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>[1] 333</span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>   Adelie Chinstrap    Gentoo</span>
-<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>      146        68       119</span>
-<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>   Adelie Chinstrap    Gentoo</span>
-<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a> 3706.164  3733.088  5092.437</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Notes:</strong> 333 rows and the species means match the <code>tapply()</code> check. The AI chose its own column names (<code>mean_body_mass</code>, not <code>body_mass_mean</code>); rename them if later code expects the reference names.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a># A tibble: 3 × 8</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  species       n mean_bill_length sd_bill_length mean_flipper_length</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  &lt;fct&gt;     &lt;int&gt;            &lt;dbl&gt;          &lt;dbl&gt;               &lt;dbl&gt;</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>1 Adelie      146             38.8           2.66                190.</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>2 Chinstrap    68             48.8           3.34                196.</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>3 Gentoo      119             47.6           3.11                217.</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a># ℹ 3 more variables: sd_flipper_length &lt;dbl&gt;, mean_body_mass &lt;dbl&gt;,</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>#   sd_body_mass &lt;dbl&gt;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Notes:</strong> The code matched the reference solution below, apart from column names: the AI chose <code>mean_body_mass</code>, not <code>body_mass_mean</code>. Rename them if later code expects the reference names.</p>
 </details>
 </section>
 <section id="check-it" class="level3">
 <h3 class="anchored" data-anchor-id="check-it">Check it</h3>
 <p>Compare the dplyr results with base R:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(penguins_clean)            <span class="co"># expect 333 (344 minus 11 with missing sex)</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins_clean<span class="sc">$</span>species)   <span class="co"># Adelie 146, Chinstrap 68, Gentoo 119</span></span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(penguins_clean))  <span class="co"># all zero</span></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="fu">tapply</span>(penguins_clean<span class="sc">$</span>body_mass_g, penguins_clean<span class="sc">$</span>species, mean)</span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="fu">aggregate</span>(body_mass_g <span class="sc">~</span> species, <span class="at">data =</span> penguins_clean, <span class="at">FUN =</span> sd)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>The <code>tapply()</code> means (Adelie 3706.164, Chinstrap 3733.088, Gentoo 5092.437) should equal <code>body_mass_mean</code> in <code>species_summary</code>. The <code>aggregate()</code> standard deviations should equal <code>body_mass_sd</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(penguins_clean)            <span class="co"># expect 333 (344 minus 11 with missing sex)</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins_clean<span class="sc">$</span>species)   <span class="co"># Adelie 146, Chinstrap 68, Gentoo 119</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(penguins_clean))  <span class="co"># all zero</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="fu">tapply</span>(penguins_clean<span class="sc">$</span>body_mass_g, penguins_clean<span class="sc">$</span>species, mean)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The <code>tapply()</code> means (Adelie 3706.164, Chinstrap 3733.088, Gentoo 5092.437) should equal <code>body_mass_mean</code> in <code>species_summary</code>.</p>
 <details>
 <summary>
 Reference solution
 </summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="ot">&lt;-</span> penguins <span class="sc">|&gt;</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(sex)) <span class="sc">|&gt;</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">body_mass_kg =</span> body_mass_g <span class="sc">/</span> <span class="dv">1000</span>)</span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>species_summary <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">n</span>(),</span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">bill_length_mean =</span> <span class="fu">mean</span>(bill_length_mm),</span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">bill_length_sd =</span> <span class="fu">sd</span>(bill_length_mm),</span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">flipper_length_mean =</span> <span class="fu">mean</span>(flipper_length_mm),</span>
-<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">flipper_length_sd =</span> <span class="fu">sd</span>(flipper_length_mm),</span>
-<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">body_mass_mean =</span> <span class="fu">mean</span>(body_mass_g),</span>
-<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">body_mass_sd =</span> <span class="fu">sd</span>(body_mass_g),</span>
-<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
-<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>species_summary</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="ot">&lt;-</span> penguins <span class="sc">|&gt;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(sex)) <span class="sc">|&gt;</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">body_mass_kg =</span> body_mass_g <span class="sc">/</span> <span class="dv">1000</span>)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>species_summary <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(species) <span class="sc">|&gt;</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">n</span>(),</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">bill_length_mean =</span> <span class="fu">mean</span>(bill_length_mm),</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">bill_length_sd =</span> <span class="fu">sd</span>(bill_length_mm),</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">flipper_length_mean =</span> <span class="fu">mean</span>(flipper_length_mm),</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">flipper_length_sd =</span> <span class="fu">sd</span>(flipper_length_mm),</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">body_mass_mean =</span> <span class="fu">mean</span>(body_mass_g),</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">body_mass_sd =</span> <span class="fu">sd</span>(body_mass_g),</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Catch-up file: <a href="https://github.com/MattBixley/ml103_r/blob/main/r/checkpoints/after-05.R"><code>checkpoints/after-05.R</code></a>.</p>
-</details>
-<p><strong>Quick check (1 to 2 min).</strong> Change your summary to group by <code>species</code> and <code>island</code>. Before you run it, predict how many rows you will get, then check. Making a prediction first shows you what you really expect (<a href="https://carpentries.github.io/instructor-training-genai/expertise.html">Carpentries instructor training</a>).</p>
-<details>
-<summary>
-Answer
-</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>penguins_clean <span class="sc">|&gt;</span> <span class="fu">count</span>(species, island)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>5 rows, not 9. Adelie live on all three islands, but Chinstrap are only on Dream and Gentoo only on Biscoe.</p>
-</details>
-</section>
-</section>
-<section id="debug-with-an-ai" class="level2">
-<h2 class="anchored" data-anchor-id="debug-with-an-ai">Debug with an AI</h2>
-<p>Sooner or later, AI code (or your edit of it) fails. Say you want only the male penguins and run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>males <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="at">sex =</span> <span class="st">"male"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>R stops with:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>Error in filter(penguins_clean, sex = "male") : We detected a named input.</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>ℹ This usually means that you've used `=` instead of `==`.</span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>ℹ Did you mean `sex == "male"`?</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<section id="prompt-1-the-quick-version-1" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-1-the-quick-version-1">Prompt 1: the quick version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>my R code doesn't work</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Try it in your AI assistant before reading on.</p>
-</section>
-<section id="what-typically-goes-wrong-1" class="level3">
-<h3 class="anchored" data-anchor-id="what-typically-goes-wrong-1">What typically goes wrong</h3>
-<ul>
-<li><strong>The AI has to guess.</strong> With no code and no error, it lists ten common R problems or asks you for details. You lose a round trip.</li>
-<li><strong>Half the error.</strong> Learners often paste only the last line. The first line says which function failed, and the <code>ℹ</code> lines often contain the fix.</li>
-<li><strong>A fix for the wrong version.</strong> Without package versions, the AI may suggest arguments that do not exist in your version, or an old workaround.</li>
-<li><strong>No expected result</strong>, so the AI cannot tell whether code that runs is actually right.</li>
-<li><strong>A rewrite instead of a fix.</strong> Asked vaguely, an AI may rewrite the whole script in a different style and introduce new problems.</li>
-</ul>
-</section>
-<section id="prompt-2-a-better-version-1" class="level3">
-<h3 class="anchored" data-anchor-id="prompt-2-a-better-version-1">Prompt 2: a better version</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>I am using R 4.x with dplyr (from the tidyverse) and palmerpenguins.</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>This code:</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>males &lt;- penguins_clean |&gt;</span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>  filter(sex = "male")</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>gives this error:</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>Error in filter(penguins_clean, sex = "male") : We detected a named input.</span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>ℹ This usually means that you've used `=` instead of `==`.</span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>ℹ Did you mean `sex == "male"`?</span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>Relevant lines from sessionInfo():</span>
-<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>R version 4.x.x ...</span>
-<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>other attached packages: dplyr_1.x.x ...</span>
-<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>penguins_clean has 333 rows and a factor column sex with levels female and</span>
-<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>male. I expected a data frame of the male penguins only.</span>
-<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>Explain the cause in one or two sentences and give me the corrected line.</span>
-<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>Do not change anything else.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Part of the prompt</th>
-<th>What it fixes</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>The exact code that failed</td>
-<td>The AI sees your mistake, not a guess at it</td>
-</tr>
-<tr class="even">
-<td>The full error, copied from the Console</td>
-<td>Includes the function name and R’s own hint</td>
-</tr>
-<tr class="odd">
-<td><code>sessionInfo()</code> lines</td>
-<td>Fixes match your R and package versions</td>
-</tr>
-<tr class="even">
-<td>What the data look like and what you expected</td>
-<td>The AI can judge whether a fix is correct</td>
-</tr>
-<tr class="odd">
-<td><code>corrected line … do not change anything else</code></td>
-<td>A small fix you can read, not a rewrite</td>
-</tr>
-</tbody>
-</table>
-<!-- example-output: replace with your own test results -->
-<details>
-<summary>
-Example AI output (instructor testing)
-</summary>
-<p><strong>Tool:</strong> [AI tool, e.g.&nbsp;Google Search AI Mode] · <strong>Date tested:</strong> [YYYY-MM-DD]</p>
-<p><strong>Code returned:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>males <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(sex <span class="sc">==</span> <span class="st">"male"</span>)</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(males)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Output when run:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>[1] 168</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Notes:</strong> The fix changed only <code>=</code> to <code>==</code>, as asked. 168 male penguins, matching <code>table(penguins_clean$sex)</code>.</p>
-</details>
-<p>Run <code>sessionInfo()</code> in the Console and copy the R version and the “other attached packages” lines. Paste no data.</p>
-</section>
-<section id="check-it-1" class="level3">
-<h3 class="anchored" data-anchor-id="check-it-1">Check it</h3>
-<p>Run the corrected code and check it with base R:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>males <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(sex <span class="sc">==</span> <span class="st">"male"</span>)</span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(males)                       <span class="co"># 168</span></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(penguins_clean<span class="sc">$</span>sex)         <span class="co"># female 165, male 168</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Other errors worth knowing on sight:</p>
-<ul>
-<li><code>could not find function "glimpse"</code>: a <code>library()</code> line is missing or did not run.</li>
-<li><code>there is no package called 'palmerpenguin'</code>: a typo, or the package is not installed. Check the spelling before you run <code>install.packages()</code>.</li>
-<li><code>Column `bill_length_mm` doesn't exist</code>: you have the base R <code>penguins</code> (episode 04). Run <code>library(palmerpenguins)</code>.</li>
-</ul>
-<details>
-<summary>
-Reference solution
-</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co"># `=` names an argument; `==` tests equality</span></span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>males <span class="ot">&lt;-</span> penguins_clean <span class="sc">|&gt;</span></span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(sex <span class="sc">==</span> <span class="st">"male"</span>)</span>
-<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(males)  <span class="co"># 168</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -954,15 +735,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Agent extension (Track B)</strong> Give the agent the wrangling task with acceptance criteria:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>Add a "05 Wrangle" section to analysis.R that creates penguins_clean</span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>(remove only rows where sex is NA; add body_mass_kg) and species_summary</span>
-<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>(n, mean and sd of bill_length_mm, flipper_length_mm, body_mass_g by species,</span>
-<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>.groups = "drop"). Use |&gt; and no na.rm. Run the script with Rscript.</span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>Acceptance: nrow(penguins_clean) == 333; no NA in penguins_clean;</span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>species_summary$body_mass_mean equals tapply(...) to 3 decimal places.</span>
-<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>Show me the check output.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Then break the script on purpose (<code>filter(sex = "male")</code>) and ask the agent to run it, read the error and fix only that line. Compare how much context the agent collected for itself with the context you had to paste in Track A.</p>
+<p>When code fails, give the AI the code, the full error, the R and package lines from <code>sessionInfo()</code>, and the result you expected. Ask for the smallest fix, not a rewrite.</p>
 </div>
 </div>
 </section>
@@ -972,8 +745,7 @@ Tip
 <ul>
 <li>dplyr verbs do the same jobs as base R <code>[ , ]</code>, <code>$&lt;-</code> and <code>tapply()</code>. Pipe them together with <code>|&gt;</code>.</li>
 <li>State your NA policy in the prompt. Do not let the AI choose <code>drop_na()</code> or <code>na.rm = TRUE</code> for you.</li>
-<li>For debugging, paste the code, the full error, <code>sessionInfo()</code> lines and what you expected. Ask for the smallest fix.</li>
-<li>Check row counts and group means with <code>nrow()</code>, <code>table()</code>, <code>tapply()</code> and <code>aggregate()</code>.</li>
+<li>Check row counts and group means with <code>nrow()</code>, <code>table()</code> and <code>tapply()</code>.</li>
 </ul>
 
 
