@@ -86,8 +86,8 @@ Code has a **plan mode** for this (press Shift+Tab to cycle modes). In plan mode
 agent reads files and proposes steps but changes nothing.
 
 ```text
-Plan only, do not edit yet. I want analysis.R to save p_bill and p_mass to
-figures/ as PNG files. List the files you would change, the code you would add,
+Plan only, do not edit yet. I want analysis.R to save p_bill to figures/ as a
+PNG file. List the files you would change, the code you would add,
 and how you will check it worked.
 ```
 
@@ -164,7 +164,7 @@ on Mahuika. Episode 02 covers them; the practical steps are:
    under `nohup` after you log out is unsupervised and needs a service account.
 3. **No independent access.** Never give an agent passwords, SSH keys or tokens.
 4. **No inbound tunnels or remote control** (for example `/remote-control`).
-5. **Limit scope and load.** Your own jobs and files only. Heavy work goes in Slurm
+5. **Limit scope and load.** Your own jobs and files only. Heavy work goes in batch
    jobs, not on the login node. No polling loops: check a job with `squeue --me`
    once, with minutes between checks, or chain jobs with
    `sbatch --dependency=afterok:<jobid>`.

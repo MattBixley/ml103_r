@@ -1,6 +1,6 @@
 # Demo Script
 
-This script covers the live-coding demo for episodes 03 to 08. Use Google Search AI Mode on a projected screen, signed out, as the Track A tool. The demo follows the same weak-then-better pattern as the learner episodes, so learners see the method before they try it.
+This script covers the live-coding demo for episodes 03 to 07, plus the optional episode 08. Use Google Search AI Mode on a projected screen, signed out, as the Track A tool. The demo follows the same weak-then-better pattern as the learner episodes, so learners see the method before they try it.
 
 AI output varies. Read each "What to point out" item as a likely outcome, and rehearse each prompt before the session to see what your tool returns on the day. Do not promise learners a particular answer.
 
@@ -89,7 +89,9 @@ If AI Mode returns truncated code, add "give the complete code in one block" and
 
 **Close.** Ask learners to name one claim from the answer that they checked themselves.
 
-## Episode 08: Assemble the Quarto Report
+## Episode 08 (Optional): Assemble the Quarto Report
+
+Episode 08 is not part of the 90-minute workshop. Use this segment only if you run it as a follow-up session.
 
 **Weak prompt.** "write a report about the penguins data". Type it, and show the answer.
 
@@ -107,7 +109,7 @@ If AI Mode returns truncated code, add "give the complete code in one block" and
 Track B learners work in Claude Code, in a terminal or the RStudio terminal, at the same time. The demo is for Track A, so keep it brief and return to the room.
 
 - Set a helper to circulate. The helper checks that each Track B learner has approved actions one at a time, and has not turned on auto-approval.
-- Point Track B learners to the **Agent extension** callout at the end of each episode. Ask them to write the acceptance criteria before they start the agent.
+- Point Track B learners to the **Agent extension** callout at the end of episodes 07 and 08 (04 to 06 have none). Ask them to write the acceptance criteria before they start the agent.
 - Check that no learner runs a loop, a background job or a polling command such as `watch -n 1 squeue`. These break the REANNZ agent rules in episode 02.
 - When a Track B learner finishes early, send them to the **Check it** step of the episode, then to [extras/agent-track.md](../extras/agent-track.md) for the deeper material.
-- Show one Track B result on the screen at the close of episode 08, so Track A learners see what the agent extension produces.
+- Show one Track B result on the screen at the close of episode 07, so Track A learners see what the agent extension produces.

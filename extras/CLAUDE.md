@@ -14,10 +14,11 @@
     mass by species.
   - `p_bill`: bill length vs bill depth, coloured by species, with per-species
     `lm` lines.
-  - `p_mass`: body mass by species, boxplot plus jittered points, split by sex.
-  - `mass_model`: `lm(body_mass_g ~ species, data = penguins_clean)`.
+  - `p_mass` (only if the script started from `r/checkpoints/after-06.R` or
+    later): body mass by species, boxplot plus jittered points, split by sex.
+- `mass_model`: `lm(body_mass_g ~ species, data = penguins_clean)`. Not in
+  `analysis.R`; the report fits it (optional episode 08).
 - `penguins_report.qmd`: the Quarto report. Render with
   `quarto render penguins_report.qmd` (HTML output). It must keep its
   Limitations and AI-use statement sections.
 - `figures/`: saved plots.
-- `slurm/`: batch job scripts for REANNZ Mahuika. Do not run `sbatch` without asking.

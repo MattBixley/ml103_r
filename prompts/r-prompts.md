@@ -1,8 +1,9 @@
 # R Prompt Library
 
-Copy-paste prompts from the R episodes 04 to 08. Each pair shows the quick
-version a learner might type and a better version. Replace anything in
-`<angle brackets>` and `4.x` with your own details before you send it.
+Copy-paste prompts from the R episodes 04 to 07, plus the optional extra
+episode 08. Each pair shows the quick version a learner might type and a better
+version. Replace anything in `<angle brackets>` and `4.x` with your own details
+before you send it.
 
 > [!WARNING]
 > Paste code, error messages and `glimpse()` output only. Do not paste real
@@ -34,10 +35,9 @@ Using only the column names shown above, write R code that:
 2. counts the missing values in every column
 
 Use tidyverse functions and the native pipe |>. Do not use other packages.
-Give the complete code in one block, then explain each line in one sentence.
 ```
 
-## 05. Wrangle with dplyr and Debug
+## 05. Wrangle with dplyr
 
 Episode: [`r/05-wrangle.md`](../r/05-wrangle.md)
 
@@ -67,39 +67,6 @@ Use filter(), mutate(), group_by() and summarise(). Do not use drop_na(),
 na.omit() or na.rm = TRUE: penguins_clean should have no missing values left.
 After the code, give me base R lines (nrow, table, tapply) that I can use to
 check the results.
-```
-
-### Debug with an AI
-
-**Quick version**
-
-```text
-my R code doesn't work
-```
-
-**Better version**
-
-```text
-I am using R 4.x with dplyr (from the tidyverse) and palmerpenguins.
-This code:
-
-males <- penguins_clean |>
-  filter(sex = "male")
-
-gives this error:
-
-Error in filter(penguins_clean, sex = "male") : We detected a named input.
-ℹ This usually means that you've used `=` instead of `==`.
-ℹ Did you mean `sex == "male"`?
-
-Relevant lines from sessionInfo():
-R version 4.x.x ...
-other attached packages: dplyr_1.x.x ...
-
-penguins_clean has 333 rows and a factor column sex with levels female and
-male. I expected a data frame of the male penguins only.
-Explain the cause in one or two sentences and give me the corrected line.
-Do not change anything else.
 ```
 
 ## 06. Visualise with ggplot2
@@ -133,25 +100,6 @@ creating the figures folder if it does not exist.
 Give the complete code in one block.
 ```
 
-### Body Mass by Species and Sex
-
-**Quick version**
-
-```text
-make a boxplot of penguin weight
-```
-
-**Better version**
-
-```text
-Using penguins_clean (palmerpenguins columns) and ggplot2, create p_mass:
-body_mass_g by species as a boxplot (outlier.shape = NA) with the individual
-penguins as jittered points (width = 0.2, height = 0), one panel per sex
-(facet_wrap), boxes filled by species with scale_fill_viridis_d, y label
-"Body mass (g)", no x label, no legend, theme_minimal().
-Save it with ggsave("figures/body_mass.png", p_mass, width = 7, height = 5, dpi = 300).
-```
-
 ## 07. Statistics
 
 Episode: [`r/07-statistics.md`](../r/07-statistics.md)
@@ -178,49 +126,9 @@ I want to know how bill_depth_mm relates to bill_length_mm.
 Do not state a conclusion until I have run the code.
 ```
 
-### Body Mass by Species
+## 08. Assemble the Quarto Report (Optional Extra)
 
-**Quick version**
-
-```text
-what does this mean?
-<pasted summary(mass_model) output>
-```
-
-**Better version**
-
-```text
-I fitted lm(body_mass_g ~ species, data = penguins_clean) in R, where species
-is a factor with levels Adelie, Chinstrap and Gentoo. Here is summary() output:
-
-<paste summary(mass_model) output>
-
-Explain each part of the output (Call, Residuals, each Coefficients row and
-column, Residual standard error, R-squared, F-statistic) in plain language for
-a biologist. Say which species is the reference level and what the intercept
-means. List the assumptions of this model and what would make the conclusions
-wrong. Finish with one claim from your explanation that I can check myself in
-base R, and the code to check it.
-```
-
-### t-Test Check
-
-```text
-Write R code for a t-test of whether male and female penguins differ in body
-mass, and tell me when this test would be wrong.
-```
-
-### Review-Only Second Opinion
-
-Paste your code into a fresh chat (or a different AI assistant) first.
-
-```text
-Review this code only. Do not change it. List any errors, and the
-assumptions this analysis makes.
-```
-
-## 08. Assemble the Quarto Report
-
+Self-paced, outside the 90-minute session.
 Episode: [`r/08-report.md`](../r/08-report.md)
 
 ### Build the Report
@@ -235,9 +143,8 @@ write a report about the penguins data
 
 ```text
 I have an R script analysis.R (tidyverse, palmerpenguins, native pipe |>) that
-creates penguins_clean, species_summary, p_bill, p_mass and
-mass_model <- lm(body_mass_g ~ species, data = penguins_clean).
-Here is the script:
+creates penguins_clean, species_summary and p_bill, and fits the overall and
+per-species slopes of bill_depth_mm on bill_length_mm. Here is the script:
 
 <paste analysis.R>
 
@@ -248,8 +155,10 @@ Turn it into a Quarto document penguins_report.qmd that renders to HTML with
 - A setup chunk that loads the packages (message: false)
 - Sections: Introduction and data source; Data cleaning; Summary tables
   (by species, island and sex, using knitr::kable); Figures; Simple comparison
-  (overall vs per-species slopes, mass_model); Limitations; AI-use statement;
+  (overall vs per-species slopes); Limitations; AI-use statement;
   Session information (sessionInfo())
+- In Simple comparison, also fit a new model in the report:
+  mass_model <- lm(body_mass_g ~ species, data = penguins_clean)
 - Use Quarto #| chunk options with labels, figure captions and fig-width: 7,
   fig-height: 5
 - Create every object inside the document. No install.packages(), setwd() or

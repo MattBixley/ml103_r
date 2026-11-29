@@ -82,21 +82,19 @@ Read these before you use an AI agent on Mahuika, the NeSI high-performance comp
 - [R on Mahuika](https://docs.nesi.org.nz/Software/Available_Applications/R/). NeSI. The R versions and modules that are installed, and how to load them.
 - [Installing applications yourself](https://docs.nesi.org.nz/Software/Installing_Applications_Yourself/). NeSI. How to install R packages in your own space when a module does not have them.
 - [Filesystems and quotas](https://docs.nesi.org.nz/Storage/Filesystems_and_Quotas/). NeSI. Where to keep project data, and the limits on each filesystem.
-- [Environment and modules](https://docs.nesi.org.nz/Tutorials/Introduction_To_HPC/Environment_And_Modules/). NeSI. An introduction to `module load`, which the Slurm scripts use.
+- [Environment and modules](https://docs.nesi.org.nz/Tutorials/Introduction_To_HPC/Environment_And_Modules/). NeSI. An introduction to `module load`, which you need to load R on Mahuika.
 - [Mahuika and HPC3 differences](https://docs.nesi.org.nz/Getting_Started/FAQs/Mahuika_HPC3_Differences/). NeSI. What changes between the two systems. Check it if a script works on one and not the other.
 
-## Slurm and batch jobs
+## Batch jobs on Mahuika
 
-Slurm is the scheduler that runs batch jobs on Mahuika. Episode 9 covers writing Slurm scripts with AI help.
+The workshop does not cover batch jobs. Read these if you want to run your R analysis on Mahuika later. Check any job script an AI writes for you against them.
 
-- [Slurm documentation](https://slurm.schedmd.com/documentation.html). SchedMD. The official reference for `sbatch`, `squeue`, `scancel` and every option you can put in a script header.
 - [Batch Computing Guide](https://docs.nesi.org.nz/Batch_Computing/Batch_Computing_Guide/). NeSI. How batch jobs work on Mahuika, with worked examples.
-- [Slurm reference sheet](https://docs.nesi.org.nz/Getting_Started/Cheat_Sheets/Slurm-Reference_Sheet/). NeSI. A one-page list of common Slurm commands and options for Mahuika.
-- [Using GPUs](https://docs.nesi.org.nz/Batch_Computing/Using_GPUs/). NeSI. How to request a GPU in a Slurm script.
+- [Slurm reference sheet](https://docs.nesi.org.nz/Getting_Started/Cheat_Sheets/Slurm-Reference_Sheet/). NeSI. A one-page list of common commands and options for the Mahuika scheduler.
 
 ## Workshop materials
 
-- [Source repository](https://github.com/MattBixley/ml103_r). The R code, Slurm scripts, episodes and instructor notes for ML103. Open an issue there if you find an error.
+- [Source repository](https://github.com/MattBixley/ml103_r). The R code, episodes and instructor notes for ML103. Open an issue there if you find an error.
 - [Licence](LICENSE.md). The written content is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). The code is licensed under the MIT Licence. The `palmerpenguins` data is released under CC0 1.0 and is not covered by either licence.
 
 ### How to cite this workshop

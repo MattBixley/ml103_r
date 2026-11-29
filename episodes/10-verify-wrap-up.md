@@ -7,7 +7,7 @@
 - What do you do next?
 
 **Objectives**
-- Work through the verification checklist for your report.
+- Work through the verification checklist for your analysis.
 - Find the next resource for the skill you want to build.
 
 ## Verification checklist
@@ -19,13 +19,13 @@ Before you submit or share your analysis, tick each item. If you cannot tick an 
 - [ ] Every column name exists in the data. Check with `names(penguins)`.
 - [ ] You can explain what each line of code does, without reading the AI's explanation again.
 - [ ] You can explain each part of the statistical output, including the assumptions it makes.
-- [ ] Your report includes the AI-use statement from [episode 01](01-ai-and-ethics.md).
+- [ ] You have an AI-use statement from [episode 01](01-ai-and-ethics.md) to go with your analysis. If you build the report in the optional [episode 08](../r/08-report.md), include the statement in it.
 - [ ] You did not paste any sensitive data into an AI tool.
 - [ ] You allocated your rigour: most of your checking effort went on filters, joins and statistics, and less on plot styling (adapted from [Learning to Code with AI Chatbots](https://carpentries-incubator.github.io/coding-with-llms-novice/06-validation.html)).
 
 ## Where next
 
-For books, documentation and courses, see [Resources and References](../resources.md).
+To turn today's analysis into a reproducible Quarto report, work through the optional [episode 08](../r/08-report.md). For books, documentation and courses, see [Resources and References](../resources.md).
 
 To keep practising, ask your AI assistant for exercises rather than answers (adapted from [Learning to Code with AI Chatbots](https://carpentries-incubator.github.io/coding-with-llms-novice/04-learning-concepts.html)):
 

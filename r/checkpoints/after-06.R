@@ -59,7 +59,8 @@ p_bill <- ggplot(
   ) +
   theme_minimal()
 
-# Body mass by species, boxplot plus jittered points, one panel per sex
+# Body mass by species, boxplot plus jittered points, one panel per sex.
+# Not taught in episode 06; only the optional extra episode 08 uses it.
 p_mass <- ggplot(penguins_clean, aes(x = species, y = body_mass_g, fill = species)) +
   geom_boxplot(outlier.shape = NA, alpha = 0.5) +
   geom_jitter(width = 0.2, height = 0, alpha = 0.5, size = 1) +
@@ -76,10 +77,8 @@ dir.create("figures", showWarnings = FALSE)
 ggsave("figures/bill_length_depth.png", p_bill, width = 7, height = 5, dpi = 300)
 ggsave("figures/body_mass.png", p_mass, width = 7, height = 5, dpi = 300)
 
-# Check it: one point per penguin, and the saved files exist
+# Check it: one point per penguin, and the saved file exists
 nrow(layer_data(p_bill, 1))   # 333
-nrow(layer_data(p_mass, 2))   # jittered points: 333
-# Medians should match the thick line in each box
-tapply(penguins_clean$body_mass_g,
-       list(penguins_clean$species, penguins_clean$sex), median)
-file.exists("figures/bill_length_depth.png", "figures/body_mass.png")
+plot(bill_depth_mm ~ bill_length_mm, data = penguins_clean,
+     col = penguins_clean$species)  # quick base R version: three clusters
+file.exists("figures/bill_length_depth.png")
