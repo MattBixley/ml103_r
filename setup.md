@@ -1,6 +1,6 @@
 # Setup
 
-If you were at the 10.15 workshop on Wednesday, R and RStudio are already installed on your laptop. They should still work, but check: run these package checks, open your AI tool, and you are ready. The full install steps further down are a fallback for anyone whose laptop is not ready.
+If R and RStudio are already installed on your laptop, check they still work: run these package checks, open your AI tool, and you are ready. Otherwise, follow the full install steps further down.
 
 ## Quick check (start here)
 

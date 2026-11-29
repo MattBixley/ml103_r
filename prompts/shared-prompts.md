@@ -3,8 +3,8 @@
 Copy and paste these prompts into your AI assistant. The same prompts appear in [episode 01](../episodes/01-ai-and-ethics.md), [episode 02](../episodes/02-rules-of-the-road.md) and [episode 03](../episodes/03-prompt-anatomy.md), with notes on why they work.
 
 > [!WARNING]
-> Never paste whakapapa, genetic or health data into an AI tool, including yesterday's exemplar data, and never paste your supervisor's or internship project's data without permission. Describe the data, or use synthetic data, instead.
-<!-- REVIEW: check with Wednesday's presenters -->
+> Never paste whakapapa, genetic or health data into an AI tool, including a dataset you've been given to practise with, and never paste your supervisor's or internship project's data without permission. Describe the data, or use synthetic data, instead.
+<!-- REVIEW: Māori data content -->
 
 ## Test a made-up function (episode 01)
 

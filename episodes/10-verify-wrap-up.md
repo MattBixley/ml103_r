@@ -4,15 +4,15 @@
 
 **Questions**
 - How do you know that the AI's output is correct?
-- How does today's work fit with Wednesday's, and what do you do next?
+- How does this apply to all your R code, and what do you do next?
 
 **Objectives**
 - Work through the verification checklist for your analysis.
 - Find the next resource for the skill you want to build.
 
-## Two days in one line
+## The session in one line
 
-On Wednesday you wrote R yourself to calculate disease risk. Today you wrote R with an AI assistant. The same checks apply to both: code you wrote, code a classmate wrote and code an AI wrote all need to run cleanly, give row counts you can explain, and use data you are allowed to use.
+Today you wrote R with an AI assistant. The same checks apply whoever wrote the code: code you wrote, code a classmate wrote and code an AI wrote all need to run cleanly, give row counts you can explain, and use data you are allowed to use.
 
 ## Verification checklist
 
@@ -29,8 +29,8 @@ Before you submit or share your analysis, tick each item. If you cannot tick an 
 
 ## Where next
 
-<!-- REVIEW: check with Wednesday's presenters -->
-- **Go back to yesterday's code.** Run this checklist on your disease-risk script from Wednesday's 10.15 workshop. If you ask an AI for help with it, describe the data by its column names and types, or a made-up example, as in [episode 03](03-prompt-anatomy.md). Never paste the whakapapa or disease-risk rows.
+<!-- REVIEW: Māori data content -->
+- **Check your other R code.** Run this checklist on scripts you have written yourself, such as a disease-risk analysis. If you ask an AI for help with it, describe the data by its column names and types, or a made-up example, as in [episode 03](03-prompt-anatomy.md). Never paste the whakapapa or disease-risk rows.
 - **Bring it to your internship project.** Ask your supervisor what the project's rules on AI use are, and share your AI-use statement from [episode 01](01-ai-and-ethics.md) with them.
 - **Write it up.** To turn today's analysis into a reproducible Quarto report, work through the optional [episode 08](../r/08-report.md).
 - **Read more.** For books, documentation and courses, see [Resources and References](../resources.md).
@@ -53,5 +53,5 @@ On a sticky note, write one thing the AI got wrong today and how you caught it. 
 
 - Verify every analysis from a clean session, check the row counts and column names, and explain each line.
 - Include the AI-use statement, and confirm that no sensitive data went into an AI tool.
-- The checks you used today apply to all your R code, whether you wrote it yourself on Wednesday or an AI suggested it.
+- The checks you used today apply to all your R code, whether you wrote it yourself or an AI suggested it.
 - You are ready to explain, check and report AI-assisted R code, and to show your supervisor how you verified it.

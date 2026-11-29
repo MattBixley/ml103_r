@@ -91,8 +91,8 @@ AI output varies from run to run and between tools. Treat each entry as a patter
 
 ## Invented Claims About Population Groups
 
-<!-- REVIEW: check with Wednesday's presenters -->
+<!-- REVIEW: Māori data content -->
 
-**What happens.** An AI assistant may invent or overgeneralise a claim about Māori or another population group, for example that a group has a higher risk of a disease, or that a trait is "genetic" in that group. The claim often has no source, mixes up ethnicity with ancestry or whakapapa, or treats a whole group as one. It can also repeat bias from its training data. Interns who heard about disease-risk prediction on Wednesday may be tempted to ask an AI to explain or extend those results.
+**What happens.** An AI assistant may invent or overgeneralise a claim about Māori or another population group, for example that a group has a higher risk of a disease, or that a trait is "genetic" in that group. The claim often has no source, mixes up ethnicity with ancestry or whakapapa, or treats a whole group as one. It can also repeat bias from its training data. Interns who have worked with disease-risk results may be tempted to ask an AI to explain or extend them.
 
 **Teaching moment.** Treat any AI statement about a population group as unverified until a cited, peer-reviewed source supports it, and check the source exists and says what the AI claims. Ask the AI where the claim comes from, and whether it applies to individuals or only to group averages. In episode 02, raise it with Card 4 (an AI-generated "fact" about a population group), one of the three core cards. In episode 07, link it to confounding: a difference between groups can come from population structure, relatedness or other confounders, not from group membership itself. Do not paste whakapapa, genetic or health data into the AI to test a claim. Refer interns back to their supervisor and the data's kaitiaki instead.

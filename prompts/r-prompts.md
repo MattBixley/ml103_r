@@ -8,11 +8,11 @@ before you send it.
 > [!WARNING]
 > Paste code, error messages and `glimpse()` output from the penguins data only.
 > Never paste whakapapa, genetic or health data into a web AI, including
-> yesterday's exemplar data, and never paste your supervisor's or internship
+> a dataset you've been given to practise with, and never paste your supervisor's or internship
 > project's data without permission. Describe the data in words, or use
 > synthetic data, instead. Read an error message before you paste it: it can
 > contain real values.
-<!-- REVIEW: check with Wednesday's presenters -->
+<!-- REVIEW: Māori data content -->
 
 ## 04. Load and Explore
 

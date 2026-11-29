@@ -25,16 +25,16 @@ You are responsible for what you paste, even when the AI asked for it.
 |---|---|---|
 | Green: fine | Open data with no people in it, such as `palmerpenguins`. Code that contains no data. Column names and types from `glimpse()` on an empty data frame. Error messages that show no data values. | Paste it. |
 | Amber: ask first | Your supervisor's or team's data, even if it looks harmless. Unpublished results. Code that hard-codes file paths, names or IDs. Anything covered by an agreement you have not read. | Ask your supervisor, and the data's kaitiaki where there is one, before it goes anywhere. Assume the answer is no until you hear yes. |
-| Red: never | Identifiable health information. Genetic, genomic or whakapapa data, including the exemplar data from yesterday's disease-risk workshop. Data you hold under a data-sharing, ethics or consent agreement. Passwords, API keys and tokens. | Keep it out of every AI tool. Use synthetic data or describe the structure instead. |
+| Red: never | Identifiable health information. Genetic, genomic or whakapapa data, including datasets you have been given to practise with. Data you hold under a data-sharing, ethics or consent agreement. Passwords, API keys and tokens. | Keep it out of every AI tool. Use synthetic data or describe the structure instead. |
 
 This course uses penguins precisely because they are open data with no people in them.
 
 ## Māori data sovereignty
 
-<!-- REVIEW: check with Wednesday's presenters -->
-Whakapapa and genetic data are taonga. They connect people to their tūpuna and to living whānau who never agreed to take part, so they belong to collectives, not only to the person who gave a sample. Whakapapa and genetic data never go into a web AI tool, even the exemplar data from Wednesday's 10.15 disease-risk workshop, unless the data's kaitiaki explicitly agree.
+<!-- REVIEW: Māori data content -->
+Whakapapa and genetic data are taonga. They connect people to their tūpuna and to living whānau who never agreed to take part, so they belong to collectives, not only to the person who gave a sample. Whakapapa and genetic data never go into a web AI tool, even a dataset you have been given to practise with, unless the data's kaitiaki explicitly agree.
 
-<!-- REVIEW: check with Wednesday's presenters -->
+<!-- REVIEW: Māori data content -->
 Two frameworks set out how to care for this data:
 
 - **Te Mana Raraunga**, the Māori Data Sovereignty Network, sets out [Principles of Māori Data Sovereignty](https://www.temanararaunga.maori.nz/) (2018). Māori data is subject to Māori governance, and Māori have rights over how it is collected, used and shared.
@@ -42,7 +42,7 @@ Two frameworks set out how to care for this data:
 
 For genomic research with Māori, *Te Nohonga Kaitiaki: Guidelines for genomic research with Māori* (Hudson et al., 2016) is the place to start.
 
-Think back to yesterday's lecture on Māori data science. What did it say was in scope and out of scope? How would pasting a dataset into a chatbot fit with Authority to control?
+How would pasting a dataset into a chatbot fit with Authority to control?
 
 ## Health and personal information
 
@@ -73,14 +73,14 @@ Decide each scenario before you open its answer.
 > [!NOTE]
 > **Instructor note:** if you are short of time, use cards 1, 3 and 4 as the core set. Cards 2, 5 and 6 can be read after the session.
 
-### Card 1: the exemplar whakapapa data
+### Card 1: the practice whakapapa data
 
-Your disease-risk code from Wednesday's 10.15 workshop gives an error. You paste the script and the exemplar whakapapa data into Google AI Mode and ask it to fix the code.
+Your disease-risk code gives an error. You paste the script and a whakapapa or genetic dataset you've been given to practise with into Google AI Mode and ask it to fix the code.
 
 <details>
 <summary>Answer</summary>
 
-**Not safe.** Whakapapa data is taonga, even when it is exemplar data for teaching. It needs the explicit agreement of its kaitiaki before it goes anywhere. Paste the code and the error message only, or the `glimpse()` output from an empty copy. Ask the workshop presenters whether the exemplar data may be shared at all.
+**Not safe.** Whakapapa data is taonga, even when it is practice data for teaching. It needs the explicit agreement of its kaitiaki before it goes anywhere. Paste the code and the error message only, or the `glimpse()` output from an empty copy. Ask whoever gave you the data whether it may be shared at all.
 
 </details>
 
