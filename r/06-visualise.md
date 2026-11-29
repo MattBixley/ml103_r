@@ -1,6 +1,6 @@
 # 06. Visualise with ggplot2
 
-**Time:** 10 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 10 min · **Track A** (web AI) · **Track B** (agents, optional)
 
 **Questions**
 - What does a plot prompt need so the first answer is close to publishable?

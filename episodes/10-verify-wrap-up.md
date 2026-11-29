@@ -1,14 +1,18 @@
 # 10. Verify and Wrap-Up
 
-**Time:** 5 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 5 min · **Track A** (web AI) and **Track B** (agents, optional)
 
 **Questions**
 - How do you know that the AI's output is correct?
-- What do you do next?
+- How does today's work fit together, and what do you do next?
 
 **Objectives**
 - Work through the verification checklist for your analysis.
 - Find the next resource for the skill you want to build.
+
+## Your day in one line
+
+This morning you wrote R yourself to calculate disease risk. This session you wrote R with an AI assistant. The same checks apply to both: code you wrote, code a classmate wrote and code an AI wrote all need to run cleanly, give row counts you can explain, and use data you are allowed to use.
 
 ## Verification checklist
 
@@ -25,7 +29,11 @@ Before you submit or share your analysis, tick each item. If you cannot tick an 
 
 ## Where next
 
-To turn today's analysis into a reproducible Quarto report, work through the optional [episode 08](../r/08-report.md). For books, documentation and courses, see [Resources and References](../resources.md).
+<!-- REVIEW: check with the morning presenters -->
+- **Go back to this morning's code.** Run this checklist on your disease-risk script from the 10.15 workshop. If you ask an AI for help with it, describe the data by its column names and types, or a made-up example, as in [episode 03](03-prompt-anatomy.md). Never paste the whakapapa or disease-risk rows.
+- **Bring it to your internship project.** Ask your supervisor what the project's rules on AI use are, and share your AI-use statement from [episode 01](01-ai-and-ethics.md) with them.
+- **Write it up.** To turn today's analysis into a reproducible Quarto report, work through the optional [episode 08](../r/08-report.md).
+- **Read more.** For books, documentation and courses, see [Resources and References](../resources.md).
 
 To keep practising, ask your AI assistant for exercises rather than answers (adapted from [Learning to Code with AI Chatbots](https://carpentries-incubator.github.io/coding-with-llms-novice/04-learning-concepts.html)):
 
@@ -38,11 +46,12 @@ Give me three short exercises on dplyr using the penguins data. Give hints only,
 On a sticky note, write one thing the AI got wrong today and how you caught it. Give it to your instructor, along with what worked and what did not. If you are working through these notes on your own, open an issue at https://github.com/MattBixley/ml103_r/issues with the same note, plus which step took the longest. That feedback improves the next version (adapted from [GenAI in Workshops: Instructor Training Bonus Module](https://carpentries.github.io/instructor-training-genai/feedback.html)).
 
 > [!TIP]
-> **Agent extension (Track B)**
+> **Agent extension (Track B, optional)**
 > Ask the agent to run the verification checklist on your project. For each item, the agent reports pass or fail, with the command it ran and the output it saw. Read the evidence before you accept a pass.
 
 ## Key points
 
 - Verify every analysis from a clean session, check the row counts and column names, and explain each line.
 - Include the AI-use statement, and confirm that no sensitive data went into an AI tool.
-- You are ready to explain, check and report AI-assisted R code, and to show a reader how you verified it.
+- The checks you used today apply to all your R code, whether you wrote it this morning or an AI suggested it this afternoon.
+- You are ready to explain, check and report AI-assisted R code, and to show your supervisor how you verified it.

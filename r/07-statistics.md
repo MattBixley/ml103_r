@@ -1,6 +1,6 @@
 # 07. Statistics: Code You Can Run but Do Not Understand
 
-**Time:** 5 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 10 min · **Track A** (web AI) · **Track B** (agents, optional)
 
 **Questions**
 - Why is a confident AI answer to a statistics question dangerous?
@@ -8,6 +8,8 @@
 **Objectives**
 - Show Simpson's paradox in the penguins data with `lm()`, and check the AI's
   answer yourself.
+- Ask an AI to suggest confounders for a disease-risk analysis without sharing
+  any data, and judge its answer.
 
 An AI assistant makes statistical output easy to produce, not to interpret.
 The rule: **if you cannot explain it, it does not go in the report.**
@@ -99,17 +101,45 @@ each species' line slopes up, while the three clusters as a whole run downhill.
 Catch-up file: [`checkpoints/after-07.R`](checkpoints/after-07.R).
 
 > [!TIP]
-> **Agent extension (Track B)**
+> **Agent extension (Track B, optional)**
 > ```text
 > Add a "07 Statistics" section to analysis.R with the overall and per-species
 > slopes of bill_depth_mm on bill_length_mm. Run the script. Acceptance: the
 > overall slope is negative and all three species slopes are positive.
 > ```
 
+## The Same Trap in Disease-Risk Data
+
+<!-- REVIEW: check with the morning presenters -->
+The penguins showed a pooled estimate that disagrees with every within-group
+estimate. Disease-risk analyses can fall into the same statistical trap. In
+genetic disease-risk work, population structure and relatedness (for example,
+people who share whakapapa) can confound an association: the pooled estimate
+may reflect who is related to whom, not the effect you are trying to measure.
+Penguin species are not a stand-in for people or groups of people. The point
+is that the statistics fail in the same way.
+
+Think back to the disease-risk example from the 10.15 workshop.
+
+1. On your own, list the variables or study features that could confound the
+   association you estimated.
+2. Write a prompt that asks your AI assistant to suggest confounders. Describe
+   the outcome, the exposure and the study design in words. Do not paste any
+   data, names, records or output from the exemplar data set.
+3. Judge the answer against your list:
+   - Did it mention population structure and relatedness, and say how to
+     check for them?
+   - Which suggestions fit your analysis, and which are generic filler?
+   - What did it miss that you listed?
+   - Did it ask for, or assume, data you should not share?
+
 ## Key points
 
 - Pooling groups can reverse a relationship (Simpson's paradox). Ask the AI
   about grouping and confounders, then fit both ways.
+- Population structure and relatedness can confound a disease-risk
+  association in the same way. Describe the analysis to the AI, never the data,
+  and judge its list of confounders against your own.
 - If you cannot explain a result, it does not go in the report.
 
 Next: [10. Verify and wrap up](../episodes/10-verify-wrap-up.md). If you have

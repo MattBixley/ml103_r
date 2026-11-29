@@ -1,6 +1,6 @@
 # 05. Wrangle with dplyr
 
-**Time:** 10 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 10 min · **Track A** (web AI) · **Track B** (agents, optional)
 
 **Questions**
 - How do dplyr verbs relate to the base R subsetting I already know?
@@ -35,7 +35,12 @@ clean the penguins data and summarise it
 
 The AI chooses an NA policy for you, often `drop_na()`, `na.omit()` or
 `na.rm = TRUE` everywhere, and rarely says which rows it removed. On penguins
-this happens to give the right 333 rows; on your own data it may not.
+this happens to give the right 333 rows; on data from your internship project
+it may not.
+
+<!-- REVIEW: check with the morning presenters -->
+The NA policy is your decision, not the AI's. When the rows are people or
+whānau, who you drop changes whose story the data tells.
 
 ### Prompt 2: a better version
 

@@ -16,6 +16,8 @@ Example rules file from ML103: AI-Assisted Coding with R. Copy it into your
 - Do not use base R's `datasets::penguins`. It has different column names
   (`bill_len`, `body_mass`).
 - If you find any other data file in the project, stop and tell me. Do not open it.
+- Never read, copy or upload whakapapa, genetic or health data. Work from column
+  descriptions or synthetic data.
 
 ## Code Style
 
@@ -46,10 +48,3 @@ Example rules file from ML103: AI-Assisted Coding with R. Copy it into your
 - Never read, write or ask for passwords, API keys, tokens or SSH keys.
 - Never put secrets in code, files or commit messages.
 
-## REANNZ Systems
-
-On REANNZ systems (Mahuika), the REANNZ rules at
-`/opt/nesi/share/mahuika-agents/dist/AGENTS.md` take precedence over this file.
-Where the two disagree, follow the REANNZ rules. In particular: stay supervised,
-ask which project to charge, ask before every `sbatch`, and do not poll the queue
-in a loop.

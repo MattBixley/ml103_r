@@ -6,8 +6,13 @@ version. Replace anything in `<angle brackets>` and `4.x` with your own details
 before you send it.
 
 > [!WARNING]
-> Paste code, error messages and `glimpse()` output only. Do not paste real
-> research data into a web AI.
+> Paste code, error messages and `glimpse()` output from the penguins data only.
+> Never paste whakapapa, genetic or health data into a web AI, including this
+> morning's exemplar data, and never paste your supervisor's or internship
+> project's data without permission. Describe the data in words, or use
+> synthetic data, instead. Read an error message before you paste it: it can
+> contain real values.
+<!-- REVIEW: check with the morning presenters -->
 
 ## 04. Load and Explore
 
@@ -124,6 +129,26 @@ I want to know how bill_depth_mm relates to bill_length_mm.
 2. Tell me whether the two answers could disagree, and why.
 3. List the variables in this dataset that could confound the relationship.
 Do not state a conclusion until I have run the code.
+```
+
+### Confounders Without Sharing Data
+
+Describe the analysis in words. Do not paste any rows, names, records or output
+from the data.
+
+```text
+I am planning an analysis in R. I cannot share the data, so this is a
+description only. The dataset has disease status for each person, their
+family relationships, and a few covariates such as age and sex.
+
+I want to estimate whether <the exposure you are studying> is associated with
+disease status.
+1. List the variables or study features that could confound this association.
+2. For each one, say why it could confound the result and how I could check
+   for it in R.
+3. Say whether related people can be treated as independent observations.
+Do not ask me for any data. Do not make claims about particular population
+groups.
 ```
 
 ## 08. Assemble the Quarto Report (Optional Extra)

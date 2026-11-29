@@ -1,6 +1,6 @@
 # 03. Anatomy of a Good Prompt
 
-**Time:** 10 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 10 min · **Track A** (web AI) and **Track B** (agents, optional)
 
 **Questions**
 - What must a prompt say before an AI can write useful R code?
@@ -20,7 +20,7 @@ Each prompt in this workshop has a weak version and a better version. Write your
 
 ## Describe your data without pasting it
 
-Paste the output of `glimpse()`, not the data. `glimpse()` shows the column names, their types and a few values. Those sample values are real data, so check them before you paste. For real research data, paste only the column names and types (see Card 7 in episode 02). Run this in RStudio:
+Paste the output of `glimpse()`, not the data. `glimpse()` shows the column names, their types and a few values. Those sample values are real data, so check them before you paste. For any real data, paste only the column names and types (see [episode 02](02-rules-of-the-road.md)). Run this in RStudio:
 
 ```r
 library(tidyverse)
@@ -31,6 +31,10 @@ glimpse(penguins)
 The output starts with `Rows: 344` and `Columns: 8`. Each row after that shows one column, its type in angle brackets (such as `<fct>` for a factor or `<dbl>` for a decimal number), and the first few values.
 
 Do not paste the whole data set. The AI does not need every row, and the rest of the data may be sensitive in a real project. See [episode 01](01-ai-and-ethics.md) for what must stay out of a web AI tool.
+
+<!-- REVIEW: check with the morning presenters -->
+> [!WARNING]
+> The same technique is how you would get help with this morning's disease-risk code without sharing the data. Give the AI the column names and types, or a small made-up (synthetic) example with the same shape. Never paste the rows themselves, and check that any `glimpse()` values you share are not real records.
 
 ## Prompt 1: the quick version
 
@@ -181,7 +185,7 @@ ggsave("figures/bill_vs_flipper.png", p, width = 7, height = 5, dpi = 300)
 > The reference solution shows one good answer. Your AI assistant may give a different, equally valid version. Check it against the same test.
 
 > [!TIP]
-> **Agent extension (Track B)**
+> **Agent extension (Track B, optional)**
 > Give the agent these acceptance criteria: the script runs in a fresh R session with no errors; `figures/bill_vs_flipper.png` exists; the message reports the same number of dropped rows as the NA count above. Ask the agent to report any warnings. You approve each command before it runs.
 
 ## Iterate

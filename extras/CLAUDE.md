@@ -2,6 +2,11 @@
 
 @AGENTS.md
 
+## Data Rule
+
+- Never read, copy or upload whakapapa, genetic or health data. Work from column
+  descriptions or synthetic data.
+
 ## Project Facts
 
 - RStudio Project: `ml103-penguins.Rproj`. Work from this folder.

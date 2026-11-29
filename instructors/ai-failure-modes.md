@@ -19,6 +19,7 @@ AI output varies from run to run and between tools. Treat each entry as a patter
 | [Truncated code in AI Mode](#truncated-code-in-ai-mode) | The answer ends mid-function, or shows `# ... rest of code` | Episodes 04 to 08 |
 | [Confidently wrong explanations](#confidently-wrong-explanations) | Plausible prose that contradicts the output | Episodes 07, 08 |
 | [Outdated Quarto and R Markdown YAML](#outdated-quarto-and-r-markdown-yaml) | YAML that renders in an old format or fails to render | Episode 08 |
+| [Invented claims about population groups](#invented-claims-about-population-groups) | A confident statement about disease risk or traits in Māori or another group, with no source | Episodes 02, 07 |
 
 ## Two Penguins Datasets
 
@@ -87,3 +88,11 @@ AI output varies from run to run and between tools. Treat each entry as a patter
 **What happens.** Older R Markdown templates use `output: html_document` in the YAML header. A Quarto document uses a `format:` key, and its YAML options differ from R Markdown. An AI assistant may mix the two, which produces a report that fails to render or renders without the options learners expect.
 
 **Teaching moment.** In episode 08, ask learners to check the YAML header against the Quarto documentation before they render. Point out that `quarto render penguins_report.qmd` reads the header, so one wrong key can change the whole report.
+
+## Invented Claims About Population Groups
+
+<!-- REVIEW: check with the morning presenters -->
+
+**What happens.** An AI assistant may invent or overgeneralise a claim about Māori or another population group, for example that a group has a higher risk of a disease, or that a trait is "genetic" in that group. The claim often has no source, mixes up ethnicity with ancestry or whakapapa, or treats a whole group as one. It can also repeat bias from its training data. Interns who heard about disease-risk prediction this morning may be tempted to ask an AI to explain or extend those results.
+
+**Teaching moment.** Treat any AI statement about a population group as unverified until a cited, peer-reviewed source supports it, and check the source exists and says what the AI claims. Ask the AI where the claim comes from, and whether it applies to individuals or only to group averages. In episode 02, raise it with Card 4 (an AI-generated "fact" about a population group), one of the three core cards. In episode 07, link it to confounding: a difference between groups can come from population structure, relatedness or other confounders, not from group membership itself. Do not paste whakapapa, genetic or health data into the AI to test a claim. Refer interns back to their supervisor and the data's kaitiaki instead.

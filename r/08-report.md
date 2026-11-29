@@ -1,6 +1,6 @@
 # 08. Assemble the Quarto Report
 
-**Time:** about 20 min, self-paced · **Track A** (web AI) and **Track B** (agents)
+**Time:** about 20 min, self-paced · **Track A** (web AI) · **Track B** (agents, optional)
 
 > [!NOTE]
 > **Optional extra.** This episode is not part of the timed 90-minute workshop.
@@ -200,6 +200,10 @@ ask the same four things your report should answer:
 - [ ] Which rows you removed, and why
 - [ ] Known biases or gaps
 
+<!-- REVIEW: check with the morning presenters -->
+For data about people, "who does it cover and leave out" links back to the
+scope discussion in this morning's lecture on Māori data science.
+
 **AI-use statement.** Use the statement you drafted in episode 01:
 
 ```text
@@ -319,7 +323,7 @@ sessionInfo()
 </details>
 
 > [!TIP]
-> **Agent extension (Track B)**
+> **Agent extension (Track B, optional)**
 > ```text
 > Create penguins_report.qmd from analysis.R with the YAML header and section
 > list in this episode. Render it with `quarto render penguins_report.qmd`, read

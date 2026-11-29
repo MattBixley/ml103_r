@@ -5,7 +5,7 @@ This repository uses two licences. Each applies to a different kind of file.
 | Content | Files | Licence |
 |---|---|---|
 | Instructional prose | Notes, episodes, instructor material and other Markdown | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode) |
-| Code | R, Slurm and Quarto files | MIT Licence (full text below) |
+| Code | R and Quarto files | MIT Licence (full text below) |
 
 You can share and adapt the prose, including for commercial use, as long as you give credit to Matt Bixley and ML103 and indicate any changes. Read the [full CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) for the exact terms.
 

@@ -1,6 +1,6 @@
 # Resources and References
 
-This page collects the books, guides, datasets, policies and documentation that the ML103 workshop draws on. Use it after the workshop to keep learning R, to check a policy before you use an AI tool on NeSI systems, or to cite the workshop and its data.
+This page collects the books, guides, datasets, policies and documentation that the ML103 workshop draws on. Use it after the session to keep learning R, to check the data rules before you put anything into an AI tool, or to cite the workshop and its data.
 
 Each entry gives the title, the authors or publisher and the year where known, and a line on why it helps with this workshop.
 
@@ -14,7 +14,7 @@ Each entry gives the title, the authors or publisher and the year where known, a
   - [Data visualisation](https://r4ds.hadley.nz/data-visualize.html): the grammar of graphics behind the `ggplot2` plots.
   - [Quarto](https://r4ds.hadley.nz/quarto.html): writing reproducible reports, as in the penguins report.
   - [Workflow: getting help](https://r4ds.hadley.nz/workflow-help.html): how to ask for help and write a good reprex when an AI answer does not run.
-- [Introduction to R](https://genomicsaotearoa.github.io/Introduction-to-R/). Genomics Aotearoa. A free introductory course on base R, which the workshop assumes you already know.
+- [Introduction to R](https://genomicsaotearoa.github.io/Introduction-to-R/). Genomics Aotearoa. A free introductory course on base R. Work through it to build on the R you used today.
 - [tidyverse style guide](https://style.tidyverse.org/). The naming, spacing and pipe conventions used in the workshop code.
 - [ggplot2 documentation](https://ggplot2.tidyverse.org/). Reference for every plotting function and argument, with examples you can run.
 - [dplyr documentation](https://dplyr.tidyverse.org/). Reference for the data verbs such as `filter()`, `mutate()` and `summarise()`.
@@ -51,46 +51,34 @@ Three Carpentries lessons shaped parts of this workshop. All are CC BY 4.0.
 
 ### AI tools used in the workshop
 
-- [Claude Code documentation](https://docs.claude.com/en/docs/claude-code/overview). Anthropic. Setup, commands and permissions for Claude Code, the terminal agent used in Track B.
+- [Claude Code documentation](https://docs.claude.com/en/docs/claude-code/overview). Anthropic. Setup, commands and permissions for Claude Code, the terminal agent used in the optional Track B.
 - [Google Search](https://www.google.com/). The Track A tool. Open a private window, select **AI Mode**, and paste your prompt.
 - [Duck.ai](https://duck.ai). A backup chat tool for Track A if AI Mode is not available in your region.
 
-## Ethics, data sovereignty and research integrity
+## Data rules, data sovereignty and research integrity
 
-- [Guidelines for the best practice use of GenAI in research](https://www.royalsociety.org.nz/assets/Guidelines-for-the-best-practice-use-of-GenAI-in-research_Royal-Society-Te-Aparangi_June-2025_English-.pdf). Royal Society Te Apārangi, 2025. New Zealand guidance on the best practice use of generative AI in research. Read it before you put research data into any AI tool.
-- [Te Mana Raraunga](https://www.temanararaunga.maori.nz/). The Māori Data Sovereignty Network, Aotearoa New Zealand. Principles for the governance of Māori data. Read it before you analyse data about whānau, hapū, iwi or Māori communities.
-- Carroll SR et al. (2020). The CARE Principles for Indigenous Data Governance. *Data Science Journal* 19: 43. [doi:10.5334/dsj-2020-043](https://doi.org/10.5334/dsj-2020-043). Collective benefit, authority to control, responsibility and ethics. Read it alongside Te Mana Raraunga when you work with Indigenous data.
+These are the sources behind [episode 02](episodes/02-rules-of-the-road.md). Read them before you put any data that is not open, like the penguins, into an AI tool.
 
-## REANNZ and NeSI policies
+Readings from this morning's sessions: <!-- add links from the presenters -->
 
-Read these before you use an AI agent on Mahuika, the NeSI high-performance computing system.
+### Māori data sovereignty
 
-- [Acceptable Use Policy](https://docs.nesi.org.nz/Policy/Acceptable_Use_Policy/). NeSI. The rules for using Mahuika and its data. Applies to every account, with or without AI tools.
-- [Access Policy](https://docs.nesi.org.nz/Policy/Access_Policy/). NeSI. Who may hold an account and how access is granted and ended.
-- [New Rules for AI Agents](https://docs.nesi.org.nz/Announcements/AI_Agent_Rules/). NeSI. The rules that AI agents must follow on Mahuika, and how to install them.
-- [AI Agent Guidelines](https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/). NeSI. Practical guidance for using AI agents on Mahuika.
+<!-- REVIEW: check with the morning presenters -->
+Whakapapa and genetic data are taonga. They never go into a web AI tool, including the exemplar data from this morning's disease-risk workshop, unless the data's kaitiaki explicitly agree. These sources explain why, and how Māori and Indigenous data should be governed.
 
-## Using AI agents on Mahuika
+- [Te Mana Raraunga](https://www.temanararaunga.maori.nz/). Te Mana Raraunga – Māori Data Sovereignty Network. *Principles of Māori Data Sovereignty*, 2018. Principles for the governance of Māori data. Read them before you work with data about whānau, hapū, iwi or Māori communities.
+- [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care). Global Indigenous Data Alliance, 2019. Collective benefit, authority to control, responsibility and ethics. Read them alongside Te Mana Raraunga when you work with Indigenous data.
+- Carroll SR et al. (2020). The CARE Principles for Indigenous Data Governance. *Data Science Journal* 19: 43. [doi:10.5334/dsj-2020-043](https://doi.org/10.5334/dsj-2020-043). The journal article that sets out the CARE Principles in full.
+- Hudson M et al. (2016). *Te Nohonga Kaitiaki: Guidelines for genomic research with Māori*. Guidance on consent, kaitiakitanga and benefit sharing when research uses Māori genetic data. Read it before you work with genomic or whakapapa data.
 
-- [Claude Code on Mahuika](https://docs.nesi.org.nz/Software/AI_Agents/Claude_Code_on_Mahuika/). NeSI. How to run Claude Code on Mahuika, which Track B uses.
-- [mahuika-agents repository](https://github.com/nesi/mahuika-agents). NeSI. The source for the REANNZ agent rules, and the `install.sh` script that adds them to your project.
-- [NeSI documentation index (llms.txt)](https://docs.nesi.org.nz/llms.txt). NeSI. A plain-text index of the support documentation, written for AI agents to read. Give its URL to your AI tool when you ask about Mahuika.
+### Privacy and health information
 
-## Mahuika software and HPC documentation
+- [Privacy Act 2020](https://www.privacy.org.nz/). Office of the Privacy Commissioner. The New Zealand law on collecting, using, storing and sharing personal information. Pasting someone's details into an AI tool can count as disclosing them.
+- [Health Information Privacy Code 2020](https://www.privacy.org.nz/). Office of the Privacy Commissioner. The rules for health information, which apply in place of the general privacy principles. Check it before you use a supervisor's health dataset with any tool.
 
-- [NeSI documentation home](https://docs.nesi.org.nz/). NeSI. The starting point for all Mahuika support documentation.
-- [R on Mahuika](https://docs.nesi.org.nz/Software/Available_Applications/R/). NeSI. The R versions and modules that are installed, and how to load them.
-- [Installing applications yourself](https://docs.nesi.org.nz/Software/Installing_Applications_Yourself/). NeSI. How to install R packages in your own space when a module does not have them.
-- [Filesystems and quotas](https://docs.nesi.org.nz/Storage/Filesystems_and_Quotas/). NeSI. Where to keep project data, and the limits on each filesystem.
-- [Environment and modules](https://docs.nesi.org.nz/Tutorials/Introduction_To_HPC/Environment_And_Modules/). NeSI. An introduction to `module load`, which you need to load R on Mahuika.
-- [Mahuika and HPC3 differences](https://docs.nesi.org.nz/Getting_Started/FAQs/Mahuika_HPC3_Differences/). NeSI. What changes between the two systems. Check it if a script works on one and not the other.
+### Research integrity
 
-## Batch jobs on Mahuika
-
-The workshop does not cover batch jobs. Read these if you want to run your R analysis on Mahuika later. Check any job script an AI writes for you against them.
-
-- [Batch Computing Guide](https://docs.nesi.org.nz/Batch_Computing/Batch_Computing_Guide/). NeSI. How batch jobs work on Mahuika, with worked examples.
-- [Slurm reference sheet](https://docs.nesi.org.nz/Getting_Started/Cheat_Sheets/Slurm-Reference_Sheet/). NeSI. A one-page list of common commands and options for the Mahuika scheduler.
+- [Guidelines for the best practice use of GenAI in research](https://www.royalsociety.org.nz/assets/Guidelines-for-the-best-practice-use-of-GenAI-in-research_Royal-Society-Te-Aparangi_June-2025_English-.pdf). Royal Society Te Apārangi, 2025. New Zealand guidance on the best practice use of generative AI in research. Read it before you use an AI tool on your internship project.
 
 ## Workshop materials
 
