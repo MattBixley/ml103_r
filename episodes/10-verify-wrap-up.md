@@ -14,9 +14,9 @@
 
 Before you submit or share your analysis, tick each item. If you cannot tick an item, go back and fix it.
 
-- [ ] The code runs from a clean session. Use **Session** > **Restart R**, then run the script from the top. Python: restart the kernel and run all cells, or run `python analysis.py` in a fresh terminal with `.venv` active.
+- [ ] The code runs from a clean session. Use **Session** > **Restart R**, then run the script from the top.
 - [ ] The row counts are what you expect. The raw data has 344 penguins, and every count after a filter or join matches what you can explain.
-- [ ] Every column name exists in the data. Check with `names(penguins)` (Python: `penguins.columns`).
+- [ ] Every column name exists in the data. Check with `names(penguins)`.
 - [ ] You can explain what each line of code does, without reading the AI's explanation again.
 - [ ] You can explain each part of the statistical output, including the assumptions it makes.
 - [ ] Your report includes the AI-use statement from [episode 01](01-ai-and-ethics.md).
@@ -33,11 +33,9 @@ To keep practising, ask your AI assistant for exercises rather than answers (ada
 Give me three short exercises on dplyr using the penguins data. Give hints only, no answers unless I say I give up.
 ```
 
-Python: replace "dplyr" with "pandas".
-
 ## Give feedback
 
-On a sticky note, write one thing the AI got wrong today and how you caught it. Give it to your instructor, along with what worked and what did not. If you are working through these notes on your own, open an issue at https://github.com/MattBixley/ml103_dev/issues with the same note, plus which step took the longest. That feedback improves the next version (adapted from [GenAI in Workshops: Instructor Training Bonus Module](https://carpentries.github.io/instructor-training-genai/feedback.html)).
+On a sticky note, write one thing the AI got wrong today and how you caught it. Give it to your instructor, along with what worked and what did not. If you are working through these notes on your own, open an issue at https://github.com/MattBixley/ml103_r/issues with the same note, plus which step took the longest. That feedback improves the next version (adapted from [GenAI in Workshops: Instructor Training Bonus Module](https://carpentries.github.io/instructor-training-genai/feedback.html)).
 
 > [!TIP]
 > **Agent extension (Track B)**
@@ -47,4 +45,4 @@ On a sticky note, write one thing the AI got wrong today and how you caught it. 
 
 - Verify every analysis from a clean session, check the row counts and column names, and explain each line.
 - Include the AI-use statement, and confirm that no sensitive data went into an AI tool.
-- You are ready to explain, check and report AI-assisted R or Python code, and to show a reader how you verified it.
+- You are ready to explain, check and report AI-assisted R code, and to show a reader how you verified it.

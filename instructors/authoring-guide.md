@@ -129,11 +129,6 @@ not apply (01, 02, 10), but keep the header block and Key points.
 - Checkpoints: `r/checkpoints/after-04.R` … `after-07.R`, `after-08.qmd`. Each file
   runs on its own from a fresh session.
 
-## Python equivalents (later port)
-
-`python/` mirrors `r/` with pandas, seaborn and statsmodels: `analysis.py`,
-`penguins_report.qmd` (Jupyter engine), and the same object names in snake_case.
-
 ## Files are owned by one writer
 
 Do not edit files outside your assigned list. If you need something from another
@@ -144,7 +139,7 @@ area, write it in your final report.
 Every better prompt that generates code is followed by a collapsed
 "Example AI output (instructor testing)" block. These hold real results from an
 instructor's own run of the prompt. To update one, find the
-`<!-- example-output -->` marker (`grep -rn "example-output" r python episodes`),
+`<!-- example-output -->` marker (`grep -rn "example-output" r episodes`),
 paste the tool, date, code and console output, and add notes. Keep the
 "Reference solution" separate: that is verified code, while the example shows
 what an AI actually returned.

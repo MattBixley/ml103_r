@@ -3,7 +3,7 @@
 -- 2. Points links to code files and folders at the GitHub source,
 --    because the site only renders the Markdown notes.
 
-local repo = "https://github.com/MattBixley/ml103_dev"
+local repo = "https://github.com/MattBixley/ml103_r"
 local branch = "main"
 
 -- Markdown files kept as source only (not rendered as site pages).
@@ -80,7 +80,7 @@ function Link(el)
 end
 
 -- Turn the blocks between <!-- tabs --> and <!-- /tabs --> into a
--- Quarto tabset. Each heading inside starts a tab ("#### R", "#### Python").
+-- Quarto tabset. Each heading inside starts a tab ("#### R", "#### Bash").
 -- The "language" group keeps the chosen tab in sync across pages.
 local function is_marker(block, text)
   return block.t == "RawBlock" and block.format:match("html")

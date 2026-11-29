@@ -7,9 +7,6 @@ project:
     - episodes/*.md
     - r/0[4-7]-*.md
     - r/site-08-report.qmd
-    - python/README.md
-    - python/0[4-7]-*.md
-    - python/site-08-report.qmd
     - prompts/*.md
     - slurm/README.md
     - extras/agent-track.md
@@ -21,8 +18,8 @@ project:
 
 website:
   title: "ML103: AI-Assisted Coding with R"
-  site-url: "https://mattbixley.github.io/ml103_dev/"
-  repo-url: "https://github.com/MattBixley/ml103_dev"
+  site-url: "https://mattbixley.github.io/ml103_r/"
+  repo-url: "https://github.com/MattBixley/ml103_r"
   repo-actions: [source, issue]
   page-navigation: true
   search: true
@@ -34,15 +31,13 @@ website:
         href: setup.md
       - text: "R"
         href: r/04-explore.md
-      - text: "Python"
-        href: python/README.md
       - text: "Resources"
         href: resources.md
       - text: "Instructors"
         href: instructors/README.md
     right:
       - icon: github
-        href: "https://github.com/MattBixley/ml103_dev"
+        href: "https://github.com/MattBixley/ml103_r"
   sidebar:
     style: docked
     contents:
@@ -72,20 +67,6 @@ website:
             text: "07. Statistics: Code You Can Run but Do Not Understand"
           - href: r/site-08-report.qmd
             text: "08. Assemble the Quarto Report"
-      - section: "Python version"
-        contents:
-          - href: python/README.md
-            text: "ML103 Python Notes"
-          - href: python/04-explore.md
-            text: "04. Load and Explore the Penguins"
-          - href: python/05-wrangle.md
-            text: "05. Wrangle with pandas"
-          - href: python/06-visualise.md
-            text: "06. Visualise with seaborn"
-          - href: python/07-statistics.md
-            text: "07. Statistics: Code You Can Run but Do Not Understand"
-          - href: python/site-08-report.qmd
-            text: "08. Assemble the Quarto Report"
       - section: "Finishing up"
         contents:
           - href: episodes/09-slurm-scripts.md
@@ -98,8 +79,6 @@ website:
             text: "Shared Prompts"
           - href: prompts/r-prompts.md
             text: "R Prompt Library"
-          - href: prompts/python-prompts.md
-            text: "Python Prompt Library"
           - href: prompts/slurm-prompts.md
             text: "Slurm Prompts (Episode 09)"
       - section: "Extras"

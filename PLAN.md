@@ -3,12 +3,12 @@
 **ML103: AI-Assisted Coding with R** (working subtitle)
 
 Status: DRAFT for review (updated 2026-10-20). Replaces the Python/Jupyter
-LLM-on-HPC workshop. A parallel Python version of the notes is included.
+LLM-on-HPC workshop.
 
 ## 1. Goal
 
-Learners who can already do basic R (or Python) use a generative AI assistant to
-write a complete, reproducible tidyverse (or pandas) report on the penguins dataset,
+Learners who can already do basic R use a generative AI assistant to
+write a complete, reproducible tidyverse report on the penguins dataset,
 plus a Slurm job script. They learn to judge, verify and disclose what the AI produced.
 
 Core teaching device: every coding step shows a **weak prompt**, what typically goes
@@ -21,14 +21,13 @@ before seeing the better one.
   to PDF, or drop into any site generator. No dependency on Carpentries tooling, Open
   OnDemand, the training environment or Mahuika.
 - Works on any R ≥ 4.3 with RStudio: a local install, Posit Cloud or RStudio Server.
-  The Python notes work on any Python ≥ 3.10 with Jupyter or VS Code.
-- Packages install from CRAN/PyPI with one command. No preinstalled environment assumed.
+- Packages install from CRAN with one command. No preinstalled environment assumed.
 - Self-paced or instructor-led. Instructor notes live in a separate folder.
 - **3 hours total**, including one 10-minute break.
 - Prerequisites are stated as skills: base R, data frames and basic ggplot2. GA
   [Introduction to R](https://genomicsaotearoa.github.io/Introduction-to-R/) is
   linked as the recommended route (ends at base R + ggplot2; no pipes, dplyr or
-  reports). For Python: basic pandas and matplotlib.
+  reports).
 - REANNZ policy content is self-contained. It applies directly on REANNZ systems and
   serves as a worked example of institutional AI rules for everyone else.
 
@@ -157,25 +156,15 @@ The point: AI makes it trivial to produce statistical output you cannot interpre
   `squeue --me` sparingly).
 - Usable without a cluster: review and write are paper exercises. Running is optional.
 
-## 9. Python parallel notes
-
-- Same episodes, numbering and prompt pairs, rewritten for Python. Shared episodes
-  (01 ethics, 02 rules, 03 prompting, 09 Slurm, 10 wrap-up) are not duplicated. They
-  live in `episodes/` and link to the language-specific steps.
-- Stack: `pandas`, `seaborn`/`matplotlib`, `scipy`/`statsmodels`, `palmerpenguins`
-  (pip). Report as a Quarto `.qmd` with the Jupyter engine, or a notebook rendered
-  to HTML.
-- Old LLM-on-HPC notebooks go to `archive/python-llm/`. Not taught.
-
-## 10. Repo layout (proposed)
+## 9. Repo layout (proposed)
 
 ```
-ml103_dev/
-├── README.md                 # ML103: AI-Assisted Coding with R (+ Python notes)
+ml103_r/
+├── README.md                 # ML103: AI-Assisted Coding with R
 ├── PLAN.md
 ├── LICENSE.md                # CC-BY 4.0 (prose) + MIT (code)
-├── setup.md                  # R and Python; local / Posit Cloud / server; AI tools
-├── episodes/                 # shared, language-agnostic
+├── setup.md                  # R; local / Posit Cloud / server; AI tools
+├── episodes/                 # episodes 00–03, 09 and 10
 │   ├── 00-welcome.md
 │   ├── 01-ai-and-ethics.md
 │   ├── 02-rules-of-the-road.md
@@ -186,25 +175,20 @@ ml103_dev/
 │   ├── 04-explore.md … 08-report.md
 │   ├── checkpoints/          # catch-up files per episode
 │   └── solutions/penguins_report.qmd
-├── python/
-│   ├── 04-explore.md … 08-report.md
-│   ├── checkpoints/
-│   └── solutions/penguins_report.qmd
 ├── prompts/                  # copy-paste prompt library (weak + better)
 ├── slurm/                    # flawed script to review + reference scripts
 ├── extras/
 │   ├── agent-track.md        # deeper Track B material
 │   ├── AGENTS.md             # example project rules for agents
 │   └── CLAUDE.md
-├── instructors/              # timing, known AI failure modes, demo script
-└── archive/python-llm/       # old notebooks + examples
+└── instructors/              # timing, known AI failure modes, demo script
 ```
 
 Reference report sections: Introduction and data source; Data cleaning; Summary
 tables by species/island/sex; Figures; Simple comparison (with the Simpson's paradox
 caveat); Limitations; **AI-use statement**; `sessionInfo()`.
 
-## 11. Known pitfalls to design around
+## 10. Known pitfalls to design around
 
 - **Two penguins datasets.** R ≥ 4.5 ships `datasets::penguins` with short names
   (`bill_len`, `flipper_len`, `body_mass`). The `palmerpenguins` package uses
@@ -218,7 +202,7 @@ caveat); Limitations; **AI-use statement**; `sessionInfo()`.
   complete code in one block". Check signed-out availability before each run.
 - Learners skipping "check it". Make verification visible in every episode.
 
-## 12. Decisions
+## 11. Decisions
 
 - 2026-10-20: Standalone Markdown notes, usable anywhere.
 - 2026-10-20: 3 hours. Name "ML103", subtitle "AI-Assisted Coding with R".
@@ -227,12 +211,9 @@ caveat); Limitations; **AI-use statement**; `sessionInfo()`.
   can write but don't understand", plus Slurm script review and writing.
 - 2026-10-20: Licence CC-BY 4.0 (prose) + MIT (code).
 - 2026-10-20: Track A tool is Google Search AI Mode (available in NZ).
-- 2026-10-20: Parallel Python notes. Old LLM notebooks archived.
 - Defaults (not objected to): `palmerpenguins` canonical; Quarto `.qmd` → HTML.
 
-## 13. Open questions
+## 12. Open questions
 
 1. Slurm examples: generic Slurm with REANNZ/Mahuika as the worked example (module
    names, `--account`, no partition needed)? Assumed yes.
-2. Python stack: pandas (assumed, most AI-familiar) or polars?
-3. Build order: R notes first, then the Python port? Assumed yes.

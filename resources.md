@@ -1,6 +1,6 @@
 # Resources and References
 
-This page collects the books, guides, datasets, policies and documentation that the ML103 workshop draws on. Use it after the workshop to keep learning R or Python, to check a policy before you use an AI tool on NeSI systems, or to cite the workshop and its data.
+This page collects the books, guides, datasets, policies and documentation that the ML103 workshop draws on. Use it after the workshop to keep learning R, to check a policy before you use an AI tool on NeSI systems, or to cite the workshop and its data.
 
 Each entry gives the title, the authors or publisher and the year where known, and a line on why it helps with this workshop.
 
@@ -20,22 +20,12 @@ Each entry gives the title, the authors or publisher and the year where known, a
 - [dplyr documentation](https://dplyr.tidyverse.org/). Reference for the data verbs such as `filter()`, `mutate()` and `summarise()`.
 - [Posit cheatsheets](https://posit.co/resources/cheatsheets/). One-page PDF references for the tidyverse and other Posit tools. Keep the `dplyr` and `ggplot2` sheets next to your keyboard.
 
-## Learning Python for data analysis
-
-The Python version of the workshop uses pandas, seaborn and statsmodels. These resources cover the same ground.
-
-- [Python for Data Analysis, 3rd edition](https://wesmckinney.com/book/). Wes McKinney. O'Reilly, 2022. The standard book on pandas, written by its creator. Read the chapters on data wrangling and plotting first.
-- [pandas documentation](https://pandas.pydata.org/docs/). Reference for DataFrame methods, including the ones that replace `dplyr` verbs in the Python version.
-- [seaborn tutorial](https://seaborn.pydata.org/tutorial.html). Introduces the statistical plots that the Python version uses for the penguins figures.
-- [statsmodels documentation](https://www.statsmodels.org/stable/). Reference for linear models and their summary tables, as used for the body mass model.
-
 ## Reporting with Quarto
 
-Quarto renders a single source file into HTML, PDF or Word documents, and runs R or Python code inside it. The workshop uses it for the penguins report.
+Quarto renders a single source file into HTML, PDF or Word documents, and runs R code inside it. The workshop uses it for the penguins report.
 
 - [Get started with Quarto](https://quarto.org/docs/get-started/). Installation and your first document. Follow it if Quarto is not already installed.
 - [Quarto: R computations](https://quarto.org/docs/computations/r.html). How code cells, chunk options and figure sizes work for R.
-- [Quarto: Python computations](https://quarto.org/docs/computations/python.html). The same options for Python code cells, including the Jupyter engine used in the Python version.
 - [R Markdown](https://rmarkdown.rstudio.com/). The earlier R reporting format that Quarto replaces. Use it only if you need to maintain an existing `.Rmd` file.
 
 ## The data
@@ -90,8 +80,7 @@ Read these before you use an AI agent on Mahuika, the NeSI high-performance comp
 
 - [NeSI documentation home](https://docs.nesi.org.nz/). NeSI. The starting point for all Mahuika support documentation.
 - [R on Mahuika](https://docs.nesi.org.nz/Software/Available_Applications/R/). NeSI. The R versions and modules that are installed, and how to load them.
-- [Python on Mahuika](https://docs.nesi.org.nz/Software/Available_Applications/Python/). NeSI. The Python versions and modules that are installed, and how to load them.
-- [Installing applications yourself](https://docs.nesi.org.nz/Software/Installing_Applications_Yourself/). NeSI. How to install R or Python packages in your own space when a module does not have them.
+- [Installing applications yourself](https://docs.nesi.org.nz/Software/Installing_Applications_Yourself/). NeSI. How to install R packages in your own space when a module does not have them.
 - [Filesystems and quotas](https://docs.nesi.org.nz/Storage/Filesystems_and_Quotas/). NeSI. Where to keep project data, and the limits on each filesystem.
 - [Environment and modules](https://docs.nesi.org.nz/Tutorials/Introduction_To_HPC/Environment_And_Modules/). NeSI. An introduction to `module load`, which the Slurm scripts use.
 - [Mahuika and HPC3 differences](https://docs.nesi.org.nz/Getting_Started/FAQs/Mahuika_HPC3_Differences/). NeSI. What changes between the two systems. Check it if a script works on one and not the other.
@@ -107,7 +96,7 @@ Slurm is the scheduler that runs batch jobs on Mahuika. Episode 9 covers writing
 
 ## Workshop materials
 
-- [Source repository](https://github.com/MattBixley/ml103_dev). The R and Python code, Slurm scripts, episodes and instructor notes for ML103. Open an issue there if you find an error.
+- [Source repository](https://github.com/MattBixley/ml103_r). The R code, Slurm scripts, episodes and instructor notes for ML103. Open an issue there if you find an error.
 - [Licence](LICENSE.md). The written content is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). The code is licensed under the MIT Licence. The `palmerpenguins` data is released under CC0 1.0 and is not covered by either licence.
 
 ### How to cite this workshop
@@ -115,7 +104,7 @@ Slurm is the scheduler that runs batch jobs on Mahuika. Episode 9 covers writing
 Use this citation if you reuse or adapt the workshop material:
 
 ```text
-Bixley M (2026) ML103: AI-Assisted Coding with R. REANNZ. https://mattbixley.github.io/ml103_dev/
+Bixley M (2026) ML103: AI-Assisted Coding with R. REANNZ. https://mattbixley.github.io/ml103_r/
 ```
 
 Cite the `palmerpenguins` package and data as well, using the entries in [The data](#the-data).
