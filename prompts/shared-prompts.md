@@ -1,6 +1,10 @@
 # Shared Prompts
 
-Copy and paste these prompts into your AI assistant. The same prompts appear in [episode 01](../episodes/01-ai-and-ethics.md) and [episode 03](../episodes/03-prompt-anatomy.md), with notes on why they work.
+Copy and paste these prompts into your AI assistant. The same prompts appear in [episode 01](../episodes/01-ai-and-ethics.md), [episode 02](../episodes/02-rules-of-the-road.md) and [episode 03](../episodes/03-prompt-anatomy.md), with notes on why they work.
+
+> [!WARNING]
+> Never paste whakapapa, genetic or health data into an AI tool, including this morning's exemplar data, and never paste your supervisor's or internship project's data without permission. Describe the data, or use synthetic data, instead.
+<!-- REVIEW: check with the morning presenters -->
 
 ## Test a made-up function (episode 01)
 
@@ -17,6 +21,21 @@ Generative AI tools were used in this analysis. [Tool name and version, and date
 ```
 
 Replace each square-bracketed field with your own details.
+
+## Describe my data without sharing it (episode 02)
+
+First run `glimpse(my_data[0, ])` in RStudio, with your own data frame name. It prints the column names and types with no rows. Read the output before you paste it: column names and factor levels can be sensitive too.
+
+```text
+I am using R and the tidyverse in RStudio. I cannot share my data, so here are the column names and types only, from glimpse(my_data[0, ]):
+[paste the glimpse() output here]
+
+Each row is [what one row represents, for example: one sample].
+
+Task: [one specific task, with the columns named exactly as above].
+
+First, write R code that makes a small synthetic data frame with the same columns and made-up values, so I can test the code without my real data. Then write the code for the task. Do not ask me for real rows or values.
+```
 
 ## Weak prompt: make a graph (episode 03)
 

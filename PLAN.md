@@ -3,13 +3,32 @@
 **ML103: AI-Assisted Coding with R** (working subtitle)
 
 Status: DRAFT for review (updated 2026-11-30). Replaces the Python/Jupyter
-LLM-on-HPC workshop.
+LLM workshop.
 
 ## 1. Goal
 
-Learners who can already do basic R use a generative AI assistant to
+Interns who used R earlier the same day use a generative AI assistant to
 explore, wrangle, plot and test the penguins dataset with the tidyverse, and can
-turn the work into a reproducible Quarto report as an optional extra. They learn to judge, verify and disclose what the AI produced.
+turn the work into a reproducible Quarto report as an optional extra. They learn
+which data may go into an AI tool, and to judge, verify and disclose what the AI
+produced.
+
+### Audience and place in the day
+
+ML103 is the third session of an intern programme day:
+
+1. 9.30 lecture: Māori data science, scope, R, maths and data concepts, whakapapa
+   data and disease prediction.
+2. 10.15 workshop: calculating disease risk in R, with whakapapa genetic
+   relationships coded in exemplar datasets. Interns use their own laptops, so R
+   and RStudio are installed and working by the end of it.
+3. ML103: AI-assisted coding in R, and the discipline of checking AI output.
+
+Interns may be new to R that morning. Do not assume they are established
+researchers with their own research data or publications; frame research
+integrity around "your supervisor" and "your internship project". Learner pages
+refer to the morning sessions by session, not by presenter, and never claim what
+the presenters said.
 
 Core teaching device: every coding step shows a **weak prompt**, what typically goes
 wrong, then a **better prompt** and why it works. Learners write their own prompt
@@ -18,32 +37,34 @@ before seeing the better one.
 ## 2. Delivery principles
 
 - **Standalone and usable anywhere.** Plain Markdown notes that read on GitHub, print
-  to PDF, or drop into any site generator. No dependency on Carpentries tooling, Open
-  OnDemand, the training environment or Mahuika.
+  to PDF, or drop into any site generator. No dependency on Carpentries tooling or
+  a hosted training environment.
 - Works on any R ≥ 4.3 with RStudio: a local install, Posit Cloud or RStudio Server.
-- Packages install from CRAN with one command. No preinstalled environment assumed.
+- R and RStudio are assumed installed from the 10.15 workshop. Episode 00 is a quick
+  check (packages, project folder, open the web AI). `setup.md` keeps full install
+  steps as a fallback. Packages install from CRAN with one command.
 - Self-paced or instructor-led. Instructor notes live in a separate folder.
 - **90 minutes total**, with no break.
-- Prerequisites are stated as skills: base R, data frames and basic ggplot2. GA
+- No prior R beyond the morning's sessions is assumed. GA
   [Introduction to R](https://genomicsaotearoa.github.io/Introduction-to-R/) is
-  linked as the recommended route (ends at base R + ggplot2; no pipes, dplyr or
-  reports).
-- REANNZ policy content is self-contained. It applies directly on REANNZ systems and
-  serves as a worked example of institutional AI rules for everyone else.
+  linked as the next step after the day.
+- Episode 02 teaches data rules (what may go into an AI tool), not the policies of
+  any one computing system.
 
-## 3. Two tracks, run together in the same room
+## 3. Two tracks: Track A in class, Track B optional
 
-| | Track A: Web AI (everyone) | Track B: Agents (Claude access) |
+| | Track A: Web AI (in class, everyone) | Track B: Agents (optional extra, Claude access) |
 |---|---|---|
 | Tool | Google Search **AI Mode** (no sign-in). Backups: Duck.ai, logged-out ChatGPT | Claude Code (terminal, RStudio terminal or IDE) |
 | Workflow | Write prompt → copy code → paste into RStudio → run → verify | Agent reads the project, edits files and runs R; learner approves each action |
 | Data exposure | Learner pastes only code, errors and `glimpse()` output | Agent reads project files, so the project dir holds only shareable data |
-| Rules | Ethics + institution's AI/acceptable-use policy | Same, plus agent rules (REANNZ `AGENTS.md` as worked example) |
+| Rules | Episode 02 data rules + organisation's AI policy | Same, plus a rules file for the agent (`extras/AGENTS.md` as example) |
 
-Every episode is written for Track A. Most have an **Agent extension** callout
-for Track B (not the timed R episodes 04 to 06). That callout covers the same task done as an agent task with acceptance
-criteria, and goes further: it has the agent render, review and fix. Track B
-learners work through the same episodes at the same time. `extras/agent-track.md`
+Every episode is written for Track A, which everyone uses in class. Most have an
+optional **Agent extension** callout for Track B (not the timed R episodes 04 to
+06). That callout covers the same task done as an agent task with acceptance
+criteria, and goes further: it has the agent render, review and fix. Setup does not
+require a Claude account; Track B is for interns who already have access. `extras/agent-track.md`
 holds the deeper material (project `CLAUDE.md`/`AGENTS.md`, plan mode, permissions)
 for after the workshop.
 
@@ -51,14 +72,14 @@ for after the workshop.
 
 | # | Episode | Min | Weak → better prompt example |
 |---|---|---|---|
-| 00 | Welcome & setup: project, packages, open the AI tool | 10 | n/a |
+| 00 | Welcome & setup check: packages, project folder, open the web AI | 5 | n/a |
 | 01 | How LLMs work (briefly) and AI ethics in research | 20 | n/a (discussion + disclosure-statement draft) |
-| 02 | Rules of the road: REANNZ Acceptable Use, AI Agent Rules, Agent Guidelines | 15 | n/a (scenario cards) |
+| 02 | Rules of the road: data rules and guidelines for AI use | 15 | n/a (scenario cards) |
 | 03 | Anatomy of a good prompt | 10 | "make a graph" → context + data shape + package + style + output |
 | 04 | Load & explore penguins | 5 | "analyse penguins in R" → R version, tidyverse, `glimpse()` output pasted, specific question |
 | 05 | Wrangle with dplyr (bridge from base R `[ , ]`), with debugging folded in | 10 | "clean the data" → named verbs, NA policy, `|>`, ask for a base-R cross-check |
 | 06 | Visualise with ggplot2 | 10 | "plot penguins" → variables, colour-blind palette, labels, facets, `ggsave` size |
-| 07 | Statistics: code you can run but don't understand | 5 | "is there a relationship?" → "check whether grouping changes the answer, and what would make this wrong" |
+| 07 | Statistics: code you can run but don't understand | 10 | "is there a relationship?" → "check whether grouping changes the answer, and what would make this wrong" |
 | 10 | Verify & wrap-up: human checklist, where next | 5 | "is this right?" → "review for X, Y, Z; list your assumptions" |
 | | **Total** | **90** | |
 
@@ -96,38 +117,35 @@ copies the checkpoint file for that episode from `checkpoints/` and carries on.
 - Environmental cost; when *not* to use AI (learning fundamentals, sensitive data)
 - Exercise: draft an AI-use disclosure statement (reused in the optional episode 08)
 
-## 6. Episode 02: REANNZ rules (content outline)
+## 6. Episode 02: data rules and guidelines for AI use (content outline)
 
-Sources:
+Sources (the only external references to cite):
 
-- Acceptable Use Policy: https://docs.nesi.org.nz/Policy/Acceptable_Use_Policy/
-- New Rules for AI Agents: https://docs.nesi.org.nz/Announcements/AI_Agent_Rules/
-- AI Agent Guidelines: https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/
-- Access Policy (data-sharing conditions): https://docs.nesi.org.nz/Policy/Access_Policy/
+- Te Mana Raraunga – Māori Data Sovereignty Network, *Principles of Māori Data
+  Sovereignty* (2018): https://www.temanararaunga.maori.nz/
+- CARE Principles for Indigenous Data Governance (GIDA, 2019): https://www.gida-global.org/care
+- Te Nohonga Kaitiaki: Guidelines for genomic research with Māori (Hudson et al., 2016)
+- Privacy Act 2020 and Health Information Privacy Code 2020 (privacy.org.nz)
 
 Teach:
 
-- You are responsible for everything an agent does under your account.
-- The five rules:
-  - Agents must be **supervised**.
-  - No **independent access**: no passwords, keys or tokens, and no self-login.
-  - No **inbound tunnels** (ngrok, VS Code tunnels, remote-control features).
-  - Limit **scope and load**: own jobs and files only, slow polling, heavy work in
-    jobs and not on login nodes.
-  - Follow the REANNZ **`AGENTS.md`** rules file.
-- Install the rules with `/opt/nesi/share/mahuika-agents/install.sh` (`--skills`,
-  `--project DIR`). Repo: https://github.com/nesi/mahuika-agents
-- Data sensitivity: everything an agent reads goes to an offshore provider.
-- Unsupervised means loops after you stop watching, cron/scrontab, or tmux/nohup after
-  logout. Those need a service account (in development; contact support).
-- Timeline: system-wide install Fri 23 Oct 2026; enforcement contact from 1 Nov 2026.
-- REANNZ does not support third-party AI tools. Verify generated commands against the
-  docs (https://docs.nesi.org.nz/llms.txt).
-- Exercise: "Is this allowed?" scenario cards:
-  - Claude Code left running in tmux overnight
-  - patient metadata pasted into a web chatbot
-  - `watch -n 1 squeue`
-  - an agent asking for your SSH key
+- What data may and may not go into an AI tool. Anything pasted into a web AI leaves
+  your control and usually leaves Aotearoa New Zealand.
+- Māori data sovereignty: whakapapa and genetic data are taonga. They never go into
+  a web AI tool, even the morning's exemplar data, unless the data's kaitiaki
+  explicitly agree. Penguins are used because they are open data with no people in
+  them.
+- Health and genetic data; privacy (Privacy Act 2020, HIPC 2020).
+- Describing data without sharing it: column names, types and `glimpse()` of a
+  safe or made-up stand-in, not real rows.
+- Disclosure: record and declare AI use.
+- Track B (optional): you are responsible for everything an agent does; supervise
+  it, keep the project folder to shareable data, give it a rules file.
+- Exercise: "Is this allowed?" scenario cards on situations interns could face:
+  - pasting this morning's exemplar whakapapa / disease-risk data into a web AI
+  - a supervisor's health dataset
+  - pasting an error message that contains real records
+  - an AI-generated "fact" about a population group
 
 ## 7. Episode 07: statistics (content outline)
 
@@ -136,6 +154,10 @@ The point: AI makes it trivial to produce statistical output you cannot interpre
 - **Simpson's paradox in penguins.** Across all species, bill depth vs bill length
   has a *negative* slope. Within each species it is *positive*. A weak prompt gives a
   confident, wrong conclusion; the better prompt asks about grouping and confounders.
+- **Bridge to the morning.** Grouping, population structure and relatedness are
+  confounders in disease-risk prediction too: pooling across groups can reverse a
+  trend. Present it as the same statistical trap, never as an analogy between
+  penguin species and people, iwi, ethnicity or whakapapa.
 - Message: if you can't explain it, you can't put it in the report. The optional
   report's Limitations section must say so.
 
@@ -194,6 +216,14 @@ caveat); Limitations; **AI-use statement**; `sessionInfo()`.
 - 2026-10-20: Track A tool is Google Search AI Mode (available in NZ).
 - 2026-11-30: Cut to 90 minutes with no break. Slurm episode (09) and `slurm/` removed.
   Episode 08 (Quarto report) kept as an optional extra. Episodes not renumbered.
+- 2026-11-30: Audience changed to interns, as the third session of the day after the
+  9.30 Māori data science lecture and the 10.15 disease-risk R workshop. Episode 02
+  changed from REANNZ system policies to data rules and guidelines for AI use (Māori
+  data sovereignty, health and genetic data, privacy, describing data without
+  sharing it, disclosure). Track A is the in-class track; Track B becomes an optional
+  extra. Timing: 00 cut to 5 min (setup check only), 07 raised to 10 min. All
+  Mahuika, Slurm, HPC and REANNZ-system policy content removed; REANNZ kept only as
+  course provider.
 - Defaults (not objected to): `palmerpenguins` canonical; Quarto `.qmd` → HTML.
 
 ## 11. Open questions

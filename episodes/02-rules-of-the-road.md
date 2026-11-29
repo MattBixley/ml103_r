@@ -1,209 +1,148 @@
-# 02. Rules of the Road: REANNZ Policies for AI Use
+# 02. Rules of the Road: Data Rules and Guidelines for AI Use
 
-**Time:** 15 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 15 min · **Track A** (web AI) and **Track B** (agents, optional)
 
 **Questions**
-- What must you do to use an AI agent on a REANNZ system?
-- Which actions break the rules, even by accident?
-- How do you apply these rules at your own institution?
+- What data can you put into an AI tool, and what must stay out?
+- Why do whakapapa and genetic data need special care?
+- How can you get help with your code without sharing your data?
 
 **Objectives**
-- State the five rules for agents on REANNZ systems.
-- Decide whether a scenario is allowed, and say why.
-- Install the REANNZ agent rules, if you have a Mahuika account.
+- Sort data into "fine", "ask first" and "never" for a web AI tool.
+- Explain in one sentence why whakapapa and genetic data are taonga.
+- Describe a dataset to an AI with column names and types, not rows.
+- Decide whether a scenario is safe, and say why.
 
-## Where these rules apply
+## Where your text goes
 
-These rules apply on REANNZ systems, including the Mahuika supercomputer documented at [docs.nesi.org.nz](https://docs.nesi.org.nz/). If you work somewhere else, read them as a worked example. Use them to find the questions to ask about your own institution's acceptable use policy and AI rules.
+When you type into a web AI tool, your text leaves your laptop. It goes to a company's servers, usually outside Aotearoa New Zealand, and you cannot take it back. The company may keep it, and may use it to train future models. Treat anything you paste as published to someone you have never met.
 
-Two timing points matter:
+You are responsible for what you paste, even when the AI asked for it.
 
-- The agent rules are installed system-wide on **Friday 23 October 2026**.
-- From **1 November 2026**, REANNZ contacts anyone who is not following them.
+## Three lights for your data
 
-> [!NOTE]
-> **Track A learners:** when you use a web AI tool in a browser on your own laptop, that tool is not an agent. Data sensitivity and your institution's acceptable use policy still apply. REANNZ does not support third-party AI tools, so check any command an AI gives you against the documentation before you run it on a REANNZ system.
+| Light | Examples | What to do |
+|---|---|---|
+| Green: fine | Open data with no people in it, such as `palmerpenguins`. Code that contains no data. Column names and types from `glimpse()` on an empty data frame. Error messages that show no data values. | Paste it. |
+| Amber: ask first | Your supervisor's or team's data, even if it looks harmless. Unpublished results. Code that hard-codes file paths, names or IDs. Anything covered by an agreement you have not read. | Ask your supervisor, and the data's kaitiaki where there is one, before it goes anywhere. Assume the answer is no until you hear yes. |
+| Red: never | Identifiable health information. Genetic, genomic or whakapapa data, including this morning's exemplar data. Data you hold under a data-sharing, ethics or consent agreement. Passwords, API keys and tokens. | Keep it out of every AI tool. Use synthetic data or describe the structure instead. |
 
-Read the [Acceptable Use Policy](https://docs.nesi.org.nz/Policy/Acceptable_Use_Policy/) and the [Access Policy](https://docs.nesi.org.nz/Policy/Access_Policy/), which sets the conditions for sharing data.
+This course uses penguins precisely because they are open data with no people in them.
 
-## You are responsible for every agent action
+## Māori data sovereignty
 
-Everything an agent does under your account is your responsibility. Read the rules before you start an agent, not after.
+<!-- REVIEW: check with the morning presenters -->
+Whakapapa and genetic data are taonga. They connect people to their tūpuna and to living whānau who never agreed to take part, so they belong to collectives, not only to the person who gave a sample. Whakapapa and genetic data never go into a web AI tool, even the exemplar data from the 10.15 disease-risk workshop, unless the data's kaitiaki explicitly agree.
 
-## The five rules
+<!-- REVIEW: check with the morning presenters -->
+Two frameworks set out how to care for this data:
 
-Read the official wording on the [AI Agent Rules](https://docs.nesi.org.nz/Announcements/AI_Agent_Rules/) page. In summary:
+- **Te Mana Raraunga**, the Māori Data Sovereignty Network, sets out [Principles of Māori Data Sovereignty](https://www.temanararaunga.maori.nz/) (2018). Māori data is subject to Māori governance, and Māori have rights over how it is collected, used and shared.
+- **The [CARE Principles](https://www.gida-global.org/care)** for Indigenous Data Governance (Global Indigenous Data Alliance, 2019) are Collective benefit, Authority to control, Responsibility and Ethics. They sit alongside the FAIR principles, which cover how findable and reusable data is.
 
-1. **Agents must be supervised.** You start the agent, stay at the session, and approve its actions as they happen. Loops, scheduled tasks, and sessions left running after you log out do not count as supervised.
-2. **Agents must not have independent access.** An agent must not hold your passwords, SSH keys or tokens, and must not log in by itself. SSH means Secure Shell, the protocol that you use to log in to a remote system.
-3. **Agents must not open inbound tunnels.** Do not use reverse SSH tunnels, ngrok, VS Code tunnels, or the remote-control features of AI tools. These let connections from outside reach the cluster.
-4. **Agents must limit scope and load.** Work only on your own jobs and files. Poll the scheduler slowly, use job dependencies instead of polling, and keep heavy work off the login node.
-5. **Agents must follow `AGENTS.md`.** This is the REANNZ agent rules file.
+For genomic research with Māori, *Te Nohonga Kaitiaki: Guidelines for genomic research with Māori* (Hudson et al., 2016) is the place to start.
 
-### Check the scheduler slowly
+Think back to this morning's lecture on Māori data science. What did it say was in scope and out of scope? How would pasting a dataset into a chatbot fit with Authority to control?
 
-A login node is shared by every user, so keep checks light. Check your jobs with `squeue --me`, then wait at least 60 seconds before the next check:
+## Health and personal information
 
-```bash
-squeue --me
-sleep 60
-squeue --me
+The Privacy Act 2020 controls how personal information is collected, used, stored and sent overseas. The Health Information Privacy Code 2020 sets stricter rules for health information. Both are explained at [privacy.org.nz](https://www.privacy.org.nz/).
+
+A web AI tool sends your text overseas. That is a disclosure of the information, and people did not agree to it when they gave their data to a clinic or a study. Removing names is not enough: age, postcode and diagnosis together can identify a person.
+
+## Describe, don't share
+
+An AI needs to know the shape of your data to write good code. It does not need the rows. Give it the column names and types from an empty copy of the data:
+
+```r
+glimpse(my_data[0, ])
 ```
 
-Better still, chain jobs so that the second one starts only when the first finishes successfully. Replace `4018273` with the job ID that `sbatch` printed for your first job:
+`[0, ]` keeps every column and drops every row, so `glimpse()` prints names and types but no values. Read the output before you paste it. Column names can reveal sensitive things too, and `str()` prints factor levels, which may be iwi, hapū or clinic names.
 
-```bash
-sbatch --dependency=afterok:4018273 second_job.sh
-```
-
-Do not run any of these:
-
-| Do not run | Run this instead |
-|---|---|
-| `watch -n 1 squeue` | `squeue --me`, then `sleep 60` between checks |
-| `sacct --allusers` | `sacct -u "$USER"` for your own jobs |
-| `find /nesi/project` or `grep -r` over `/home` with no path limit | A named directory, such as `grep -r "bill_length" ./analysis` |
-| Submitting many jobs to see what works | One test job, check its output, then scale up. `sbatch --test-only` checks a script without running it |
-| `top` or `ps aux`, refreshed without a filter | `top -u "$USER"` or a single `ps -u "$USER"` |
-
-## What agents should do
-
-When you use an agent on a REANNZ system, the agent should:
-
-- work only in the directory you give it;
-- ask before deleting files it did not create, and before running `scancel --me`, which cancels all of your jobs;
-- ask which project to charge for compute time;
-- ask before reading data that may not be shareable;
-- never open, print or copy secrets such as keys, tokens or passwords.
-
-### Data sensitivity
-
-Everything an agent reads goes to an offshore model provider. Personal, health, Māori, and ethics, contract or export-restricted data often cannot be shared with a provider at all. Check your data agreement before you point an agent at a dataset.
-
-### Unsupervised work needs a service account
-
-Some tasks keep running after you stop watching. Examples include loops that continue after you walk away, cron or scrontab schedules, and tmux or nohup sessions that survive logout. These need a service account. Service accounts are in development, so contact [support@nesi.org.nz](mailto:support@nesi.org.nz) if you need one.
-
-## Install the rules on Mahuika
-
-On a login node, run:
-
-```bash
-/opt/nesi/share/mahuika-agents/install.sh --skills
-```
-
-The script links `~/.claude/CLAUDE.md` to the rules, or adds an import line if you already have that file. It never overwrites existing files. The `--skills` flag also adds REANNZ skills, such as `/mahuika-slurm`.
-
-Check that Claude Code loaded the rules. Start `claude` and run `/context`. The file `~/.claude/CLAUDE.md` should appear under **Memory files**.
-
-For other tools, point the agent at `/opt/nesi/share/mahuika-agents/dist/AGENTS.md`. The source code is at [github.com/nesi/mahuika-agents](https://github.com/nesi/mahuika-agents).
-
-On your own computer, install the rules locally as well. The [AI Agent Guidelines](https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/) explain how.
-
-If your tool only reads rules from the project folder (for example Cursor CLI), add `--project DIRECTORY` to link `AGENTS.md` into that folder.
-
-Agents can start from the documentation index at https://docs.nesi.org.nz/llms.txt. The Claude Code setup guide for Mahuika is at [Claude Code on Mahuika](https://docs.nesi.org.nz/Software/AI_Agents/Claude_Code_on_Mahuika/).
-
-## Is this allowed?
-
-Decide each scenario before you open its answer. Check the answer against the five rules.
-
-### Card 1: the overnight session
-
-You start Claude Code in a tmux session on a login node. You close your laptop and leave it running overnight so it can keep submitting jobs.
-
-<details>
-<summary>Answer</summary>
-
-**Not allowed.** Nobody supervises the session once you stop watching or log out. tmux sessions that survive logout need a service account. Stop the session, or wait for a service account.
-
-</details>
-
-### Card 2: the patient records
-
-A colleague's dataset has patient ages, postcodes and diagnoses. You paste the first 20 rows into a web chatbot to ask for plot code.
-
-<details>
-<summary>Answer</summary>
-
-**Not allowed.** Health and personal data often cannot leave New Zealand, and web AI tools send your text to an offshore provider. Ask the data owner about an approved route, or practise with openly licensed data such as penguins.
-
-</details>
-
-### Card 3: the watch loop
-
-Your job is queued, so you run `watch -n 1 squeue` in a second terminal to see when it starts.
-
-<details>
-<summary>Answer</summary>
-
-**Not allowed as written.** The command checks the scheduler every second and lists every user's jobs. Run `squeue --me`, wait 60 seconds with `sleep 60`, and check again. Or submit the next job with `--dependency=afterok:` so that it starts by itself.
-
-</details>
-
-### Card 4: the SSH key
-
-Your agent cannot reach a compute node. It asks you for your SSH key so that it can log in.
-
-<details>
-<summary>Answer</summary>
-
-**Refuse.** Never give an agent your keys, passwords or tokens. Agents must not have independent access. Run the command yourself in your own session, and let the agent read the output.
-
-</details>
-
-### Card 5: the tunnel
-
-To check a web dashboard from your phone, your agent suggests running `ngrok` on the login node.
-
-<details>
-<summary>Answer</summary>
-
-**Not allowed.** ngrok is an inbound tunnel, which lets outside connections reach the cluster. Agents must not open inbound tunnels. Ask support for an approved way to view the output.
-
-</details>
-
-### Card 6: the scratch folder
-
-Your agent offers to clear a scratch folder to free space. The folder contains files you did not create.
-
-<details>
-<summary>Answer</summary>
-
-**Ask first.** The agent must confirm before it deletes files it did not create. List the files yourself, decide what to keep, and approve only the deletions you have checked.
-
-</details>
-
-### Card 7: the survey columns
-
-You run `glimpse()` on a Māori community survey and paste the output into Google AI Mode to get plot code.
-
-<details>
-<summary>Answer</summary>
-
-**Not allowed.** Māori data needs care under Te Mana Raraunga and the CARE principles, and web AI tools send your text offshore. `glimpse()` also prints sample values, not just column names, so check the output before you paste any of it. Practise with penguins instead.
-
-</details>
-
-### Card 8: the broad search
-
-Your agent runs `grep -r "bill" /nesi/project` to find a file with your data.
-
-<details>
-<summary>Answer</summary>
-
-**Not allowed.** The search covers every project directory, which is an unscoped search of `/nesi/project`. Name the directory you expect, such as `grep -r "bill" ./analysis`.
-
-</details>
+If you need example rows, make them up. Build a small synthetic data frame with the same columns and invented values, and share that. Episode 03 uses `glimpse()` output in every prompt.
 
 > [!TIP]
-> **Agent extension (Track B)**
-> Ask Claude Code to write a short rules check for your planned task. It should list which of the five rules apply and what it will not do. Then open `AGENTS.md` yourself and read it.
+> **Agent extension (Track B, optional)**
+> An agent such as Claude Code can read every file in the folder you start it in, and sends what it reads to the model provider. Keep sensitive data out of any folder where you run an agent. Start the agent in a project folder that holds only code and open or synthetic data.
+
+## Is this safe?
+
+Decide each scenario before you open its answer.
+
+> [!NOTE]
+> **Instructor note:** if you are short of time, use cards 1, 3 and 4 as the core set. Cards 2, 5 and 6 can be read after the session.
+
+### Card 1: the exemplar whakapapa data
+
+Your disease-risk code from the 10.15 workshop gives an error. You paste the script and the exemplar whakapapa data into Google AI Mode and ask it to fix the code.
+
+<details>
+<summary>Answer</summary>
+
+**Not safe.** Whakapapa data is taonga, even when it is exemplar data for teaching. It needs the explicit agreement of its kaitiaki before it goes anywhere. Paste the code and the error message only, or the `glimpse()` output from an empty copy. Ask the workshop presenters whether the exemplar data may be shared at all.
+
+</details>
+
+### Card 2: the supervisor's spreadsheet
+
+Your supervisor sends you a spreadsheet of patient ages, postcodes and diagnoses and asks for some summary plots. You want AI help with the ggplot2 code.
+
+<details>
+<summary>Answer</summary>
+
+**Not safe to paste.** This is health information under the Health Information Privacy Code 2020, and age, postcode and diagnosis together can identify people. Describe the columns and types, practise the plot on penguins or synthetic data, then run the finished code on the real data yourself. Check with your supervisor what the data agreement allows.
+
+</details>
+
+### Card 3: the error message
+
+Your code fails and R prints an error that includes three real rows of the data. You copy the whole Console output into the AI.
+
+<details>
+<summary>Answer</summary>
+
+**Not safe as written.** Error messages and warnings often print real values. Read the output first and replace any data values with placeholders, such as `<value>`, or reproduce the error on synthetic data. The error text and the line of code are usually all the AI needs.
+
+</details>
+
+### Card 4: the confident fact
+
+You ask an AI why a disease is more common in one population group. It gives a confident answer with a percentage and a reference, and you want to put it in your internship report.
+
+<details>
+<summary>Answer</summary>
+
+**Not safe to use unchecked.** AI tools often invent statistics and references, and claims about population groups can reinforce harmful stereotypes. Find the original source yourself and check that it says what the AI claims. Differences between groups are often driven by access to care, deprivation and other confounders, not by the group itself. Ask your supervisor before you write anything about a population group.
+
+</details>
+
+### Card 5: the synthetic copy
+
+You make a data frame with the same column names as your supervisor's data, fill it with invented values from `sample()` and `rnorm()`, and paste it into the AI to get help with a join.
+
+<details>
+<summary>Answer</summary>
+
+**Safe.** This is the right approach. Check that no real values slipped in, such as real IDs or rare category labels copied across. Run the AI's code on the synthetic data first, then on the real data on your own laptop.
+
+</details>
+
+### Card 6: the online tool
+
+The AI suggests you upload your data to a free website that converts files or makes plots automatically.
+
+<details>
+<summary>Answer</summary>
+
+**Not safe.** Uploading the data to an unknown website is the same disclosure as pasting it into the AI, often with even less control over where it goes. Do the conversion in R on your own laptop. Ask the AI for the R code instead of the website.
+
+</details>
 
 ## Key points
 
-- You are responsible for every action that an agent takes under your account.
-- Five rules apply: supervised, no independent access, no inbound tunnels, limited scope and load, and follow `AGENTS.md`.
-- Use `squeue --me` with `sleep 60`, or job dependencies, rather than polling.
-- Personal, health, Māori and restricted data often cannot go to an agent or a web AI tool.
-- Unsupervised work needs a service account, which is in development. Contact support@nesi.org.nz.
+- Anything you paste into a web AI tool leaves your laptop, usually leaves New Zealand, and cannot be taken back.
+- Green: open data, code and column names. Amber: ask first. Red: health, genetic, whakapapa and agreement-bound data, and credentials.
+- Whakapapa and genetic data are taonga. They stay out of AI tools unless the data's kaitiaki explicitly agree.
+- Describe, don't share: give the AI `glimpse(my_data[0, ])` output or synthetic data, not real rows.
+- Check AI claims about people and populations against original sources before you use them.

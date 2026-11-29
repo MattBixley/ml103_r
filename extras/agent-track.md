@@ -1,15 +1,14 @@
 # Agent Track: Going Further with Claude Code
 
-This page is for after the workshop. It assumes you worked through the Track B
-**Agent extension** callouts and want to use a coding agent on your own R projects.
+This page is optional. It is for anyone with Claude Code access who wants to go
+further after the workshop, whether or not you tried the Track B **Agent extension**
+callouts in class. Nobody needs a Claude account for the workshop itself.
 The examples use Claude Code and the `ml103-penguins/` project, but the habits apply
 to any coding agent.
 
 Official documentation:
 
 - Claude Code overview: <https://docs.claude.com/en/docs/claude-code/overview>
-- Claude Code on Mahuika (REANNZ): <https://docs.nesi.org.nz/Software/AI_Agents/Claude_Code_on_Mahuika/>
-- REANNZ AI Agent Guidelines: <https://docs.nesi.org.nz/Software/AI_Agents/AI_Agent_Guidelines/>
 
 Commands and keys change between versions. If something here does not match what
 you see, the official docs win.
@@ -33,8 +32,12 @@ change in the editor you already know.
 > [!WARNING]
 > The agent reads files in this folder and sends their contents to an offshore
 > provider. Keep only data you could publish in the project folder. Never point an
-> agent at Māori data, health or personal data, ethics-restricted data or commercial
-> data unless your data agreement and your institution explicitly allow it.
+> agent at whakapapa, genetic or health data, including this morning's exemplar
+> whakapapa and disease-risk data, unless the data's kaitiaki explicitly agree.
+> The same applies to other personal data, ethics-restricted data or commercial
+> data: ask your supervisor first, and work from column descriptions or synthetic
+> data instead.
+<!-- REVIEW: check with the morning presenters -->
 
 ## 2. Give the Project a Memory File
 
@@ -68,16 +71,13 @@ request before you approve it:
 - **Package installs:** would you install this package yourself?
 
 You can pre-approve safe commands and block risky ones in `.claude/settings.json`
-(see the permissions section of the official docs, or run `/permissions`). The
-Mahuika page linked above gives a worked example: it allows `squeue --me`,
-`sacct -j` and `module`; asks for `make`, `sbatch`, `scancel`, `rm`, `find` and `du`
-(`find` and `du` can scan shared filesystems); and denies reading `~/.ssh/` and
-`~/.bashrc`.
+(see the permissions section of the official docs, or run `/permissions`). For
+example, you might allow `Rscript analysis.R`, ask before `rm`, and deny reading
+`~/.ssh/`.
 
 > [!WARNING]
 > Do not use `--dangerously-skip-permissions`, auto mode, or any other mode that
-> approves commands for you. On REANNZ systems this breaks the supervision rule.
-> Anywhere else, it hands an agent your account with no checks.
+> approves commands for you. It hands an agent your account with no checks.
 
 ## 4. Plan First, Then Edit
 
@@ -148,33 +148,6 @@ ask me what to do.
 Write the commit messages yourself, or read the agent's suggested message before
 you accept it. Record AI help in the message if your group expects that (for
 example, "Summary table drafted with Claude Code, checked by hand").
-
-## 9. On REANNZ Systems
-
-REANNZ has [rules for AI agents](https://docs.nesi.org.nz/Announcements/AI_Agent_Rules/)
-on Mahuika. Episode 02 covers them; the practical steps are:
-
-1. Install the REANNZ rules and skills once:
-   `/opt/nesi/share/mahuika-agents/install.sh --skills`. This links
-   `~/.claude/CLAUDE.md` to the REANNZ rules (or adds an import line to your existing
-   file). Run `/context` in Claude Code to check the rules loaded.
-2. **Stay supervised.** Run one session at a time, watch it, and quit Claude Code
-   before you log out. Using `tmux` so a dropped connection does not kill the
-   session is fine while you are there; leaving an agent running in `tmux` or
-   under `nohup` after you log out is unsupervised and needs a service account.
-3. **No independent access.** Never give an agent passwords, SSH keys or tokens.
-4. **No inbound tunnels or remote control** (for example `/remote-control`).
-5. **Limit scope and load.** Your own jobs and files only. Heavy work goes in batch
-   jobs, not on the login node. No polling loops: check a job with `squeue --me`
-   once, with minutes between checks, or chain jobs with
-   `sbatch --dependency=afterok:<jobid>`.
-6. **You choose the project and approve every `sbatch`.** The agent asks which
-   project code to charge; it never guesses.
-7. Check generated commands against the docs. The REANNZ docs index for AI tools
-   is <https://docs.nesi.org.nz/llms.txt>.
-
-REANNZ does not support third-party AI tools. If the agent gets something wrong,
-REANNZ support can help with the cluster, not with the agent.
 
 ## A Session Checklist
 

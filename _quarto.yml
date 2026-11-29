@@ -51,7 +51,7 @@ website:
           - href: episodes/01-ai-and-ethics.md
             text: "01. AI and Ethics in Research"
           - href: episodes/02-rules-of-the-road.md
-            text: "02. Rules of the Road: REANNZ Policies for AI Use"
+            text: "02. Rules of the Road: Data Rules and Guidelines for AI Use"
           - href: episodes/03-prompt-anatomy.md
             text: "03. Anatomy of a Good Prompt"
       - section: "R version"

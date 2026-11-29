@@ -1,6 +1,6 @@
 # 04. Load and Explore the Penguins
 
-**Time:** 5 min · **Track A** (web AI) and **Track B** (agents)
+**Time:** 5 min · **Track A** (web AI) · **Track B** (agents, optional)
 
 **Questions**
 - How do I make sure the AI uses the right dataset and column names?
@@ -13,11 +13,15 @@
 
 In your `ml103-penguins` RStudio Project, create `analysis.R` (you will add to it
 in episodes 04 to 07). Run `library(tidyverse)`, then `library(palmerpenguins)`,
-then `glimpse(penguins)`, and keep the output on screen.
+then `glimpse(penguins)`, and keep the output on screen. These are the same R
+skills you used this morning, now with an AI helper. The penguins are open data
+with no people in them, which is why we use them.
 
+<!-- REVIEW: check with the morning presenters -->
 > [!WARNING]
 > Paste code, error messages and `glimpse()` output into a web AI. Do not paste
-> real research data. The penguins data are public, which is why we use them.
+> real data from your internship project, and never whakapapa, genetic or health
+> data, including this morning's exemplar data.
 
 ### Prompt: a better version
 
